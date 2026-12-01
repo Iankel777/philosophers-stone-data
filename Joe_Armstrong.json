@@ -1,6 +1,12 @@
 {
   "thinkerName": "Joe Armstrong",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/0/04/Joe_Armstrong.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/Joe_Armstrong.jpg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown photographer",
+  
   "indexLetter": "J",
 
   "nationality": "British",
