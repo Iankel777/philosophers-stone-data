@@ -1,6 +1,12 @@
 {
   "thinkerName": "James Clerk Maxwell",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/b/b0/James-Clerk-Maxwell-1831-1879.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/James-Clerk-Maxwell-1831-1879.jpg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown author",
+  
   "indexLetter": "J",
 
   "nationality": "Scottish",
