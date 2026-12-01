@@ -1,6 +1,12 @@
 {
   "thinkerName": "James Watson",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/James_D_Watson.jpg/960px-James_D_Watson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/James_D_Watson.jpg/960px-James_D_Watson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Copyrighted free use",
+  "imageAttribution": "Cold Spring Harbor Laboratory",
+  
   "indexLetter": "J",
 
   "nationality": "American",
