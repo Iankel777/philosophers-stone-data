@@ -1,6 +1,12 @@
 {
   "thinkerName": "James Frazer",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/7/7a/JamesGeorgeFrazer.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/JamesGeorgeFrazer.jpg",
+  "imageLicense": "Creative Commons Attribution-Share Alike 4.0",
+  "imageAttribution": "Uknown Author",
+  
   "indexLetter": "J",
 
   "nationality": "Scottish",
