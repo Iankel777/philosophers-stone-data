@@ -1,6 +1,12 @@
 {
   "thinkerName": "John Cocke",
+  
   "thinkerImage": "https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/arc/cf/ul/g/d7/34/5847_JC_2.jpeg/_jcr_content/renditions/cq5dam.web.3840.3840.jpeg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/arc/cf/ul/g/d7/34/5847_JC_2.jpeg/_jcr_content/renditions/cq5dam.web.3840.3840.jpeg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown (Associated Press)",
+  
   "indexLetter": "J",
 
   "nationality": "American",
