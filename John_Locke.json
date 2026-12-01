@@ -1,6 +1,12 @@
 {
   "thinkerName": "John Locke",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/JohnLocke.png/960px-JohnLocke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/JohnLocke.png/960px-JohnLocke.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Godfrey Kneller",
+  
   "indexLetter": "J",
 
   "nationality": "English",
