@@ -1,6 +1,12 @@
 {
   "thinkerName": "Immanuel Kant",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Immanuel_Kant_portrait_c1790.jpg/960px-Immanuel_Kant_portrait_c1790.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Immanuel_Kant_portrait_c1790.jpg/960px-Immanuel_Kant_portrait_c1790.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown, possibly Elisabeth von Stägemann (Anton Graff school)",
+  
   "indexLetter": "I",
 
   "nationality": "German",
