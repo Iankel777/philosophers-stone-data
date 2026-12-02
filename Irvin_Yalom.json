@@ -1,6 +1,12 @@
 {
   "thinkerName": "Irvin Yalom",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Yalom.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Yalom.jpg",
+  "imageLicense": "Creative Commons Attribution-Share Alike 3.0",
+  "imageAttribution": "User:Masangina",
+  
   "indexLetter": "I",
 
   "nationality": "American",
