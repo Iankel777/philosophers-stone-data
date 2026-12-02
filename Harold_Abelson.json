@@ -1,6 +1,12 @@
 {
   "thinkerName": "Harold Abelson",
-  "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Hal_Abelson_%2811534640385%29.jpg/960px-Hal_Abelson_%2811534640385%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  
+  "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hal_Abelson.jpg/960px-Hal_Abelson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hal_Abelson.jpg/960px-Hal_Abelson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Attribution 2.0",
+  "imageAttribution": "Joi",
+  
   "indexLetter": "H",
 
   "nationality": "American",
