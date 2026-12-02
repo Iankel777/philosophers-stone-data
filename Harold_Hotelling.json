@@ -1,6 +1,12 @@
 {
   "thinkerName": "Harold Hotelling",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/49/Harold_Hotelling.jpg/250px-Harold_Hotelling.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/49/Harold_Hotelling.jpg/250px-Harold_Hotelling.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "H. James that is a pseudonym for William James Jr. according to City of Toroto Archive",
+  
   "indexLetter": "H",
 
   "nationality": "American",
