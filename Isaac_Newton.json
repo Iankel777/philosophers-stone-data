@@ -1,6 +1,12 @@
 {
   "thinkerName": "Isaac Newton",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sir_Isaac_Newton_by_Sir_Godfrey_Kneller%2C_Bt.jpg/960px-Sir_Isaac_Newton_by_Sir_Godfrey_Kneller%2C_Bt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Sir_Isaac_Newton_by_Sir_Godfrey_Kneller%2C_Bt.jpg/960px-Sir_Isaac_Newton_by_Sir_Godfrey_Kneller%2C_Bt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Godfrey Kneller",
+  
   "indexLetter": "I",
 
   "nationality": "English",
