@@ -1,6 +1,12 @@
 {
   "thinkerName": "Harold Innis",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Harold_Innis_public-domain_library_archives-canada.jpg/960px-Harold_Innis_public-domain_library_archives-canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Harold_Innis_public-domain_library_archives-canada.jpg/960px-Harold_Innis_public-domain_library_archives-canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "H. James that is a pseudonym for William James Jr. according to City of Toroto Archive",
+  
   "indexLetter": "H",
 
   "nationality": "Canadian",
