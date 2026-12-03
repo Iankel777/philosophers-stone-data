@@ -1,6 +1,12 @@
 {
   "thinkerName": "Guy Steele",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Guy_Steele.jpg/960px-Guy_Steele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Guy_Steele.jpg/960px-Guy_Steele.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Attribution-Share Alike 4.0",
+  "imageAttribution": "George Ruban",
+  
   "indexLetter": "G",
 
   "nationality": "American",
