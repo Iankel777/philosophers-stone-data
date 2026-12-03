@@ -1,6 +1,12 @@
 {
   "thinkerName": "Georges Simenon",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Georges_Simenon_%281965%29.jpg/960px-Georges_Simenon_%281965%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Georges_Simenon_%281965%29.jpg/960px-Georges_Simenon_%281965%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Zero, Public Domain Dedication",
+  "imageAttribution": "Jack de Nijs for Anefo / Anefo",
+  
   "indexLetter": "G",
 
   "nationality": "Belgian",
