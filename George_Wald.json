@@ -1,6 +1,12 @@
 {
   "thinkerName": "George Wald",
-  "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/8/85/George_Wald_1967.jpg",
+  
+  "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/George_Wald_nobel.jpg/960px-George_Wald_nobel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/George_Wald_nobel.jpg/960px-George_Wald_nobel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown author",
+  
   "indexLetter": "G",
 
   "nationality": "American",
