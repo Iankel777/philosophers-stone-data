@@ -1,6 +1,12 @@
 {
   "thinkerName": "George Simpson",
-  "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/8/8d/George_Gaylord_Simpson.jpg",
+  
+  "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/George_Simpson.jpg/960px-George_Simpson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/George_Simpson.jpg/960px-George_Simpson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Herbert Ponting",
+  
   "indexLetter": "G",
 
   "nationality": "American",
