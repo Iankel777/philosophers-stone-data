@@ -1,6 +1,12 @@
 {
   "thinkerName": "George Berkeley",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/George_Berkeley_by_John_Smibert.jpg/960px-George_Berkeley_by_John_Smibert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/George_Berkeley_by_John_Smibert.jpg/960px-George_Berkeley_by_John_Smibert.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "John Smibert",
+  
   "indexLetter": "G",
 
   "nationality": "Irish",
