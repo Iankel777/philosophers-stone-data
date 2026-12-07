@@ -1,6 +1,12 @@
 {
   "thinkerName": "Ferdinand Baur",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ferdinand_Christian_Baur_1792-1860_001.jpg/960px-Ferdinand_Christian_Baur_1792-1860_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Ferdinand_Christian_Baur_1792-1860_001.jpg/960px-Ferdinand_Christian_Baur_1792-1860_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://www.wikidata.org/wiki/Q15807996",
+  
   "indexLetter": "f",
 
   "nationality": "German",
