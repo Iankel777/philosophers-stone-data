@@ -1,6 +1,12 @@
 {
   "thinkerName": "Francis Bacon",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Francis_Bacon%2C_from_The_Story_of_Philosophy.jpg/960px-Francis_Bacon%2C_from_The_Story_of_Philosophy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Francis_Bacon%2C_from_The_Story_of_Philosophy.jpg/960px-Francis_Bacon%2C_from_The_Story_of_Philosophy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "in The Story of Philosophy by Will Durant. Artist unknown.",
+  
   "indexLetter": "f",
 
   "nationality": "English",
