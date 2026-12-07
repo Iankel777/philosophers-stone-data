@@ -1,6 +1,12 @@
 {
   "thinkerName": "Friedrich von Wieser",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/WieserColorized.png/960px-WieserColorized.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/WieserColorized.png/960px-WieserColorized.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Zero, Public Domain Dedication",
+  "imageAttribution": "https://commons.wikimedia.org/w/index.php?title=User:Vladim%C3%ADr_Krupa_81&action=edit&redlink=1",
+  
   "indexLetter": "f",
 
   "nationality": "Austrian",
