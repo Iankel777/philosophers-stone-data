@@ -1,6 +1,12 @@
 {
   "thinkerName": "Friedrich Schleiermacher",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Friedrich_Daniel_Ernst_Schleiermacher_2.jpg/960px-Friedrich_Daniel_Ernst_Schleiermacher_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Friedrich_Daniel_Ernst_Schleiermacher_2.jpg/960px-Friedrich_Daniel_Ernst_Schleiermacher_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://commons.wikimedia.org/wiki/User:Chris_73",
+  
   "indexLetter": "f",
 
   "nationality": "German",
