@@ -1,6 +1,12 @@
 {
   "thinkerName": "Felix Klein",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Felix_Christian_Klein.jpg/960px-Felix_Christian_Klein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Felix_Christian_Klein.jpg/960px-Felix_Christian_Klein.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://commons.wikimedia.org/w/index.php?title=User:Sobi3ch~commonswiki&action=edit&redlink=1",
+  
   "indexLetter": "f",
 
   "nationality": "German",
