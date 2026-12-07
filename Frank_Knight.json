@@ -1,6 +1,12 @@
 {
   "thinkerName": "Frank Knight",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/en/a/aa/Frank_H_Knight.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/en/a/aa/Frank_H_Knight.jpg",
+  "imageLicense": "Creative Commons Attribution-Share Alike 4.0",
+  "imageAttribution": "https://commons.wikimedia.org/w/index.php?title=User:Volsav&action=edit&redlink=1",
+  
   "indexLetter": "f",
 
   "nationality": "American",
