@@ -1,6 +1,12 @@
 {
   "thinkerName": "Fritz Perls",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Fritz_Perls.jpg/960px-Fritz_Perls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Fritz_Perls.jpg/960px-Fritz_Perls.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown author",
+  
   "indexLetter": "f",
 
   "nationality": "German-American",
