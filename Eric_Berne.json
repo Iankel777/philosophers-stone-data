@@ -1,6 +1,12 @@
 {
   "thinkerName": "Eric Berne",
-  "thinkerImage": "https://upload.wikimedia.org/wikipedia/uk/4/4d/ERICBERNE555.JPG",
+  
+  "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Eric_Berne_at_his_wedding_in_1942.jpg/960px-Eric_Berne_at_his_wedding_in_1942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Eric_Berne_at_his_wedding_in_1942.jpg/960px-Eric_Berne_at_his_wedding_in_1942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown author",
+  
   "indexLetter": "e",
 
   "nationality": "Canadian-American",
