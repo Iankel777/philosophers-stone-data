@@ -1,6 +1,12 @@
 {
   "thinkerName": "Edsger Dijkstra",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Edsger_Wybe_Dijkstra.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Edsger_Wybe_Dijkstra.jpg",
+  "imageLicense": "Creative Commons Attribution-Share Alike 3.0",
+  "imageAttribution": "Hamilton Richards",
+  
   "indexLetter": "e",
 
   "nationality": "Dutch",
