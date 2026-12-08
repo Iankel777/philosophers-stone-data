@@ -1,6 +1,12 @@
 {
   "thinkerName": "Eric Raymond",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Eric_Steven_Raymond.CUT.png/960px-Eric_Steven_Raymond.CUT.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Eric_Steven_Raymond.CUT.png/960px-Eric_Steven_Raymond.CUT.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Attribution-Share Alike 2.0",
+  "imageAttribution": "https://www.flickr.com/people/19718494@N00",
+  
   "indexLetter": "e",
 
   "nationality": "American",
