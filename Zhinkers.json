@@ -172,8 +172,6 @@
 
 
 
-
-  {"id":"edgar_codd","name":"Edgar Codd","letter":"E","category":"Computer Science","legend":true,"visible":true,"image":"https://th.bing.com/th/id/R.9719c1f5e73c0e84b7929848e3039029?rik=lcRfpOKhMnmn4w&riu=http%3a%2f%2funder-the-hood.dev%2fwp-content%2fuploads%2f2022%2f10%2fEdgar-F.-Codd-edited.jpg&ehk=QOV2l4bWB1lxcIZTM85pZ5u%2famhcK7DbNS63NlEYKLU%3d&risl=&pid=ImgRaw&r=0","jsonFile":"Edgar_Codd.json"},
   {"id":"edmund_clarke","name":"Edmund Clarke","letter":"E","category":"Computer Science","legend":true,"visible":true,"image":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Edmund_Clarke_FLoC_2006.jpg/960px-Edmund_Clarke_FLoC_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail","jsonFile":"Edmund_Clarke.json"},
   {"id":"edwin_catmull","name":"Edwin Catmull","letter":"E","category":"Computer Science","legend":true,"visible":true,"image":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/VES_Awards_89_cropped.jpg/960px-VES_Awards_89_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail","jsonFile":"Edwin_Catmull.json"},
   {"id":"edgar_allan_poe","name":"Edgar Allan Poe","letter":"E","category":"Literature","legend":true,"visible":true,"image":"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg/960px-Edgar_Allan_Poe%2C_circa_1849%2C_restored%2C_squared_off.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail","jsonFile":"Edgar_Allan_Poe.json"},
