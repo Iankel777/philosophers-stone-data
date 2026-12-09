@@ -1,6 +1,12 @@
 {
   "thinkerName": "Carl Adam Petri",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/0/05/Carl_adam_petri.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Carl_adam_petri.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "imageLicense": "Creative Commons Attribution-Share Alike 3.0",
+  "imageAttribution": "https://commons.wikimedia.org/wiki/File:Honor_carl_adam_petri.jpg",
+  
   "indexLetter": "C",
 
   "nationality": "German",
