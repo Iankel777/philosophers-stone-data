@@ -1,6 +1,12 @@
 {
   "thinkerName": "Confucius",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Confucius_-_Project_Gutenberg_eText_15250.jpg/960px-Confucius_-_Project_Gutenberg_eText_15250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Confucius_-_Project_Gutenberg_eText_15250.jpg/960px-Confucius_-_Project_Gutenberg_eText_15250.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "By Chinese Artists",
+  
   "indexLetter": "C",
 
   "nationality": "Chinese",
