@@ -1,6 +1,12 @@
 {
   "thinkerName": "Carneades",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Carneades_bust.jpg/960px-Carneades_bust.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Carneades_bust.jpg/960px-Carneades_bust.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Zero, Public Domain Dedication",
+  "imageAttribution": "Unknown author",
+  
   "indexLetter": "C",
 
   "nationality": "Greek",
