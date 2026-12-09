@@ -1,6 +1,12 @@
 {
   "thinkerName": "Douglas Engelbart",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/SRI_Douglas_Engelbart_1968.jpg/960px-SRI_Douglas_Engelbart_1968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/SRI_Douglas_Engelbart_1968.jpg/960px-SRI_Douglas_Engelbart_1968.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Attribution-Share Alike 3.0",
+  "imageAttribution": "SRI International",
+  
   "indexLetter": "D",
 
   "nationality": "American",
