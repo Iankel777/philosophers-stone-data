@@ -1,6 +1,12 @@
 {
   "thinkerName": "Douglas Adams",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Douglas_Adams_San_Francisco_2.jpg/960px-Douglas_Adams_San_Francisco_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Douglas_Adams_San_Francisco_2.jpg/960px-Douglas_Adams_San_Francisco_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Attribution 2.0",
+  "imageAttribution": "https://www.flickr.com/people/92354342@N00",
+  
   "indexLetter": "D",
 
   "nationality": "British",
