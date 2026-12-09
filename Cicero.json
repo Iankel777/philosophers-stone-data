@@ -1,6 +1,12 @@
 {
   "thinkerName": "Cicero",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Marcus_Tullius_Cicero_by_Bertel_Thorvaldsen.jpg/960px-Marcus_Tullius_Cicero_by_Bertel_Thorvaldsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Marcus_Tullius_Cicero_by_Bertel_Thorvaldsen.jpg/960px-Marcus_Tullius_Cicero_by_Bertel_Thorvaldsen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "original: https://commons.wikimedia.org/wiki/User:GunnarBach , for that version: https://commons.wikimedia.org/wiki/User:Louis_le_Grand",
+  
   "indexLetter": "C",
 
   "nationality": "Roman",
