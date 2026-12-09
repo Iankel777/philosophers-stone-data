@@ -1,6 +1,12 @@
 {
   "thinkerName": "David Patterson",
-  "thinkerImage": "https://eecs.berkeley.edu/wp-content/uploads/2020/05/acm_patterson.jpg",
+  
+  "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/d/d1/David_A_Patterson.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20071210151119",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/David_A_Patterson.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled&_=20071210151119",
+  "imageLicense": "Creative Commons Attribution-Share Alike 3.0",
+  "imageAttribution": "Peg Skorpinski",
+  
   "indexLetter": "D",
 
   "nationality": "American",
