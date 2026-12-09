@@ -1,6 +1,12 @@
 {
   "thinkerName": "Carl Friedrich Gauss",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Carl_Friedrich_Gauss.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Carl_Friedrich_Gauss.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://www.wikidata.org/wiki/Q19284307 , https://en.wikipedia.org/wiki/Christian_Albrecht_Jensen",
+  
   "indexLetter": "C",
 
   "nationality": "German",
