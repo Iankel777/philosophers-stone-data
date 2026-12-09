@@ -1,6 +1,12 @@
 {
   "thinkerName": "Charles Darwin",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Charles_Robert_Darwin_by_John_Collier.jpg/960px-Charles_Robert_Darwin_by_John_Collier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Charles_Robert_Darwin_by_John_Collier.jpg/960px-Charles_Robert_Darwin_by_John_Collier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://en.wikipedia.org/wiki/John_Collier_(painter)",
+  
   "indexLetter": "C",
 
   "nationality": "British",
