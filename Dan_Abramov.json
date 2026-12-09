@@ -1,6 +1,12 @@
 {
   "thinkerName": "Dan Abramov",
+  
   "thinkerImage": "https://zh-hans.legacy.reactjs.org/static/96565d895aa8cc115f0b86dfc7a1305b/4b190/gaearon.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/David-sloan-wilson-leaning.png/960px-David-sloan-wilson-leaning.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://en.wikipedia.org/wiki/User:Gwern",
+  
   "indexLetter": "D",
 
   "nationality": "Russian-American",
