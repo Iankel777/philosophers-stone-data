@@ -1,6 +1,12 @@
 {
   "thinkerName": "Charles Bachman",
+  
   "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Charles_Bachman_2012.jpg/960px-Charles_Bachman_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Charles_Bachman_2012.jpg/960px-Charles_Bachman_2012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Attribution 2.0",
+  "imageAttribution": "https://commons.wikimedia.org/wiki/File:Hamilton_and_Bachman_at_ACM_Turing_Centenary_Celebration.jpg , derivative work: https://commons.wikimedia.org/wiki/User:YMS",
+  
   "indexLetter": "C",
 
   "nationality": "American",
