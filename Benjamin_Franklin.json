@@ -1,6 +1,12 @@
 {
   "thinkerName": "Benjamin Franklin",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Benjamin_Franklin_1767.jpg/960px-Benjamin_Franklin_1767.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Benjamin_Franklin_1767.jpg/960px-Benjamin_Franklin_1767.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://en.wikipedia.org/wiki/David_Martin_(artist)",
+  
   "indexLetter": "B",
 
   "nationality": "American",
