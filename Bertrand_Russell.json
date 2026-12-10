@@ -1,6 +1,13 @@
 {
   "thinkerName": "Bertrand Russell",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bertrand_Russell_photo_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Bertrand_Russell_photo_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://www.wikidata.org/wiki/Q64919076",
+
+  
   "indexLetter": "B",
 
   "nationality": "British",
