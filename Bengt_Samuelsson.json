@@ -1,6 +1,12 @@
 {
   "thinkerName": "Bengt Samuelsson",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/1/19/Bengt_Samuelsson.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Bengt_Samuelsson.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown author",
+  
   "indexLetter": "B",
 
   "nationality": "Swedish",
