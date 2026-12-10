@@ -1,6 +1,12 @@
 {
   "thinkerName": "Bjarne Stroustrup",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Bjarne_Stroustrup_%282013%29.jpg/960px-Bjarne_Stroustrup_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Bjarne_Stroustrup_%282013%29.jpg/960px-Bjarne_Stroustrup_%282013%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Attribution 2.0",
+  "imageAttribution": "https://www.flickr.com/people/141939107@N06",
+  
   "indexLetter": "B",
 
   "nationality": "Danish",
