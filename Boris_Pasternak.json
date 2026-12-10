@@ -1,6 +1,12 @@
 {
   "thinkerName": "Boris Pasternak",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Boris_Pasternak_1959_%28cropped%29.jpg/960px-Boris_Pasternak_1959_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Boris_Pasternak_1959_%28cropped%29.jpg/960px-Boris_Pasternak_1959_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Владимир Савостьянов / ТАСС",
+  
   "indexLetter": "B",
 
   "nationality": "Russian",
