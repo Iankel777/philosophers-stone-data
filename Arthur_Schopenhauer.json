@@ -1,6 +1,12 @@
 {
   "thinkerName": "Arthur Schopenhauer",
-  "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Schopenhauer_by_Jules_Luntesch%C3%BCtz.jpg?_=20230603142540",
+  
+  "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859_%28hand_colored%29.png/960px-Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859_%28hand_colored%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859_%28hand_colored%29.png/960px-Arthur_Schopenhauer_by_J_Sch%C3%A4fer%2C_1859_%28hand_colored%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Attribution-Share Alike 4.0",
+  "imageAttribution": "https://commons.wikimedia.org/w/index.php?title=User:Artistosteles&action=edit&redlink=1",
+  
   "indexLetter": "A",
   "nationality": "German",
   "occupation": "Philosopher, Author",
