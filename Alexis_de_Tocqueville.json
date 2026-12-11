@@ -1,6 +1,12 @@
 {
   "thinkerName": "Alexis de Tocqueville",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Alexis_de_tocqueville.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Alexis_de_tocqueville.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://en.wikipedia.org/wiki/Th%C3%A9odore_Chass%C3%A9riau",
+  
   "indexLetter": "A",
   "nationality": "French",
   "occupation": "Political Philosopher, Historian, Sociologist, Statesman",
