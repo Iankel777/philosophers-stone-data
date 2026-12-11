@@ -1,6 +1,12 @@
 {
   "thinkerName": "Alexander Graham Bell",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/1/10/Alexander_Graham_Bell.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Alexander_Graham_Bell.jpg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Moffett Studio",
+  
   "indexLetter": "A",
   "nationality": "Scottish-American",
   "occupation": "Inventor, Scientist, Engineer, Educator",
