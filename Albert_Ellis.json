@@ -1,6 +1,12 @@
 {
   "thinkerName": "Albert Ellis",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Photo_of_Albert_Ellis_on_dust_jacket.jpg/960px-Photo_of_Albert_Ellis_on_dust_jacket.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Photo_of_Albert_Ellis_on_dust_jacket.jpg/960px-Photo_of_Albert_Ellis_on_dust_jacket.jpg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown author",
+  
   "indexLetter": "A",
   "nationality": "American",
   "occupation": "Psychologist, Psychotherapist, Author",
