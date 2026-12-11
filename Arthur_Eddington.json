@@ -1,6 +1,12 @@
 {
   "thinkerName": "Arthur Eddington",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Arthur_Stanley_Eddington.jpg/500px-Arthur_Stanley_Eddington.jpg?_=20090305112212",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Arthur_Stanley_Eddington.jpg/500px-Arthur_Stanley_Eddington.jpg?_=20090305112212",
+  "imageLicense": "Public domain",
+  "imageAttribution": "George Grantham Bain Collection, Library of Congress Prints and Photographs Division Washington, D.C.",
+  
   "indexLetter": "A",
   "nationality": "British",
   "occupation": "Astronomer, Astrophysicist, Mathematician",
