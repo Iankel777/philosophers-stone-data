@@ -1,6 +1,12 @@
 {
   "thinkerName": "Andrew Tanenbaum",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/AndrewTanenbaum2.png/960px-AndrewTanenbaum2.png",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/AndrewTanenbaum2.png/960px-AndrewTanenbaum2.png",
+  "imageLicense": "Creative Commons Attribution 2.5",
+  "imageAttribution": "derivative work: Okoura (talk) AndrewTanenbaum.JPG: https://commons.wikimedia.org/wiki/User:GerardM",
+  
   "indexLetter": "A",
   "nationality": "Dutch-American",
   "occupation": "Computer Scientist, Professor, Author",
