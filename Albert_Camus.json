@@ -1,6 +1,12 @@
 {
   "thinkerName": "Albert Camus",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Camus_Harcourt_1945.jpg/960px-Camus_Harcourt_1945.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Camus_Harcourt_1945.jpg/960px-Camus_Harcourt_1945.jpg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://en.wikipedia.org/wiki/Studio_Harcourt",
+  
   "indexLetter": "A",
   "nationality": "French",
   "occupation": "Philosopher, Author, Journalist, Essayist",
