@@ -1,6 +1,12 @@
 {
   "thinkerName": "Alan Kay",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Alan_Kay_%283097597186%29.jpg/960px-Alan_Kay_%283097597186%29.jpg?_=20090205140534",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Alan_Kay_%283097597186%29.jpg/960px-Alan_Kay_%283097597186%29.jpg?_=20090205140534",
+  "imageLicense": "Creative Commons Attribution 2.0",
+  "imageAttribution": "https://www.flickr.com/people/8399025@N07 from San Francisco, U.S.A.",
+  
   "indexLetter": "A",
   "nationality": "American",
   "occupation": "Computer Scientist, Software Engineer, Educator",
