@@ -1,6 +1,12 @@
 {
   "thinkerName": "Ayn Rand",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Ayn_Rand_%281943_Talbot_portrait%29.jpg/500px-Ayn_Rand_%281943_Talbot_portrait%29.jpg?_=20200517202421",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Ayn_Rand_%281943_Talbot_portrait%29.jpg/500px-Ayn_Rand_%281943_Talbot_portrait%29.jpg?_=20200517202421",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Photo portrait credited to "Talbot" (though not on original dust jacket). Published by the Bobbs-Merrill Company:https://en.wikipedia.org/wiki/Bobbs-Merrill_Company",
+  
   "indexLetter": "A",
   "nationality": "Russian-American",
   "occupation": "Philosopher, Novelist, Screenwriter",
