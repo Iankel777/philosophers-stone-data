@@ -1,6 +1,12 @@
 {
   "thinkerName": "Alan Emtage",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Alan_Emtage_July_2019.jpg/960px-Alan_Emtage_July_2019.jpg?_=20220220214355",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Alan_Emtage_July_2019.jpg/960px-Alan_Emtage_July_2019.jpg?_=20220220214355",
+  "imageLicense": "Creative Commons Attribution-Share Alike 4.0",
+  "imageAttribution": "https://commons.wikimedia.org/w/index.php?title=User:Bajan64~commonswiki&action=edit&redlink=1",
+  
   "indexLetter": "A",
   "nationality": "Barbadian-Canadian",
   "occupation": "Computer Scientist, Internet Pioneer",
