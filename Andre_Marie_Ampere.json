@@ -1,6 +1,12 @@
 {
   "thinkerName": "Andre-Marie Ampere",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ampere_Andre_1825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Ampere_Andre_1825.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://en.wikipedia.org/wiki/Ambroise_Tardieu",
+  
   "indexLetter": "A",
 
   "nationality": "French",
