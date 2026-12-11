@@ -1,6 +1,12 @@
 {
   "thinkerName": "Aaron Beck",
-  "thinkerImage": "https://laskerfoundation.org/wp-content/uploads/2021/01/beck_aaron.jpg",
+  
+  "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Liber_Brunensis_1942%2C_Aaron_T._Beck.jpg/960px-Liber_Brunensis_1942%2C_Aaron_T._Beck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Liber_Brunensis_1942%2C_Aaron_T._Beck.jpg/960px-Liber_Brunensis_1942%2C_Aaron_T._Beck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Uncredited photographer",
+  
   "indexLetter": "A",
 
   "nationality": "American",
