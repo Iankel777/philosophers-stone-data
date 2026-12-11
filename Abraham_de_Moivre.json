@@ -1,6 +1,12 @@
 {
   "thinkerName": "Abraham de Moivre",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Abraham_de_Moivre_by_Joseph_Highmore.jpg/960px-Abraham_de_Moivre_by_Joseph_Highmore.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Abraham_de_Moivre_by_Joseph_Highmore.jpg/960px-Abraham_de_Moivre_by_Joseph_Highmore.jpg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://en.wikipedia.org/wiki/Joseph_Highmore",
+  
   "indexLetter": "A",
   "nationality": "French",
   "occupation": "Mathematician",
