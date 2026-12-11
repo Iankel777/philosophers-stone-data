@@ -1,6 +1,12 @@
 {
   "thinkerName": "Allen Newell",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/en/f/f4/Allen_Newell.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/en/f/f4/Allen_Newell.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Eduard Lebiedzki, after a design by Carl Rahl",
+  
   "indexLetter": "A",
   "nationality": "American",
   "occupation": "Computer Scientist, Cognitive Psychologist, Researcher",
