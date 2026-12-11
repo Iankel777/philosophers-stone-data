@@ -1,6 +1,12 @@
 {
   "thinkerName": "Adam Smith",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/AdamSmith.jpg/960px-AdamSmith.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/AdamSmith.jpg/960px-AdamSmith.jpg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Etching created by Cadell and Davies (1811), John Horsburgh (1828) or R.C. Bell (1872).",
+  
   "indexLetter": "A",
   "nationality": "Scottish",
   "occupation": "Economist, Philosopher, Author",
