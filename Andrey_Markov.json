@@ -1,6 +1,12 @@
 {
   "thinkerName": "Andrey Markov",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Andrej_Markov.jpg/960px-Andrej_Markov.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Andrej_Markov.jpg/960px-Andrej_Markov.jpg",
+  "imageLicense": "Creative Commons Zero, Public Domain Dedication",
+  "imageAttribution": "https://commons.wikimedia.org/w/index.php?title=User:Andrea444460&action=edit&redlink=1",
+  
   "indexLetter": "A",
   "nationality": "Russian",
   "occupation": "Mathematician",
