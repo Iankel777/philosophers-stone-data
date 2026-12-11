@@ -1,6 +1,12 @@
 {
   "thinkerName": "Adele Goldberg",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Adele_Goldberg_at_PyCon_2007.jpg/960px-Adele_Goldberg_at_PyCon_2007.jpg?_=20150427230758",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Adele_Goldberg_at_PyCon_2007.jpg/960px-Adele_Goldberg_at_PyCon_2007.jpg?_=20150427230758",
+  "imageLicense": "Creative Commons Attribution-Share Alike 2.5",
+  "imageAttribution": "Terry Hancock",
+  
   "indexLetter": "A",
   "nationality": "American",
   "occupation": "Computer Scientist, Researcher, Author",
