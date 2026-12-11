@@ -1,6 +1,12 @@
 {
   "thinkerName": "Archimedes",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Domenico-Fetti_Archimedes_1620.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Domenico-Fetti_Archimedes_1620.jpg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://en.wikipedia.org/wiki/Domenico_Fetti",
+  
   "indexLetter": "A",
   "nationality": "Greek",
   "occupation": "Mathematician, Physicist, Engineer, Inventor, Astronomer",
