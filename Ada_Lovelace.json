@@ -1,6 +1,12 @@
 {
   "thinkerName": "Ada Lovelace",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Ada_Lovelace_portrait.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Ada_Lovelace_portrait.jpg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://en.wikipedia.org/wiki/Alfred_Edward_Chalon",
+  
   "indexLetter": "A",
   "nationality": "British",
   "occupation": "Mathematician, Writer, Pioneer of Computer Science",
