@@ -1,6 +1,12 @@
 {
   "thinkerName": "Alfred Tarski",
-  "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/AlfredTarski1968.jpeg/960px-AlfredTarski1968.jpeg",
+  
+  "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Alfred_Tarski_1980_%28un-modified%29.jpg/960px-Alfred_Tarski_1980_%28un-modified%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Alfred_Tarski_1980_%28un-modified%29.jpg/960px-Alfred_Tarski_1980_%28un-modified%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Creative Commons Attribution-Share Alike 4.0",
+  "imageAttribution": "https://en.wikipedia.org/wiki/George_Bergman",
+  
   "indexLetter": "A",
   "nationality": "Polish-American",
   "occupation": "Mathematician, Logician, Philosopher",
