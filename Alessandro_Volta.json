@@ -1,6 +1,12 @@
 {
   "thinkerName": "Alessandro Volta",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Alessandro_Volta_01.jpg/500px-Alessandro_Volta_01.jpg?_=20250216092322",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Alessandro_Volta_01.jpg/500px-Alessandro_Volta_01.jpg?_=20250216092322",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown author",
+  
   "indexLetter": "A",
   "nationality": "Italian",
   "occupation": "Physicist, Chemist, Inventor",
