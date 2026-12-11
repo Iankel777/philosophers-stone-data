@@ -1,6 +1,12 @@
 {
   "thinkerName": "Andrew Huxley",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Andrew_Fielding_Huxley_nobel.jpg?_=20120211113522",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Andrew_Fielding_Huxley_nobel.jpg?_=20120211113522",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Unknown author",
+  
   "indexLetter": "A",
   "nationality": "British",
   "occupation": "Physiologist, Biophysicist, Neuroscientist",
