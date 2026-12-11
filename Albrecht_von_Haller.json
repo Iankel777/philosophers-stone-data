@@ -1,6 +1,12 @@
 {
   "thinkerName": "Albrecht von Haller",
-  "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/9/97/Albrecht_von_Haller_Ausschnitt.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  
+  "thinkerImage": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Albrecht_von_Haller_1736.jpg/960px-Albrecht_von_Haller_1736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Albrecht_von_Haller_1736.jpg/960px-Albrecht_von_Haller_1736.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "imageLicense": "Public domain",
+  "imageAttribution": "https://en.wikipedia.org/wiki/Johann_Rudolf_Huber",
+  
   "indexLetter": "A",
   "nationality": "Swiss",
   "occupation": "Physician, Anatomist, Physiologist, Botanist, Poet",
