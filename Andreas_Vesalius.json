@@ -1,6 +1,12 @@
 {
   "thinkerName": "Andreas Vesalius",
+  
   "thinkerImage": "https://upload.wikimedia.org/wikipedia/commons/7/75/Andreas_Vesalius-Pierre_Poncet.jpg",
+  "imageSource": "Wikimedia Commons",
+  "imageSourceUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Andreas_Vesalius-Pierre_Poncet.jpg",
+  "imageLicense": "Public domain",
+  "imageAttribution": "Pierre Poncet (1574-1640)",
+  
   "indexLetter": "A",
   "nationality": "Flemish",
   "occupation": "Physician, Anatomist, Scientist",
