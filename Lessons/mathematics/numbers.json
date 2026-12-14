@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "id": "math_numbers",
+  "slug": "numbers",
+  "subjectId": "mathematics",
+  "unitId": "foundations",
+  "title": "Numbers: The Foundation of Mathematics",
+  "subtitle": "From counting objects to understanding mathematical structures",
+  "language": "en",
+  "level": "beginner",
+  "estimatedMinutes": 15,
+  "order": 1,
+  "learningObjectives": [
+    "Explain the difference between a number and a numeral.",
+    "Recognize natural numbers, whole numbers, integers, rational numbers, and real numbers.",
+    "Represent numbers on a number line and compare their values.",
+    "Understand place value, zero, and negative numbers.",
+    "Distinguish exact values from approximations."
+  ],
+  "theme": {
+    "backgroundColor": "#101421",
+    "textColor": "#F5F5F5",
+    "accentColor": "#A6A1FF",
+    "backgroundImageUrl": null,
+    "backgroundOverlayOpacity": 0.25
+  },
+  "blocks": [
+    {
+      "id": "intro",
+      "type": "paragraph",
+      "text": "Look around you. Three apples, twelve months, a temperature of minus five degrees, and half a pizza all involve numbers. Numbers allow us to describe quantity, order, change, and relationships with precision. They are among the most useful ideas humanity has developed."
+    },
+    {
+      "id": "definition",
+      "type": "definition",
+      "term": "Number",
+      "text": "A number is an abstract mathematical object used to describe quantities, positions, measurements, or relationships. The written symbols we use to express numbers are called numerals."
+    },
+    {
+      "id": "numeral-example",
+      "type": "example",
+      "title": "Number versus numeral",
+      "text": "Imagine three apples on a table. The quantity is three. We can write that quantity as 3 in decimal notation, III in Roman numerals, or 11 in binary notation. The symbols differ, but the quantity is the same."
+    },
+    {
+      "id": "counting",
+      "type": "sectionHeading",
+      "text": "1. Counting and natural numbers"
+    },
+    {
+      "id": "natural",
+      "type": "paragraph",
+      "text": "Counting begins with one object, then two, then three. The counting numbers 1, 2, 3, 4, ... are called natural numbers in one common convention. Some textbooks also include 0 in the natural numbers, so always check the convention being used."
+    },
+    {
+      "id": "natural-example",
+      "type": "example",
+      "title": "Counting a collection",
+      "text": "If a basket contains 5 oranges and you add 2 more, it contains 7 oranges. We write this as 5 + 2 = 7. The equation expresses a relationship between quantities."
+    },
+    {
+      "id": "zero-heading",
+      "type": "sectionHeading",
+      "text": "2. Why zero matters"
+    },
+    {
+      "id": "zero",
+      "type": "paragraph",
+      "text": "Zero represents the absence of a quantity in counting contexts, but it is also a number with important mathematical properties. It is the additive identity: adding zero does not change a number. In positional notation, zero can also hold a place, making 205 different from 25."
+    },
+    {
+      "id": "zero-equation",
+      "type": "equation",
+      "latex": "a+0=a",
+      "plainText": "a + 0 = a",
+      "caption": "Adding zero leaves any number unchanged."
+    },
+    {
+      "id": "place-value",
+      "type": "example",
+      "title": "Place value",
+      "text": "The numeral 347 means 3 hundreds, 4 tens, and 7 ones: 300 + 40 + 7. A digit's position determines its contribution to the number."
+    },
+    {
+      "id": "negatives-heading",
+      "type": "sectionHeading",
+      "text": "3. Negative numbers and the number line"
+    },
+    {
+      "id": "negatives",
+      "type": "paragraph",
+      "text": "Counting alone cannot describe every situation. A temperature of -5 degrees Celsius is below zero, and a balance of -20 euros may represent a debt. Integers include negative whole numbers, zero, and positive whole numbers. On a number line, values increase as you move right."
+    },
+    {
+      "id": "number-line",
+      "type": "numberLine",
+      "min": -5,
+      "max": 5,
+      "step": 1,
+      "highlightValues": [-3, 0, 4],
+      "caption": "-3 lies to the left of 0, while 4 lies to the right. Therefore -3 < 0 < 4."
+    },
+    {
+      "id": "fractions-heading",
+      "type": "sectionHeading",
+      "text": "4. Fractions, decimals, and rational numbers"
+    },
+    {
+      "id": "rationals",
+      "type": "paragraph",
+      "text": "A whole number is not always enough. If a pizza is divided into four equal slices and you eat one, you have eaten one quarter. Rational numbers are numbers that can be written as a/b, where a and b are integers and b is not zero. Fractions such as 1/4 and decimals such as 0.25 can represent the same number."
+    },
+    {
+      "id": "rational-equation",
+      "type": "equation",
+      "latex": "\\frac{1}{4}=0.25=25\\%",
+      "plainText": "1/4 = 0.25 = 25%",
+      "caption": "Three notations for the same proportion."
+    },
+    {
+      "id": "irrationals-heading",
+      "type": "sectionHeading",
+      "text": "5. Numbers that cannot be written as fractions"
+    },
+    {
+      "id": "irrationals",
+      "type": "paragraph",
+      "text": "Not every point on the number line corresponds to a fraction of integers. For example, the square root of 2 and pi are irrational numbers. Their decimal expansions never terminate or repeat in a fixed pattern. Rational and irrational numbers together form the real numbers."
+    },
+    {
+      "id": "approximation",
+      "type": "highlight",
+      "title": "Exact versus approximate",
+      "text": "The symbol pi denotes an exact number. Writing pi ≈ 3.14 gives an approximation, not an equality. Likewise, √2 ≈ 1.414. Precision matters in science, engineering, and everyday measurement."
+    },
+    {
+      "id": "sets-heading",
+      "type": "sectionHeading",
+      "text": "6. How number systems fit together"
+    },
+    {
+      "id": "sets",
+      "type": "comparison",
+      "items": [
+        {"name": "Natural numbers", "symbol": "N", "examples": "1, 2, 3, ...", "note": "Counting numbers; some conventions include 0."},
+        {"name": "Whole numbers", "symbol": "", "examples": "0, 1, 2, 3, ...", "note": "Natural counting values together with zero."},
+        {"name": "Integers", "symbol": "Z", "examples": "..., -2, -1, 0, 1, 2, ...", "note": "Positive and negative whole numbers and zero."},
+        {"name": "Rational numbers", "symbol": "Q", "examples": "-3, 1/2, 0.75", "note": "Can be expressed as a ratio of integers with nonzero denominator."},
+        {"name": "Irrational numbers", "symbol": "", "examples": "√2, π", "note": "Real numbers that cannot be expressed as such a ratio."},
+        {"name": "Real numbers", "symbol": "R", "examples": "-5, 0, 2/3, √2, π", "note": "All rational and irrational numbers."}
+      ]
+    },
+    {
+      "id": "recap",
+      "type": "summary",
+      "title": "What to remember",
+      "points": [
+        "A number is an idea; a numeral is a way to write it.",
+        "Zero is a number and an essential placeholder in our decimal system.",
+        "Negative numbers extend counting to values below zero.",
+        "Fractions and decimals can express parts of a whole.",
+        "Real numbers include both rational and irrational numbers."
+      ]
+    }
+  ],
+  "quiz": {
+    "passingScore": 3,
+    "questions": [
+      {
+        "id": "q1",
+        "type": "multipleChoice",
+        "prompt": "Which statement best explains the difference between a number and a numeral?",
+        "options": [
+          {"id": "a", "text": "A number is a quantity or mathematical object; a numeral is a symbol representing it."},
+          {"id": "b", "text": "A numeral is always larger than a number."},
+          {"id": "c", "text": "Numbers only exist when written down."}
+        ],
+        "correctOptionId": "a",
+        "explanation": "The number three can be written as 3, III, or 11 in binary."
+      },
+      {
+        "id": "q2",
+        "type": "multipleChoice",
+        "prompt": "What is the value of the digit 4 in 347?",
+        "options": [
+          {"id": "a", "text": "4"},
+          {"id": "b", "text": "40"},
+          {"id": "c", "text": "400"}
+        ],
+        "correctOptionId": "b",
+        "explanation": "The 4 is in the tens place, so its value is 4 × 10 = 40."
+      },
+      {
+        "id": "q3",
+        "type": "multipleChoice",
+        "prompt": "Which number is irrational?",
+        "options": [
+          {"id": "a", "text": "0.5"},
+          {"id": "b", "text": "-3"},
+          {"id": "c", "text": "√2"}
+        ],
+        "correctOptionId": "c",
+        "explanation": "√2 cannot be expressed as a ratio of two integers."
+      },
+      {
+        "id": "q4",
+        "type": "multipleChoice",
+        "prompt": "Which inequality is correct?",
+        "options": [
+          {"id": "a", "text": "-3 > 0"},
+          {"id": "b", "text": "-3 < 0"},
+          {"id": "c", "text": "-3 = 0"}
+        ],
+        "correctOptionId": "b",
+        "explanation": "On the number line, -3 is left of 0 and therefore smaller."
+      }
+    ]
+  },
+  "nextLessonId": "math_arithmetic"
+}
