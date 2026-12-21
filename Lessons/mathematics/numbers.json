@@ -1,220 +1,246 @@
 {
-  "schemaVersion": 1,
-  "id": "math_numbers",
-  "slug": "numbers",
-  "subjectId": "mathematics",
-  "unitId": "foundations",
-  "title": "Numbers: The Foundation of Mathematics",
-  "subtitle": "From counting objects to understanding mathematical structures",
-  "language": "en",
-  "level": "beginner",
-  "estimatedMinutes": 15,
-  "order": 1,
-  "learningObjectives": [
-    "Explain the difference between a number and a numeral.",
-    "Recognize natural numbers, whole numbers, integers, rational numbers, and real numbers.",
-    "Represent numbers on a number line and compare their values.",
-    "Understand place value, zero, and negative numbers.",
-    "Distinguish exact values from approximations."
-  ],
-  "theme": {
-    "backgroundColor": "#101421",
-    "textColor": "#F5F5F5",
-    "accentColor": "#A6A1FF",
-    "backgroundImageUrl": null,
-    "backgroundOverlayOpacity": 0.25
-  },
-  "blocks": [
+  "lessonId": "math_001",
+  "lessonNumber": 1,
+  "lessonTitle": "Numbers",
+  "lessonType": "Theory",
+  "lessonSubject": "Mathematics",
+  "lessonDescription": "A rigorous but accessible introduction to counting, number systems, fractions, real numbers, and the rules of arithmetic.",
+  "lessonImage": "",
+
+  "section1Title": "What Is a Number?",
+
+  "section1Content": "A number seems like a simple thing until you try to explain what one is. Put three stones on a table, then replace them with three books. Nothing physical is shared between the two groups, yet both have three objects. The number describes that shared quantity, not the objects themselves. We also use numbers for order and measurement. Finishing third in a race is different from owning three bicycles; measuring three metres is different again. The context changes what we are saying, even when the numeral looks familiar. A useful distinction is between a number and a numeral. Three is the mathematical value. The symbols 3, III and binary 11 are different ways of writing it. We will return to this distinction when we look at number bases.",
+
+  "section1Example": "Imagine three coins on a desk. Write their count as 3, III or 11₂. You have changed the notation, not the quantity. Now compare “three coins” with “the third coin”: the first describes how many, the second which one.",
+
+  "section2Title": "Counting and Natural Numbers",
+
+  "section2Content": "When children first count, they usually begin with one, two, three. Each object is matched with one counting word, and the last word gives the size of the collection. This simple procedure rests on an important rule: do not skip an object or count it twice. The familiar counting numbers 1, 2, 3, ... are called natural numbers in many textbooks. Others include zero. Neither convention is a mathematical error, but a careful text should say which convention it follows. Here we use 1, 2, 3, ... unless stated otherwise. Counting leads naturally to addition. Combining two groups tells us how many objects are in the new group. Repeated equal groups lead to multiplication. These ideas become the starting point for arithmetic, although they will later be extended far beyond counting objects.",
+
+  "section2Example": "A shelf holds seven books and another holds four. Together they hold 7 + 4 = 11 books. If a hall has three rows with four chairs in each, there are 3 × 4 = 12 chairs.",
+
+  "section3Title": "Zero and Its Importance",
+
+  "section3Content": "Zero is easy to overlook because it often means that nothing is there. Yet it is one of the most useful numbers we have. If a box is empty, it contains zero pencils. If we add zero to a number, the number stays the same: a + 0 = a. This makes zero the additive identity. It also has a second job in the decimal system. The zero in 205 marks the empty tens place. Without it, 25 is a different number. The position of a digit matters as much as the digit itself. Zero behaves differently in multiplication and division. Any number multiplied by zero gives zero. Division by zero, however, is undefined in ordinary real-number arithmetic. There is no number you can multiply by zero to obtain five, for example.",
+
+  "section3Example": "205 means two hundreds, zero tens and five ones. Compare 19 + 0 = 19 and 19 × 0 = 0. The expression 19 ÷ 0 has no real-number value.",
+
+  "section4Title": "Place Value and Decimal Notation",
+
+  "section4Content": "Our everyday decimal system uses ten digits: 0 through 9. Each position represents a power of ten. Reading a numeral means adding the values contributed by its digits. This is why moving a digit one place to the left multiplies its place value by ten. For whole numbers, the positions from right to left are ones, tens, hundreds, thousands, and so on. To the right of the decimal point come tenths, hundredths, thousandths, and smaller place values. Place value explains algorithms for addition, subtraction, and multiplication. Carrying and borrowing are not magic tricks; they are exchanges between equal quantities, such as ten ones for one ten.",
+
+  "section4Example": "4,307 = 4 × 1000 + 3 × 100 + 0 × 10 + 7. And 12.35 = 1 × 10 + 2 × 1 + 3 × 0.1 + 5 × 0.01.",
+
+  "section5Title": "Other Bases: A Bridge to Computing",
+
+  "section5Content": "Decimal is not the only positional numeral system. Binary, or base two, uses just the digits 0 and 1. Its place values are powers of two: 1, 2, 4, 8, 16, and so on. Hexadecimal, or base sixteen, uses sixteen digit symbols, conventionally 0–9 and A–F. The number itself does not change when its representation changes. What changes is the notation and the rule for interpreting each position. That matters in computing: binary patterns can represent numbers, text, pictures and instructions. When a numeral might be ambiguous, a base label makes its meaning explicit. For instance, 101₂ is five in decimal, not one hundred one.",
+
+  "section5Example": "101₂ = 1 × 4 + 0 × 2 + 1 × 1 = 5₁₀. Similarly, 1010₂ = 8 + 2 = 10₁₀.",
+
+  "section6Title": "Negative Numbers and Integers",
+
+  "section6Content": "A debt, a temperature below freezing, or a displacement in the opposite direction may require negative numbers. The integers include negative whole numbers, zero, and positive whole numbers: ..., −3, −2, −1, 0, 1, 2, 3, ... . On the usual horizontal number line, values increase from left to right. Thus −8 is less than −3, even though eight is greater than three. The sign changes how we compare the values. Subtraction can be interpreted as adding an opposite. For example, 5 − 8 = 5 + (−8) = −3. The sum of a number and its additive inverse is zero: a + (−a) = 0.",
+
+  "section6Example": "A bank account balance of −€20 indicates a debt of €20. If €35 is deposited, the balance becomes −20 + 35 = €15.",
+
+  "section7Title": "Absolute Value and Distance",
+
+  "section7Content": "Absolute value measures a real number’s distance from zero on the number line. We write |a|. Because distance cannot be negative, |a| is always nonnegative. Both 6 and −6 are six units away from zero, so |6| = |−6| = 6. The distance between two numbers a and b is |a − b|. It works whichever number you write first. Absolute value is useful in geometry, error measurement, and later in equations and inequalities. Do not confuse a number’s size as a signed value with its distance from zero. The number −10 is less than −2, but its absolute value is larger.",
+
+  "section7Example": "The distance between −3 and 5 is |5 − (−3)| = |8| = 8 units. The distance between 5 and −3 is the same.",
+
+  "section8Title": "Fractions and Rational Numbers",
+
+  "section8Content": "Whole numbers cannot describe every share or measurement. A fraction a/b, with b not equal to zero, expresses a ratio. A rational number is any number that can be written as a ratio of two integers with a nonzero denominator. Integers themselves are rational: 5 = 5/1. Equivalent fractions represent the same value. Multiplying both numerator and denominator by the same nonzero number preserves the ratio. When adding fractions, use a common denominator; when multiplying, multiply numerators and denominators. A fraction may be less than one, equal to one, or greater than one. The denominator does not have to be larger than the numerator.",
+
+  "section8Example": "1/2 = 2/4 = 50/100. For addition, 1/3 + 1/6 = 2/6 + 1/6 = 3/6 = 1/2. And 7/4 = 1.75, which is greater than one.",
+
+  "section9Title": "Decimals, Percentages, and Ratios",
+
+  "section9Content": "Decimal notation is another way to represent numbers, including fractions. A terminating decimal has finitely many digits after the decimal point, such as 0.25. A repeating decimal continues indefinitely with a recurring pattern, such as 0.333... . Both terminating and eventually repeating decimals are rational. A percentage means “per hundred.” To convert a decimal to a percentage, multiply by 100 and add the percent sign. To convert a percentage to a decimal, divide by 100. Ratios compare quantities, but context matters. A 20% increase followed by a 20% decrease does not return to the starting value because the second percentage applies to a different base.",
+
+  "section9Example": "3/4 = 0.75 = 75%. If €100 increases by 20%, it becomes €120. A subsequent 20% decrease gives €120 × 0.8 = €96, not €100.",
+
+  "section10Title": "Irrational Numbers",
+
+  "section10Content": "A fraction of two integers can describe many numbers, but not all of them. The diagonal of a square whose sides each measure one unit is a famous counterexample. By the Pythagorean theorem, its length is √2. No ratio of two integers gives that length exactly. We call such numbers irrational. Pi, written π, is another example. In Euclidean geometry it is the ratio of a circle’s circumference to its diameter. Its decimal digits continue without ending or settling into a repeating pattern. Writing 3.14 is convenient, but it is only an approximation. Be careful with the word “infinite.” A decimal can go on forever and still be rational: 0.333... is exactly 1/3 because the digit repeats.",
+
+  "section10Example": "For a square of side 1, the diagonal satisfies d² = 1² + 1² = 2, so d = √2 ≈ 1.4142. Meanwhile π ≈ 3.1416. The symbol ≈ warns us that these decimals are rounded.",
+
+  "section11Title": "The Families of Numbers",
+
+  "section11Content": "Number systems form a hierarchy. Natural numbers support counting. Integers add negative whole numbers and zero. Rational numbers include ratios of integers. Real numbers include rational and irrational numbers together. Using the convention N = {1, 2, 3, ...}, we have N ⊂ Z ⊂ Q ⊂ R. The notation ⊂ here means that every member of the first set is also a member of the second. Irrational numbers belong to R but not Q. In later studies you will encounter complex numbers, written a + bi, where a and b are real and i² = −1. They extend the real numbers and are important in engineering and physics. For now, our main focus is the real number line.",
+
+  "section11Example": "−4 is an integer, rational number (−4/1), and real number. The number 2/3 is rational and real but not an integer. The number √2 is irrational and real.",
+
+  "section12Title": "Arithmetic Laws and Why They Work",
+
+  "section12Content": "Addition and multiplication obey several useful laws for real numbers. Commutativity means order does not matter: a + b = b + a and ab = ba. Associativity means regrouping does not matter: (a + b) + c = a + (b + c). Distributivity connects multiplication and addition: a(b + c) = ab + ac. You can use this rule to calculate in your head, and you will meet it again in algebra. Identity elements preserve a value: a + 0 = a and a × 1 = a. Subtraction and division are not generally commutative. For example, 8 − 3 differs from 3 − 8. Division by zero is excluded. Understanding the laws helps students check calculations instead of relying only on memorized procedures.",
+
+  "section12Example": "7 × 12 = 7 × (10 + 2) = 70 + 14 = 84. Likewise, 19 × 6 = (20 − 1) × 6 = 120 − 6 = 114.",
+
+  "section13Title": "Comparing, Rounding, and Estimating",
+
+  "section13Content": "There is a difference between an exact answer and a useful approximation. The fraction 1/3 is exact, while 0.33 is a rounded approximation. Rounding is useful when a practical answer does not require every digit or when measurements are inherently uncertain. To round to two decimal places, inspect the third decimal digit. In the usual school rounding rule for nonnegative numbers, if that digit is 5 or more, increase the second decimal digit by one; otherwise leave it unchanged. More advanced contexts may use different tie-breaking conventions. Estimation is a powerful error check. Before trusting a calculator, ask whether the magnitude and sign of the answer are reasonable. Units must also accompany measurements: five meters and five seconds are not interchangeable.",
+
+  "section13Example": "π ≈ 3.14 to two decimal places. A basket costing €9.90, €19.80, and €5.10 should total about €35; the exact total is €34.80.",
+
+  "section14Title": "Numbers in History and Everyday Life",
+
+  "section14Content": "Number systems emerged through long histories of counting, trade, astronomy, calendars, and record keeping across many civilizations. The decimal positional system and the use of zero as a digit developed through mathematical traditions in South Asia and spread through scholarly and commercial exchange, including major contributions in the Islamic world. Today, numbers support financial decisions, medical measurements, scientific experiments, computer programs, maps, and statistics. Yet numbers need interpretation: a figure without units, context, or a clear definition can mislead. The same foundational ideas also connect disciplines. Binary notation is central to computing; numerical evidence supports science; and philosophy asks what mathematical objects are and why mathematical reasoning is reliable.",
+
+  "section14Example": "A weather forecast may report −2 °C, a bank account €125.50, and a computer store the integer 10 as 1010₂. These use different number representations for different purposes.",
+
+  "section15Title": "Putting It Together: Review and Practice",
+
+  "section15Content": "Before moving on, try to explain the ideas without looking back. What is the difference between a number and the symbols used to write it? Why does zero matter in 205? Why is −8 smaller than −3? What separates rational numbers from irrational ones? A reliable way to approach any numerical problem is to identify what the number represents, choose an appropriate operation, and check whether the result makes sense. If the problem involves a measurement, keep the units. If you round a value, say that it is approximate. You do not need to memorize every definition in one sitting. What matters is seeing how the ideas connect: counting, zero, negative numbers, fractions and the real number line are successive ways of describing more of the mathematical world.",
+
+  "section15Example": "Check yourself: −5 < −2; 3/8 = 0.375; binary 1101₂ equals decimal 13; and 2/3 + 1/6 = 5/6. Try to explain each answer in a sentence.",
+
+  "quiz": [
     {
-      "id": "intro",
-      "type": "paragraph",
-      "text": "Look around you. Three apples, twelve months, a temperature of minus five degrees, and half a pizza all involve numbers. Numbers allow us to describe quantity, order, change, and relationships with precision. They are among the most useful ideas humanity has developed."
+      "question": "What is the difference between a number and a numeral?",
+      "optionA": "A number is an abstract value; a numeral represents it.",
+      "optionB": "A numeral must be larger than a number.",
+      "optionC": "Numbers exist only when written.",
+      "optionD": "There is no difference in any context.",
+      "correctAnswer": "A",
+      "explanation": "The mathematical object is distinct from its written representation."
     },
     {
-      "id": "definition",
-      "type": "definition",
-      "term": "Number",
-      "text": "A number is an abstract mathematical object used to describe quantities, positions, measurements, or relationships. The written symbols we use to express numbers are called numerals."
+      "question": "Which sequence contains natural counting numbers?",
+      "optionA": "−3, −2, −1",
+      "optionB": "1, 2, 3, 4",
+      "optionC": "1/2, 1/3, 1/4",
+      "optionD": "√2, π",
+      "correctAnswer": "B",
+      "explanation": "The counting numbers begin 1, 2, 3, ... under a common convention."
     },
     {
-      "id": "numeral-example",
-      "type": "example",
-      "title": "Number versus numeral",
-      "text": "Imagine three apples on a table. The quantity is three. We can write that quantity as 3 in decimal notation, III in Roman numerals, or 11 in binary notation. The symbols differ, but the quantity is the same."
+      "question": "What is the value of the 3 in 4,307?",
+      "optionA": "3",
+      "optionB": "30",
+      "optionC": "300",
+      "optionD": "3000",
+      "correctAnswer": "C",
+      "explanation": "The 3 occupies the hundreds place."
     },
     {
-      "id": "counting",
-      "type": "sectionHeading",
-      "text": "1. Counting and natural numbers"
+      "question": "What is 101₂ in decimal?",
+      "optionA": "5",
+      "optionB": "101",
+      "optionC": "6",
+      "optionD": "4",
+      "correctAnswer": "A",
+      "explanation": "1×4 + 0×2 + 1×1 = 5."
     },
     {
-      "id": "natural",
-      "type": "paragraph",
-      "text": "Counting begins with one object, then two, then three. The counting numbers 1, 2, 3, 4, ... are called natural numbers in one common convention. Some textbooks also include 0 in the natural numbers, so always check the convention being used."
+      "question": "Which number is smaller?",
+      "optionA": "−2",
+      "optionB": "−8",
+      "optionC": "They are equal",
+      "optionD": "Neither can be compared",
+      "correctAnswer": "B",
+      "explanation": "−8 lies to the left of −2 on the number line."
     },
     {
-      "id": "natural-example",
-      "type": "example",
-      "title": "Counting a collection",
-      "text": "If a basket contains 5 oranges and you add 2 more, it contains 7 oranges. We write this as 5 + 2 = 7. The equation expresses a relationship between quantities."
+      "question": "What is |−7|?",
+      "optionA": "−7",
+      "optionB": "0",
+      "optionC": "14",
+      "optionD": "7",
+      "correctAnswer": "D",
+      "explanation": "Absolute value measures distance from zero."
     },
     {
-      "id": "zero-heading",
-      "type": "sectionHeading",
-      "text": "2. Why zero matters"
+      "question": "Which is equal to 3/4?",
+      "optionA": "0.34",
+      "optionB": "0.75",
+      "optionC": "0.25",
+      "optionD": "1.25",
+      "correctAnswer": "B",
+      "explanation": "3 divided by 4 equals 0.75."
     },
     {
-      "id": "zero",
-      "type": "paragraph",
-      "text": "Zero represents the absence of a quantity in counting contexts, but it is also a number with important mathematical properties. It is the additive identity: adding zero does not change a number. In positional notation, zero can also hold a place, making 205 different from 25."
+      "question": "What is 1/3 + 1/6?",
+      "optionA": "1/2",
+      "optionB": "2/9",
+      "optionC": "1/9",
+      "optionD": "2/6",
+      "correctAnswer": "A",
+      "explanation": "2/6 + 1/6 = 3/6 = 1/2."
     },
     {
-      "id": "zero-equation",
-      "type": "equation",
-      "latex": "a+0=a",
-      "plainText": "a + 0 = a",
-      "caption": "Adding zero leaves any number unchanged."
+      "question": "Which is an irrational number?",
+      "optionA": "0.5",
+      "optionB": "−4",
+      "optionC": "√2",
+      "optionD": "3/7",
+      "correctAnswer": "C",
+      "explanation": "√2 cannot be expressed as a ratio of integers."
     },
     {
-      "id": "place-value",
-      "type": "example",
-      "title": "Place value",
-      "text": "The numeral 347 means 3 hundreds, 4 tens, and 7 ones: 300 + 40 + 7. A digit's position determines its contribution to the number."
+      "question": "Which statement about π is accurate?",
+      "optionA": "π equals 3.14 exactly.",
+      "optionB": "π is an integer.",
+      "optionC": "π is rational.",
+      "optionD": "π is approximately 3.14.",
+      "correctAnswer": "D",
+      "explanation": "3.14 is an approximation of the exact irrational number π."
     },
     {
-      "id": "negatives-heading",
-      "type": "sectionHeading",
-      "text": "3. Negative numbers and the number line"
+      "question": "Which set contains both 2/3 and √2?",
+      "optionA": "Integers",
+      "optionB": "Real numbers",
+      "optionC": "Natural numbers",
+      "optionD": "Rational numbers",
+      "correctAnswer": "B",
+      "explanation": "The real numbers include both rational and irrational numbers."
     },
     {
-      "id": "negatives",
-      "type": "paragraph",
-      "text": "Counting alone cannot describe every situation. A temperature of -5 degrees Celsius is below zero, and a balance of -20 euros may represent a debt. Integers include negative whole numbers, zero, and positive whole numbers. On a number line, values increase as you move right."
+      "question": "Which property justifies 4(5+2) = 4×5 + 4×2?",
+      "optionA": "Commutative property",
+      "optionB": "Associative property",
+      "optionC": "Distributive property",
+      "optionD": "Additive identity",
+      "correctAnswer": "C",
+      "explanation": "Multiplication distributes over addition."
     },
     {
-      "id": "number-line",
-      "type": "numberLine",
-      "min": -5,
-      "max": 5,
-      "step": 1,
-      "highlightValues": [-3, 0, 4],
-      "caption": "-3 lies to the left of 0, while 4 lies to the right. Therefore -3 < 0 < 4."
+      "question": "What is 25% of 80?",
+      "optionA": "20",
+      "optionB": "25",
+      "optionC": "40",
+      "optionD": "60",
+      "correctAnswer": "A",
+      "explanation": "0.25 × 80 = 20."
     },
     {
-      "id": "fractions-heading",
-      "type": "sectionHeading",
-      "text": "4. Fractions, decimals, and rational numbers"
+      "question": "What is 3/8 in decimal form?",
+      "optionA": "0.38",
+      "optionB": "0.83",
+      "optionC": "0.625",
+      "optionD": "0.375",
+      "correctAnswer": "D",
+      "explanation": "3 divided by 8 is 0.375."
     },
     {
-      "id": "rationals",
-      "type": "paragraph",
-      "text": "A whole number is not always enough. If a pizza is divided into four equal slices and you eat one, you have eaten one quarter. Rational numbers are numbers that can be written as a/b, where a and b are integers and b is not zero. Fractions such as 1/4 and decimals such as 0.25 can represent the same number."
+      "question": "Which operation is undefined in ordinary real-number arithmetic?",
+      "optionA": "5 + 0",
+      "optionB": "5 × 0",
+      "optionC": "5 ÷ 0",
+      "optionD": "0 − 5",
+      "correctAnswer": "C",
+      "explanation": "There is no real x such that 0×x = 5."
     },
     {
-      "id": "rational-equation",
-      "type": "equation",
-      "latex": "\\frac{1}{4}=0.25=25\\%",
-      "plainText": "1/4 = 0.25 = 25%",
-      "caption": "Three notations for the same proportion."
-    },
-    {
-      "id": "irrationals-heading",
-      "type": "sectionHeading",
-      "text": "5. Numbers that cannot be written as fractions"
-    },
-    {
-      "id": "irrationals",
-      "type": "paragraph",
-      "text": "Not every point on the number line corresponds to a fraction of integers. For example, the square root of 2 and pi are irrational numbers. Their decimal expansions never terminate or repeat in a fixed pattern. Rational and irrational numbers together form the real numbers."
-    },
-    {
-      "id": "approximation",
-      "type": "highlight",
-      "title": "Exact versus approximate",
-      "text": "The symbol pi denotes an exact number. Writing pi ≈ 3.14 gives an approximation, not an equality. Likewise, √2 ≈ 1.414. Precision matters in science, engineering, and everyday measurement."
-    },
-    {
-      "id": "sets-heading",
-      "type": "sectionHeading",
-      "text": "6. How number systems fit together"
-    },
-    {
-      "id": "sets",
-      "type": "comparison",
-      "items": [
-        {"name": "Natural numbers", "symbol": "N", "examples": "1, 2, 3, ...", "note": "Counting numbers; some conventions include 0."},
-        {"name": "Whole numbers", "symbol": "", "examples": "0, 1, 2, 3, ...", "note": "Natural counting values together with zero."},
-        {"name": "Integers", "symbol": "Z", "examples": "..., -2, -1, 0, 1, 2, ...", "note": "Positive and negative whole numbers and zero."},
-        {"name": "Rational numbers", "symbol": "Q", "examples": "-3, 1/2, 0.75", "note": "Can be expressed as a ratio of integers with nonzero denominator."},
-        {"name": "Irrational numbers", "symbol": "", "examples": "√2, π", "note": "Real numbers that cannot be expressed as such a ratio."},
-        {"name": "Real numbers", "symbol": "R", "examples": "-5, 0, 2/3, √2, π", "note": "All rational and irrational numbers."}
-      ]
-    },
-    {
-      "id": "recap",
-      "type": "summary",
-      "title": "What to remember",
-      "points": [
-        "A number is an idea; a numeral is a way to write it.",
-        "Zero is a number and an essential placeholder in our decimal system.",
-        "Negative numbers extend counting to values below zero.",
-        "Fractions and decimals can express parts of a whole.",
-        "Real numbers include both rational and irrational numbers."
-      ]
+      "question": "What does 12.35 mean in place value?",
+      "optionA": "12 + 35",
+      "optionB": "10 + 2 + 0.3 + 0.05",
+      "optionC": "12 + 3 + 5",
+      "optionD": "1 + 2 + 3 + 5",
+      "correctAnswer": "B",
+      "explanation": "The digits after the decimal point represent tenths and hundredths."
     }
-  ],
-  "quiz": {
-    "passingScore": 3,
-    "questions": [
-      {
-        "id": "q1",
-        "type": "multipleChoice",
-        "prompt": "Which statement best explains the difference between a number and a numeral?",
-        "options": [
-          {"id": "a", "text": "A number is a quantity or mathematical object; a numeral is a symbol representing it."},
-          {"id": "b", "text": "A numeral is always larger than a number."},
-          {"id": "c", "text": "Numbers only exist when written down."}
-        ],
-        "correctOptionId": "a",
-        "explanation": "The number three can be written as 3, III, or 11 in binary."
-      },
-      {
-        "id": "q2",
-        "type": "multipleChoice",
-        "prompt": "What is the value of the digit 4 in 347?",
-        "options": [
-          {"id": "a", "text": "4"},
-          {"id": "b", "text": "40"},
-          {"id": "c", "text": "400"}
-        ],
-        "correctOptionId": "b",
-        "explanation": "The 4 is in the tens place, so its value is 4 × 10 = 40."
-      },
-      {
-        "id": "q3",
-        "type": "multipleChoice",
-        "prompt": "Which number is irrational?",
-        "options": [
-          {"id": "a", "text": "0.5"},
-          {"id": "b", "text": "-3"},
-          {"id": "c", "text": "√2"}
-        ],
-        "correctOptionId": "c",
-        "explanation": "√2 cannot be expressed as a ratio of two integers."
-      },
-      {
-        "id": "q4",
-        "type": "multipleChoice",
-        "prompt": "Which inequality is correct?",
-        "options": [
-          {"id": "a", "text": "-3 > 0"},
-          {"id": "b", "text": "-3 < 0"},
-          {"id": "c", "text": "-3 = 0"}
-        ],
-        "correctOptionId": "b",
-        "explanation": "On the number line, -3 is left of 0 and therefore smaller."
-      }
-    ]
-  },
-  "nextLessonId": "math_arithmetic"
+  ]
 }
