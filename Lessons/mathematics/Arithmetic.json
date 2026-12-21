@@ -1,0 +1,237 @@
+{
+  "lessonId": "math_002",
+  "lessonNumber": 2,
+  "lessonTitle": "Arithmetic",
+  "lessonType": "Theory",
+  "lessonSubject": "Mathematics",
+  "lessonDescription": "An accessible, detailed introduction to arithmetic, with explanations, worked examples, and a knowledge check.",
+  "lessonImage": "",
+
+  "section1Title": "What Arithmetic Does",
+
+  "section1Content": "Arithmetic studies operations on numbers. Addition and subtraction describe combining and comparing quantities; multiplication and division describe scaling and sharing. Although calculators handle large computations, understanding the operations is essential for deciding which calculation a problem requires and for checking whether an answer is sensible.",
+
+  "section1Example": "A shop sells three items for €4 each. Multiplication gives 3 × 4 = €12. Paying €20 leaves €8 change.",
+
+  "section2Title": "Addition and Place Value",
+
+  "section2Content": "When adding multi-digit numbers, align equal place values. Add ones to ones, tens to tens, and so forth. Carrying is simply exchanging ten units of one place for one unit of the next. Addition is commutative and associative, so we can reorder and regroup addends without changing the sum.",
+
+  "section2Example": "268 + 157: ones 8 + 7 = 15, write 5 and carry 1 ten; tens 6 + 5 + 1 = 12, write 2 and carry 1 hundred; hundreds 2 + 1 + 1 = 4. Result: 425.",
+
+  "section3Title": "Subtraction and Difference",
+
+  "section3Content": "Subtraction measures a difference or removes a quantity. Unlike addition, it is not commutative: 9 − 4 and 4 − 9 have different values. Borrowing in column subtraction means exchanging one unit of a higher place for ten units of a lower place. Check a subtraction by adding the difference to the smaller number.",
+
+  "section3Example": "402 − 178 = 224. Check: 224 + 178 = 402.",
+
+  "section4Title": "Multiplication as Scaling",
+
+  "section4Content": "Multiplication can mean repeated equal groups, but it also scales quantities. Multiplying by 2 doubles a value; multiplying by 1/2 halves it. The distributive law allows us to split a difficult product into easier pieces. It is the reason standard multiplication methods work.",
+
+  "section4Example": "17 × 6 = (10 + 7) × 6 = 60 + 42 = 102. Multiplying €40 by 1.5 gives €60.",
+
+  "section5Title": "Division and Remainders",
+
+  "section5Content": "Division asks how many equal groups fit into a quantity or how much belongs in each group. A division can produce a whole-number quotient with a remainder. For integers a and positive b, we can write a = bq + r, with 0 ≤ r < b. Division by zero is undefined.",
+
+  "section5Example": "23 ÷ 5 gives quotient 4 and remainder 3 because 23 = 5 × 4 + 3.",
+
+  "section6Title": "Factors and Multiples",
+
+  "section6Content": "A factor divides a number without a remainder. A multiple is a product of that number and an integer. These ideas help us simplify fractions, find common denominators, and understand divisibility. A prime number greater than one has exactly two positive factors: one and itself.",
+
+  "section6Example": "The positive factors of 12 are 1, 2, 3, 4, 6, 12. The first positive multiples of 5 are 5, 10, 15, 20.",
+
+  "section7Title": "Prime Factorization",
+
+  "section7Content": "Every integer greater than one can be written as a product of primes, uniquely apart from their order. Prime factorization helps find the greatest common divisor and least common multiple. It also reveals whether a fraction can be simplified.",
+
+  "section7Example": "60 = 2 × 2 × 3 × 5 = 2² × 3 × 5. The greatest common divisor of 60 and 36 is 12.",
+
+  "section8Title": "Fractions and Equivalent Forms",
+
+  "section8Content": "A fraction describes a ratio with a nonzero denominator. Equivalent fractions are made by multiplying numerator and denominator by the same nonzero value. Reducing a fraction means dividing both by a common factor. Fractions are numbers, not merely instructions to cut objects into pieces.",
+
+  "section8Example": "12/18 simplifies to 2/3 by dividing top and bottom by 6. The fractions 2/3 and 4/6 have the same value.",
+
+  "section9Title": "Adding and Subtracting Fractions",
+
+  "section9Content": "Fractions must have a common denominator before their numerators can be added or subtracted. Find a common multiple of the denominators, rewrite the fractions, then combine the numerators. Simplify the result when possible.",
+
+  "section9Example": "1/4 + 2/3 = 3/12 + 8/12 = 11/12. For subtraction, 3/4 − 1/6 = 9/12 − 2/12 = 7/12.",
+
+  "section10Title": "Multiplying and Dividing Fractions",
+
+  "section10Content": "To multiply fractions, multiply the numerators and denominators. To divide by a nonzero fraction, multiply by its reciprocal. Cancelling common factors before multiplying can keep the arithmetic manageable. A fraction divided by zero is still undefined.",
+
+  "section10Example": "(2/3) × (9/10) = 18/30 = 3/5. And (3/4) ÷ (2/5) = (3/4) × (5/2) = 15/8.",
+
+  "section11Title": "Decimals and Rounding",
+
+  "section11Content": "Decimal digits represent tenths, hundredths, and smaller powers of ten. Align decimal points for addition and subtraction. For multiplication, estimate the size of the answer before placing the decimal point. Rounding gives an approximation; retain enough digits for the purpose of the calculation.",
+
+  "section11Example": "2.35 + 0.7 = 3.05. The product 1.2 × 0.3 = 0.36, which is reasonable because both factors are close to one and less than two.",
+
+  "section12Title": "Percentages",
+
+  "section12Content": "Percent means per hundred. Convert a percentage to a decimal by dividing by 100. To find a percentage of a quantity, multiply the quantity by that decimal. A percentage change must be calculated relative to the original value, not the final one.",
+
+  "section12Example": "15% of €80 is 0.15 × 80 = €12. An increase from 50 to 60 is (60 − 50)/50 = 20%.",
+
+  "section13Title": "Powers and Roots",
+
+  "section13Content": "A power represents repeated multiplication of the same factor. The exponent tells us how many factors appear. Square roots reverse squaring for nonnegative numbers: √a is the nonnegative number whose square is a. Be careful: √9 = 3, while the equation x² = 9 has two solutions, 3 and −3.",
+
+  "section13Example": "2⁵ = 32. Since 7² = 49, √49 = 7. Also 10³ = 1000.",
+
+  "section14Title": "Order of Operations",
+
+  "section14Content": "Parentheses, exponents, multiplication and division, then addition and subtraction establish the conventional order of evaluation. Multiplication and division have equal priority and are handled from left to right, as are addition and subtraction. Writing intermediate steps prevents accidental changes in meaning.",
+
+  "section14Example": "18 − 2 × (3 + 4) = 18 − 2 × 7 = 4. By contrast, (18 − 2) × 7 = 112.",
+
+  "section15Title": "Arithmetic in Everyday Decisions",
+
+  "section15Content": "Good arithmetic includes choosing an operation, checking units, estimating first, and interpreting the result. Bills, discounts, recipes, travel times, and budgets all rely on these habits. The final check is whether the answer fits the situation, not merely whether the calculation was performed correctly.",
+
+  "section15Example": "A €120 jacket with a 25% discount costs 120 × 0.75 = €90. A further 10% discount would make it €81, not €78.",
+
+  "quiz": [
+    {
+      "question": "What is 268 + 157?",
+      "optionA": "415",
+      "optionB": "425",
+      "optionC": "435",
+      "optionD": "445",
+      "correctAnswer": "B",
+      "explanation": "The correct answer is 425. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is 23 divided by 5 with remainder?",
+      "optionA": "4 remainder 3",
+      "optionB": "5 remainder 2",
+      "optionC": "3 remainder 4",
+      "optionD": "4 remainder 1",
+      "correctAnswer": "A",
+      "explanation": "The correct answer is 4 remainder 3. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Simplify 12/18.",
+      "optionA": "3/4",
+      "optionB": "4/5",
+      "optionC": "2/3",
+      "optionD": "6/9 only",
+      "correctAnswer": "C",
+      "explanation": "The correct answer is 2/3. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is 1/4 + 2/3?",
+      "optionA": "3/7",
+      "optionB": "9/12",
+      "optionC": "5/6",
+      "optionD": "11/12",
+      "correctAnswer": "D",
+      "explanation": "The correct answer is 11/12. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is 15% of 80?",
+      "optionA": "12",
+      "optionB": "15",
+      "optionC": "20",
+      "optionD": "8",
+      "correctAnswer": "A",
+      "explanation": "The correct answer is 12. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is 2⁵?",
+      "optionA": "10",
+      "optionB": "32",
+      "optionC": "25",
+      "optionD": "16",
+      "correctAnswer": "B",
+      "explanation": "The correct answer is 32. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Which statement best reflects the section “Prime Factorization”?",
+      "optionA": "Every integer greater than one can be written as a product of primes, uniquely apart from their order.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Fractions and Equivalent Forms”?",
+      "optionA": "A fraction describes a ratio with a nonzero denominator.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Adding and Subtracting Fractions”?",
+      "optionA": "Fractions must have a common denominator before their numerators can be added or subtracted.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Multiplying and Dividing Fractions”?",
+      "optionA": "To multiply fractions, multiply the numerators and denominators.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Decimals and Rounding”?",
+      "optionA": "Decimal digits represent tenths, hundredths, and smaller powers of ten.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Percentages”?",
+      "optionA": "Percent means per hundred.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Powers and Roots”?",
+      "optionA": "A power represents repeated multiplication of the same factor.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Order of Operations”?",
+      "optionA": "Parentheses, exponents, multiplication and division, then addition and subtraction establish the conventional order of evaluation.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Arithmetic in Everyday Decisions”?",
+      "optionA": "Good arithmetic includes choosing an operation, checking units, estimating first, and interpreting the result.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    }
+  ]
+}
