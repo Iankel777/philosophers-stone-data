@@ -1,0 +1,237 @@
+{
+  "lessonId": "math_006",
+  "lessonNumber": 6,
+  "lessonTitle": "Trigonometry",
+  "lessonType": "Theory",
+  "lessonSubject": "Mathematics",
+  "lessonDescription": "Learn how angles and lengths are connected, from right-triangle ratios and the unit circle to identities, periodic graphs, and the laws of sines and cosines. Includes worked examples and a detailed quiz.",
+  "lessonImage": "",
+
+  "section1Title": "Angles and Triangles",
+
+  "section1Content": "Trigonometry relates angles to lengths. It begins with right triangles, where one angle is 90°, but extends to circles, waves, and periodic motion. A triangle’s side names depend on which acute angle you are considering. The hypotenuse is always opposite the right angle. The word trigonometry refers to measuring triangles, but the subject is much broader. It provides a language for direction, rotation, oscillation, and repeating patterns. A right triangle is the easiest place to begin because its side ratios depend only on an acute angle, not on the overall size of the triangle. Before using a formula, identify the angle of interest and mark the right angle. The hypotenuse is the longest side and never changes its name; opposite and adjacent depend on the angle you choose. If you switch the reference angle, those two labels switch.",
+
+  "section1Example": "In a right triangle, the two acute angles add to 90°. If one is 35°, the other is 55°.",
+
+  "section2Title": "Degrees and Radians",
+
+  "section2Content": "Angles can be measured in degrees or radians. One full turn is 360° or 2π radians. Radians measure angle through arc length divided by radius, making them especially natural in calculus. Convert degrees to radians by multiplying by π/180. A radian is defined by the angle that cuts off an arc equal in length to the radius. Consequently an angle of θ radians subtends arc length s = rθ, provided θ is measured in radians. This simple relation is one reason radians are preferred in advanced mathematics. A wheel of radius 0.5 m turns through 2 radians. A point on its rim travels an arc of length s = 0.5 × 2 = 1 m. If the angle is given in degrees, convert it first.",
+
+  "section2Example": "90° = π/2 radians, 180° = π radians, and 45° = π/4 radians.",
+
+  "section3Title": "Sine, Cosine, and Tangent",
+
+  "section3Content": "For an acute angle θ in a right triangle, sine is opposite over hypotenuse, cosine is adjacent over hypotenuse, and tangent is opposite over adjacent. These ratios depend on the angle, not on the overall size of similar triangles. The three basic ratios follow from similarity: any two right triangles with the same acute angle have corresponding sides in the same proportions. Tangent can also be obtained by dividing sine by cosine, wherever cosine is not zero. Ratios are dimensionless because a length is divided by another length. A right triangle with legs 8 and 15 has hypotenuse 17. For the angle opposite the side of length 8, sin θ = 8/17, cos θ = 15/17 and tan θ = 8/15.",
+
+  "section3Example": "If opposite = 3, adjacent = 4, hypotenuse = 5, then sin θ = 3/5, cos θ = 4/5, and tan θ = 3/4.",
+
+  "section4Title": "Choosing the Right Ratio",
+
+  "section4Content": "Identify the known sides and the side you need before choosing sine, cosine, or tangent. Draw the triangle and label the angle. The common mnemonic SOH-CAH-TOA is useful, but understanding which side is opposite or adjacent is more important than memorizing letters. Start with what you know. If you have an angle and the hypotenuse and need the opposite side, sine is the direct choice. If you have the adjacent side and need the opposite side, tangent is usually simpler. Rearrange the equation before substituting numbers, and make sure the answer has a plausible length. A ladder 6 m long makes a 70° angle with the ground. Its vertical reach is 6 sin70° ≈ 5.64 m, ignoring the ladder’s thickness. It cannot reach higher than its own length.",
+
+  "section4Example": "Given an angle of 30° and hypotenuse 10, the opposite side is 10 sin 30° = 5.",
+
+  "section5Title": "Finding Unknown Angles",
+
+  "section5Content": "Inverse trigonometric functions recover an angle from a suitable ratio. For example, arctan(opposite/adjacent) gives an angle in a right triangle when both lengths are positive. Be sure the calculator is in the intended degree or radian mode. The inverse notation sin⁻¹, cos⁻¹ and tan⁻¹ means an inverse function, not a reciprocal. Calculators usually return a principal angle, so the geometric setting determines whether that answer is appropriate. In a right triangle, the relevant acute angle lies between 0° and 90°. If a ramp rises 1.2 m over a horizontal run of 8 m, tan θ = 1.2/8 = 0.15, so θ = arctan(0.15) ≈ 8.53°. Check that the calculator is in degree mode.",
+
+  "section5Example": "If opposite = 5 and adjacent = 5, tan θ = 1, so θ = 45°.",
+
+  "section6Title": "The Unit Circle",
+
+  "section6Content": "The unit circle has radius one and center at the origin. A point at angle θ has coordinates (cos θ, sin θ). This definition extends sine and cosine beyond acute angles to all real angles, including negative angles and angles greater than one full turn. On the unit circle, cosine is the horizontal coordinate and sine the vertical coordinate. This makes the signs of the functions easy to understand and explains why their values stay between −1 and 1. Angles can rotate clockwise or counterclockwise, and angles separated by a full turn end at the same point. At 210°, the reference angle is 30° and the point lies in the third quadrant. Therefore cos210° = −√3/2 and sin210° = −1/2.",
+
+  "section6Example": "At 0°, the point is (1, 0). At 90°, it is (0, 1). At 180°, it is (−1, 0).",
+
+  "section7Title": "Signs in the Quadrants",
+
+  "section7Content": "The signs of sine and cosine follow the signs of the unit-circle coordinates. Sine is positive above the horizontal axis, cosine to the right of the vertical axis. Tangent is their ratio where cosine is nonzero. A reference angle is the acute angle between the terminal side of an angle and the horizontal axis. It helps recover the magnitude of a trigonometric value while the quadrant determines its sign. In quadrant I both sine and cosine are positive; in II only sine is positive; in III both are negative; in IV only cosine is positive. At 330°, the reference angle is 30°. Since the point lies in quadrant IV, sin330° = −1/2 and cos330° = √3/2. Their ratio gives tan330° = −1/√3.",
+
+  "section7Example": "At 150°, sine is positive and cosine is negative, so tangent is negative.",
+
+  "section8Title": "Special Angles",
+
+  "section8Content": "Several angles have exact trigonometric values derived from familiar triangles. Knowing 30°, 45°, and 60° provides useful reference points and helps check calculator answers. Exact values involving square roots are often preferable to early rounding. Exact special-angle values come from two geometric constructions. Cutting an equilateral triangle in half gives a 30°–60°–90° triangle with side ratio 1:√3:2. Cutting a square along its diagonal gives a 45°–45°–90° triangle with side ratio 1:1:√2. For a 30°–60°–90° triangle with hypotenuse 10, the side opposite 30° is 5 and the side opposite 60° is 5√3. No calculator is needed.",
+
+  "section8Example": "sin 30° = 1/2, cos 60° = 1/2, and sin 45° = cos 45° = √2/2.",
+
+  "section9Title": "Trigonometric Identities",
+
+  "section9Content": "An identity is an equation true for all values in its domain. The Pythagorean identity sin²θ + cos²θ = 1 follows from the unit circle. It can help simplify expressions and recover one ratio when another is known, though signs still depend on the angle. The identity sin²θ + cos²θ = 1 is a direct consequence of x² + y² = 1 on the unit circle. Dividing by cos²θ, where cosθ ≠ 0, gives 1 + tan²θ = sec²θ. An identity can simplify an expression, but dividing by a function requires checking where that function is zero. If cosθ = −3/5 and θ is in quadrant II, sin²θ = 1 − 9/25 = 16/25. Sine is positive in quadrant II, so sinθ = 4/5.",
+
+  "section9Example": "If sin θ = 3/5 and θ is acute, cos θ = √(1 − 9/25) = 4/5.",
+
+  "section10Title": "Graphs of Sine and Cosine",
+
+  "section10Content": "Sine and cosine repeat their values every 2π radians. Their graphs oscillate between −1 and 1, with amplitude one and period 2π in the basic forms. Shifts and scaling model periodic phenomena such as tides, sound, and rotating machinery. A periodic function repeats after a fixed input interval. For y = A sin(Bx + C) + D, the amplitude is |A|, the period is 2π/|B| when B ≠ 0, and D shifts the midline vertically. The horizontal shift can be found by rewriting the argument as B(x − h). For y = 3 sin(2x − π) + 1, the amplitude is 3, period π, midline y = 1, and horizontal shift π/2 to the right.",
+
+  "section10Example": "For y = 2 sin x, the amplitude is 2. For y = sin(2x), the period is π.",
+
+  "section11Title": "Tangent and Its Graph",
+
+  "section11Content": "Tangent is sin θ divided by cos θ, so it is undefined where cos θ = 0. Its graph repeats every π radians and has vertical asymptotes. Unlike sine and cosine, tangent is not bounded between −1 and 1. Because tangent is a quotient, its graph has vertical asymptotes at odd multiples of π/2. It increases through zero on each interval between consecutive asymptotes and repeats after π. This behavior makes tangent useful for slopes and angles but unsuitable for modelling bounded oscillations. tan(π/4) = 1, tan(0) = 0, and tan(π/2) is undefined. The graph rises without bound as x approaches π/2 from the left.",
+
+  "section11Example": "tan 45° = 1, while tan 90° is undefined.",
+
+  "section12Title": "Solving Trigonometric Equations",
+
+  "section12Content": "Trigonometric equations often have many solutions because the functions repeat. Solve for a reference angle, identify appropriate quadrants, and include periodic repetitions when the problem asks for all solutions. Always state the interval if only a restricted range is wanted. When solving sinθ = c, first decide whether c lies between −1 and 1. Find the reference angle, then use quadrant signs to locate solutions. Finally include the correct period. Sine and cosine repeat every 360°, while tangent repeats every 180° when using degrees. Solve cosθ = −1/2 for 0° ≤ θ < 360°. The reference angle is 60°, and cosine is negative in quadrants II and III, so θ = 120° or 240°.",
+
+  "section12Example": "On 0° ≤ θ < 360°, sin θ = 1/2 at θ = 30° and θ = 150°.",
+
+  "section13Title": "Law of Sines",
+
+  "section13Content": "The law of sines applies to any triangle, not just right triangles. It relates each side to the sine of its opposite angle. The ambiguous case can produce two possible triangles, so a calculation must be checked against the given conditions. The law of sines states a/sin A = b/sin B = c/sin C, with sides opposite their named angles. It is particularly useful when two angles and one side are known. With two sides and a non-included angle, the ambiguous SSA case may yield zero, one, or two valid triangles. If A = 30°, B = 45° and a = 8 cm, then b = 8 sin45°/sin30° = 8√2 cm ≈ 11.31 cm. The third angle is 105°.",
+
+  "section13Example": "In a triangle, if a/sin A = 10 and sin B = 0.6, then b = 6.",
+
+  "section14Title": "Law of Cosines",
+
+  "section14Content": "The law of cosines generalizes the Pythagorean theorem to any triangle. It is useful when two sides and the included angle are known or when all three sides are known. At a right angle, the cosine term vanishes and the formula reduces to Pythagoras. The law of cosines states c² = a² + b² − 2ab cos C, where C is the included angle between sides a and b. It generalizes Pythagoras: if C = 90°, then cos C = 0. When all three side lengths are known, rearranging the law can determine an angle. A triangle has sides 7 and 9 enclosing an angle of 60°. The opposite side satisfies c² = 49 + 81 − 2(7)(9)(1/2) = 67, so c = √67 ≈ 8.19.",
+
+  "section14Example": "For sides a = 3, b = 4 and included angle 60°, c² = 3² + 4² − 2×3×4×cos60° = 13, so c = √13.",
+
+  "section15Title": "Applications and Review",
+
+  "section15Content": "Trigonometry can estimate heights, distances, slopes, and periodic motion. A reliable solution begins with a diagram, labels the known quantities, chooses an appropriate ratio or law, and checks units and calculator mode. These habits matter more than memorizing a long formula list. In real applications, draw a diagram and ask whether the situation is truly a right triangle or requires a general-triangle law. Distances, elevations, compass bearings, and periodic measurements often depend on assumptions about level ground, straight paths, or constant motion. Keep the final precision consistent with the measurements provided. A surveyor measures a horizontal distance of 50 m to a tower and an angle of elevation of 40°. The height above the instrument is 50 tan40° ≈ 41.95 m. If the instrument is 1.5 m above ground, the tower is approximately 43.45 m tall.",
+
+  "section15Example": "Standing 20 m from a building with an angle of elevation of 30°, the height above eye level is 20 tan30° ≈ 11.55 m.",
+
+  "quiz": [
+    {
+      "question": "What is the hypotenuse in a right triangle?",
+      "optionA": "The side adjacent to any chosen angle",
+      "optionB": "The side opposite the right angle",
+      "optionC": "Always the shortest side",
+      "optionD": "Any horizontal side",
+      "correctAnswer": "B",
+      "explanation": "The hypotenuse lies opposite the 90° angle and is the longest side."
+    },
+    {
+      "question": "Convert 90° to radians.",
+      "optionA": "π",
+      "optionB": "2π",
+      "optionC": "π/2",
+      "optionD": "π/4",
+      "correctAnswer": "C",
+      "explanation": "90 × π/180 = π/2 radians."
+    },
+    {
+      "question": "For a right triangle, which ratio equals tangent?",
+      "optionA": "Opposite/adjacent",
+      "optionB": "Adjacent/hypotenuse",
+      "optionC": "Hypotenuse/opposite",
+      "optionD": "Adjacent/opposite",
+      "correctAnswer": "A",
+      "explanation": "Tangent is opposite side divided by adjacent side."
+    },
+    {
+      "question": "A 10 m hypotenuse makes a 30° angle with the ground. How high is the opposite side?",
+      "optionA": "10 m",
+      "optionB": "8.66 m",
+      "optionC": "2.5 m",
+      "optionD": "5 m",
+      "correctAnswer": "D",
+      "explanation": "Height = 10 sin30° = 5 m."
+    },
+    {
+      "question": "Which function recovers an acute angle from opposite/adjacent?",
+      "optionA": "arcsin",
+      "optionB": "arctan",
+      "optionC": "arccos",
+      "optionD": "cos",
+      "correctAnswer": "B",
+      "explanation": "θ = arctan(opposite/adjacent)."
+    },
+    {
+      "question": "What is the unit-circle point at 180°?",
+      "optionA": "(0,1)",
+      "optionB": "(1,0)",
+      "optionC": "(−1,0)",
+      "optionD": "(0,−1)",
+      "correctAnswer": "C",
+      "explanation": "Cosine is −1 and sine is 0 at 180°."
+    },
+    {
+      "question": "What is the sign of sin330°?",
+      "optionA": "Negative",
+      "optionB": "Positive",
+      "optionC": "Zero",
+      "optionD": "Undefined",
+      "correctAnswer": "A",
+      "explanation": "330° lies in quadrant IV, where sine is negative."
+    },
+    {
+      "question": "What is sin45° exactly?",
+      "optionA": "1/2",
+      "optionB": "√3/2",
+      "optionC": "1",
+      "optionD": "√2/2",
+      "correctAnswer": "D",
+      "explanation": "A 45°–45°–90° triangle has sides in ratio 1:1:√2."
+    },
+    {
+      "question": "If cosθ = −3/5 and θ is in quadrant II, what is sinθ?",
+      "optionA": "−4/5",
+      "optionB": "4/5",
+      "optionC": "3/5",
+      "optionD": "−3/5",
+      "correctAnswer": "B",
+      "explanation": "Use sin²θ + cos²θ = 1, then choose the positive sign in quadrant II."
+    },
+    {
+      "question": "What is the period of y = sin(2x)?",
+      "optionA": "2π",
+      "optionB": "4π",
+      "optionC": "π",
+      "optionD": "π/2",
+      "correctAnswer": "C",
+      "explanation": "Period = 2π/2 = π."
+    },
+    {
+      "question": "At which angle is tangent undefined?",
+      "optionA": "90°",
+      "optionB": "45°",
+      "optionC": "0°",
+      "optionD": "180°",
+      "correctAnswer": "A",
+      "explanation": "cos90° = 0, and tangent is sine divided by cosine."
+    },
+    {
+      "question": "Solve cosθ = −1/2 for 0° ≤ θ < 360°.",
+      "optionA": "60° and 300°",
+      "optionB": "30° and 150°",
+      "optionC": "90° and 270°",
+      "optionD": "120° and 240°",
+      "correctAnswer": "D",
+      "explanation": "Cosine is negative in quadrants II and III, with reference angle 60°."
+    },
+    {
+      "question": "Which law relates each triangle side to the sine of its opposite angle?",
+      "optionA": "Law of cosines",
+      "optionB": "Law of sines",
+      "optionC": "Pythagorean theorem",
+      "optionD": "Distributive law",
+      "correctAnswer": "B",
+      "explanation": "The law of sines gives a/sin A = b/sin B = c/sin C."
+    },
+    {
+      "question": "For sides 7 and 9 with included angle 60°, what is the square of the opposite side?",
+      "optionA": "130",
+      "optionB": "49",
+      "optionC": "67",
+      "optionD": "81",
+      "correctAnswer": "C",
+      "explanation": "Law of cosines: 49 + 81 − 126(1/2) = 67."
+    },
+    {
+      "question": "A surveyor is 50 m from a tower with angle of elevation 40°. Which expression gives height above the instrument?",
+      "optionA": "50 tan40°",
+      "optionB": "50 sin40°",
+      "optionC": "50 cos40°",
+      "optionD": "50/tan40°",
+      "correctAnswer": "A",
+      "explanation": "Tangent relates the opposite height to the adjacent horizontal distance."
+    }
+  ]
+}
