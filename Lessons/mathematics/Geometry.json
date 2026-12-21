@@ -1,0 +1,237 @@
+{
+  "lessonId": "math_005",
+  "lessonNumber": 5,
+  "lessonTitle": "Geometry",
+  "lessonType": "Theory",
+  "lessonSubject": "Mathematics",
+  "lessonDescription": "Explore the language of shapes and space, from points and angles to triangles, circles, coordinate geometry, surface area, and volume. Each concept is developed through reasoning and worked examples.",
+  "lessonImage": "",
+
+  "section1Title": "Points, Lines, and Planes",
+
+  "section1Content": "Geometry studies shapes, positions, distances, and spatial relationships. A point represents a location without size, a line extends indefinitely in two directions, and a plane is a flat surface extending without boundary. Drawings help us visualize these ideal objects, but the drawings are not the objects themselves. Euclidean geometry is built from a small collection of assumptions, often called postulates. We do not need to prove every starting statement from something earlier; instead, we agree on the basic rules and investigate their consequences. That is why a mathematical point has no thickness even though the dot on your screen does. When sketching a figure, label points with capital letters such as A and B. A segment AB has two endpoints and a measurable length, whereas the complete line through A and B has no endpoints. These distinctions become essential when a proof refers to a line rather than a finite segment.",
+
+  "section1Example": "Two distinct points determine a unique straight line in Euclidean geometry. Three noncollinear points determine a plane.",
+
+  "section2Title": "Segments, Rays, and Angles",
+
+  "section2Content": "A segment is the part of a line between two endpoints; a ray starts at one point and continues in one direction. An angle is formed by two rays with a common endpoint. Degrees are one way to measure angles, with a full turn equal to 360°. Angles are measured by the amount of turning from one ray to another. An acute angle is between 0° and 90°, an obtuse angle between 90° and 180°, and a reflex angle between 180° and 360°. Two angles are complementary if their measures sum to 90° and supplementary if they sum to 180°. Adjacent angles that form a straight line are supplementary. If one is 118°, the other is 62°. Opposite angles formed when two lines cross are equal, so their measures can often be found without measuring them individually.",
+
+  "section2Example": "A right angle measures 90°, a straight angle 180°, and a full turn 360°.",
+
+  "section3Title": "Parallel and Perpendicular Lines",
+
+  "section3Content": "Parallel lines in a Euclidean plane never meet. Perpendicular lines intersect at right angles. When a transversal crosses parallel lines, corresponding and alternate interior angles have predictable relationships. These facts support many geometric proofs. When two parallel lines are cut by a transversal, corresponding angles are equal and alternate interior angles are equal. Interior angles on the same side of the transversal sum to 180°. These relationships depend on the lines being parallel; a sketch that merely looks parallel does not justify applying the rule. Suppose one interior angle is 112°. Its same-side interior partner is 68°, because 112° + 68° = 180°. Its alternate interior partner is 112°. Write down which angle relationship you are using instead of guessing from the drawing.",
+
+  "section3Example": "If two parallel lines are crossed by a transversal and one corresponding angle is 65°, the other corresponding angle is also 65°.",
+
+  "section4Title": "Triangles and Angle Sum",
+
+  "section4Content": "A triangle has three sides and three interior angles. In Euclidean geometry, its interior angles sum to 180°. Triangles can be classified by side lengths or angle types. Understanding their basic properties makes more complex shapes easier to analyze. An equilateral triangle has three equal sides and three 60° angles. An isosceles triangle has at least two equal sides, and the angles opposite those sides are equal. A scalene triangle has no equal sides. By angle, a triangle may be acute, right, or obtuse. The triangle inequality gives another useful restriction: the sum of any two side lengths must be greater than the third. Lengths 2, 3, and 6 cannot form a triangle because 2 + 3 < 6. Lengths 3, 4, and 5 can form a right triangle.",
+
+  "section4Example": "If two angles in a triangle are 45° and 70°, the third is 180° − 45° − 70° = 65°.",
+
+  "section5Title": "Congruence",
+
+  "section5Content": "Congruent figures have the same shape and size, even if one has been moved, rotated, or reflected. Triangle congruence can be established using conditions such as side-side-side or side-angle-side. A drawing alone is not proof that two triangles are congruent. The standard triangle tests include SSS, SAS, ASA, and AAS. The order matters in SAS: the given angle must be between the two known sides. SSA does not generally guarantee congruence, because more than one triangle can sometimes satisfy the same data. Imagine two triangular supports built with sides of lengths 5 cm, 7 cm, and 9 cm. Their shapes must agree up to rigid motion. If you only know two sides and an angle not between them, the remaining shape may not be uniquely determined.",
+
+  "section5Example": "Two triangles with corresponding sides 3, 4, and 5 units are congruent by side-side-side.",
+
+  "section6Title": "Similarity and Scale",
+
+  "section6Content": "Similar figures have the same shape but may differ in size. Corresponding angles are equal and corresponding side lengths share a constant ratio called the scale factor. Areas scale by the square of the factor, and volumes by its cube. For similar triangles, ratios of corresponding lengths are equal. This makes indirect measurement possible: a small model can represent a large building, or a shadow can help estimate height. Remember that scaling affects different quantities differently: doubling lengths multiplies area by four and volume by eight. A 1.5 m pole casts a 2 m shadow at the same moment a tree casts a 10 m shadow. Under the same sunlight angle on level ground, similar triangles give tree height/10 = 1.5/2. The tree is 7.5 m tall.",
+
+  "section6Example": "If a triangle with sides 3, 4, 5 is enlarged by a factor of 2, its sides become 6, 8, 10 and its area becomes four times as large.",
+
+  "section7Title": "Quadrilaterals",
+
+  "section7Content": "A quadrilateral has four sides. Rectangles have four right angles; squares are rectangles with equal sides; parallelograms have two pairs of parallel sides. Properties overlap, so classification is often hierarchical rather than exclusive. The interior angles of every Euclidean quadrilateral sum to 360°. A rhombus has four equal sides, but its angles need not be right angles. A trapezoid is usually defined as having at least one pair of parallel sides in some conventions, or exactly one pair in others. It is worth checking the textbook convention. A parallelogram with base 8 cm and perpendicular height 5 cm has area 40 cm², regardless of how slanted it looks. Its side length is not automatically the height. A square is both a rectangle and a rhombus.",
+
+  "section7Example": "Every square is a rectangle, but a rectangle with side lengths 3 and 5 is not a square.",
+
+  "section8Title": "Perimeter",
+
+  "section8Content": "Perimeter measures the total distance around a two-dimensional figure. It is a length, so its units are metres, centimetres, and so on. For irregular polygons, add the lengths of the boundary segments. Do not confuse perimeter with area, which measures the region inside. Perimeter is a one-dimensional measure even when the figure encloses a large area. Two shapes can have equal perimeters but different areas. For a circle, the boundary length is called circumference and equals 2πr, where r is the radius. A 4-by-6 rectangle has perimeter 20 units and area 24 square units. A 2-by-8 rectangle also has perimeter 20 units, but its area is only 16 square units. Knowing perimeter alone does not determine area.",
+
+  "section8Example": "A rectangle 8 cm long and 3 cm wide has perimeter 2(8 + 3) = 22 cm.",
+
+  "section9Title": "Area of Rectangles and Triangles",
+
+  "section9Content": "Area measures the amount of two-dimensional space enclosed by a figure. A rectangle has area length times width. A triangle has area one-half base times perpendicular height. The height must be measured at a right angle to the chosen base. The formula for a triangle follows from a rectangle or parallelogram: two matching triangles can be arranged to make a parallelogram with the same base and height. That explains the factor of one half rather than leaving it as a rule to memorize. The area of a parallelogram is base times perpendicular height. For a trapezoid with parallel bases 6 cm and 10 cm and perpendicular height 4 cm, area = (6 + 10) × 4 / 2 = 32 cm². This formula averages the two parallel base lengths and multiplies by the height.",
+
+  "section9Example": "A triangle with base 10 cm and perpendicular height 6 cm has area 1/2 × 10 × 6 = 30 cm².",
+
+  "section10Title": "Circles",
+
+  "section10Content": "A circle is the set of points at a fixed distance from its center. That distance is the radius, and the diameter is twice the radius. Circumference measures the boundary length; area measures the enclosed region. Both formulas involve π. The number π is constant for all Euclidean circles, approximately 3.14159. Doubling the radius doubles the circumference but quadruples the area. A sector is a fraction of a circle determined by its central angle. For an angle θ in degrees, sector area = (θ/360)πr². A circle of radius 6 cm has area 36π cm². A 90° sector is one quarter of the circle, so its area is 9π cm². Its arc length is one quarter of 12π cm, or 3π cm.",
+
+  "section10Example": "For radius r = 3 cm, circumference is 2πr = 6π cm and area is πr² = 9π cm².",
+
+  "section11Title": "The Pythagorean Theorem",
+
+  "section11Content": "In a right triangle, the square of the hypotenuse equals the sum of the squares of the other two sides. The theorem applies only to right triangles, though its converse can test whether a triangle is right-angled. It connects geometry to algebra and distance calculations. The theorem can be understood through areas: the square built on the hypotenuse has the same area as the two squares built on the legs combined. Its converse is useful as a test: if a² + b² = c² for the longest side c, the triangle is right-angled. The side lengths 5, 12, and 13 form a right triangle because 25 + 144 = 169. But 5, 12, and 14 do not: 25 + 144 ≠ 196. Always identify the longest side before testing.",
+
+  "section11Example": "A right triangle with legs 6 and 8 has hypotenuse √(6² + 8²) = √100 = 10.",
+
+  "section12Title": "Coordinate Geometry",
+
+  "section12Content": "Coordinates allow geometric problems to be solved with algebra. The distance formula follows from the Pythagorean theorem, and the midpoint is the average of corresponding coordinates. Slopes describe directions of lines in the plane. For points (x₁,y₁) and (x₂,y₂), horizontal and vertical changes are x₂ − x₁ and y₂ − y₁. The distance is √[(x₂ − x₁)² + (y₂ − y₁)²]. The midpoint is ((x₁+x₂)/2, (y₁+y₂)/2). These formulas come directly from a right triangle drawn between the points. Find the distance from (−2,1) to (4,9): the horizontal change is 6 and vertical change is 8, so distance = √(36 + 64) = 10. The midpoint is (1,5).",
+
+  "section12Example": "Between (1, 2) and (4, 6), the distance is √(3² + 4²) = 5 and the midpoint is (2.5, 4).",
+
+  "section13Title": "Surface Area",
+
+  "section13Content": "Surface area measures the total area of a three-dimensional object’s boundary. A net unfolds its faces into two dimensions and helps reveal which areas must be added. Units are squared because surface area is still an area measurement. Surface area differs from volume. Painting a box concerns the area of its exposed faces; filling it concerns its internal capacity. A cylinder has two circular bases and a curved side. Its total surface area is 2πr² + 2πrh, provided both circular ends are included. A closed cylinder with radius 3 cm and height 5 cm has surface area 2π(3²) + 2π(3)(5) = 48π cm². If it has no top, subtract one base area of 9π cm².",
+
+  "section13Example": "A rectangular box measuring 2, 3, and 4 cm has surface area 2(2×3 + 2×4 + 3×4) = 52 cm².",
+
+  "section14Title": "Volume",
+
+  "section14Content": "Volume measures the space occupied by a three-dimensional solid. For a rectangular prism, multiply length, width, and height. Cylinders have volume πr²h. Volume uses cubic units; converting between litres and cubic centimetres requires a known conversion factor. The volume of a prism is base area times perpendicular height. A pyramid with the same base and height has one third of that prism’s volume. A sphere has volume (4/3)πr³. A change in scale can have a dramatic effect: doubling every length makes volume eight times as large. A cone with radius 3 cm and height 8 cm has volume (1/3)π(3²)(8) = 24π cm³. A cylinder with the same radius and height holds 72π cm³, three times as much.",
+
+  "section14Example": "A box 2 m by 3 m by 4 m has volume 24 m³. A cylinder with radius 2 cm and height 5 cm has volume 20π cm³.",
+
+  "section15Title": "Geometry in Practice",
+
+  "section15Content": "Geometry helps with construction, navigation, design, mapping, and visual reasoning. Choose the correct formula, sketch the figure, label dimensions, and check whether the result needs length, square units, or cubic units. A diagram should support the reasoning, not replace it. A sensible solution starts with a labeled sketch and a question about the dimension of the answer. Fence length requires perimeter; carpet requires area; water capacity requires volume. Then choose the appropriate formula and check whether all measurements use compatible units. A rectangular room is 5 m by 4 m. Its floor area is 20 m². If the ceiling is 3 m high, its volume is 60 m³. Baseboard along all four walls requires 18 m before accounting for doors. Three different questions need three different calculations.",
+
+  "section15Example": "A circular garden of radius 4 m needs 8π m of edging and covers 16π m². The two answers describe different things.",
+
+  "quiz": [
+    {
+      "question": "Which statement about a mathematical line is correct?",
+      "optionA": "It has two endpoints.",
+      "optionB": "It extends indefinitely in both directions.",
+      "optionC": "It has a fixed thickness.",
+      "optionD": "It is always horizontal.",
+      "correctAnswer": "B",
+      "explanation": "A line is an ideal one-dimensional object extending without endpoints."
+    },
+    {
+      "question": "Two supplementary angles include one measuring 118°. What is the other?",
+      "optionA": "28°",
+      "optionB": "72°",
+      "optionC": "62°",
+      "optionD": "118°",
+      "correctAnswer": "C",
+      "explanation": "Supplementary angles sum to 180°, and 180 − 118 = 62."
+    },
+    {
+      "question": "A triangle has angles of 45° and 70°. Find the third.",
+      "optionA": "65°",
+      "optionB": "75°",
+      "optionC": "55°",
+      "optionD": "70°",
+      "correctAnswer": "A",
+      "explanation": "Triangle interior angles sum to 180° in Euclidean geometry."
+    },
+    {
+      "question": "Which set of side lengths cannot form a triangle?",
+      "optionA": "3, 4, 5",
+      "optionB": "5, 5, 8",
+      "optionC": "4, 6, 7",
+      "optionD": "2, 3, 6",
+      "correctAnswer": "D",
+      "explanation": "The sum of the two shorter sides must exceed the longest."
+    },
+    {
+      "question": "Which condition is generally insufficient to prove triangle congruence?",
+      "optionA": "SSS",
+      "optionB": "SSA",
+      "optionC": "SAS",
+      "optionD": "ASA",
+      "correctAnswer": "B",
+      "explanation": "SSA can allow two different triangles."
+    },
+    {
+      "question": "If all side lengths double, what happens to area?",
+      "optionA": "It doubles.",
+      "optionB": "It stays the same.",
+      "optionC": "It quadruples.",
+      "optionD": "It increases eightfold.",
+      "correctAnswer": "C",
+      "explanation": "Area scales with the square of the linear scale factor."
+    },
+    {
+      "question": "What is the sum of the interior angles of a quadrilateral?",
+      "optionA": "360°",
+      "optionB": "180°",
+      "optionC": "270°",
+      "optionD": "540°",
+      "correctAnswer": "A",
+      "explanation": "A quadrilateral can be divided into two triangles of 180° each."
+    },
+    {
+      "question": "What is the perimeter of a 4-by-6 rectangle?",
+      "optionA": "24",
+      "optionB": "10",
+      "optionC": "16",
+      "optionD": "20",
+      "correctAnswer": "D",
+      "explanation": "Perimeter = 2(4+6) = 20 units."
+    },
+    {
+      "question": "Find the area of a triangle with base 10 cm and height 6 cm.",
+      "optionA": "60 cm²",
+      "optionB": "30 cm²",
+      "optionC": "16 cm²",
+      "optionD": "20 cm²",
+      "correctAnswer": "B",
+      "explanation": "Triangle area = base × perpendicular height / 2."
+    },
+    {
+      "question": "What is the area of a circle with radius 6 cm?",
+      "optionA": "12π cm²",
+      "optionB": "6π cm²",
+      "optionC": "36π cm²",
+      "optionD": "18π cm²",
+      "correctAnswer": "C",
+      "explanation": "Circle area = πr² = 36π cm²."
+    },
+    {
+      "question": "A right triangle has legs 5 and 12. What is its hypotenuse?",
+      "optionA": "13",
+      "optionB": "17",
+      "optionC": "12",
+      "optionD": "10",
+      "correctAnswer": "A",
+      "explanation": "By Pythagoras, √(25+144) = 13."
+    },
+    {
+      "question": "What is the distance between (−2,1) and (4,9)?",
+      "optionA": "8",
+      "optionB": "6",
+      "optionC": "14",
+      "optionD": "10",
+      "correctAnswer": "D",
+      "explanation": "The coordinate changes are 6 and 8, giving √(36+64)=10."
+    },
+    {
+      "question": "What unit is appropriate for surface area?",
+      "optionA": "m³",
+      "optionB": "m²",
+      "optionC": "m",
+      "optionD": "kg",
+      "correctAnswer": "B",
+      "explanation": "Surface area is two-dimensional, so units are squared."
+    },
+    {
+      "question": "What is the volume of a 2-by-3-by-4 rectangular prism?",
+      "optionA": "9 cubic units",
+      "optionB": "52 cubic units",
+      "optionC": "24 cubic units",
+      "optionD": "12 cubic units",
+      "correctAnswer": "C",
+      "explanation": "Volume is length × width × height = 24."
+    },
+    {
+      "question": "A 5-by-4 m room needs carpet. Which quantity matters?",
+      "optionA": "Floor area of 20 m²",
+      "optionB": "Perimeter of 18 m",
+      "optionC": "Volume of 60 m³",
+      "optionD": "Diagonal only",
+      "correctAnswer": "A",
+      "explanation": "Carpet covers a two-dimensional floor surface."
+    }
+  ]
+}
