@@ -1,0 +1,237 @@
+{
+  "lessonId": "math_010",
+  "lessonNumber": 10,
+  "lessonTitle": "Statistics",
+  "lessonType": "Theory",
+  "lessonSubject": "Mathematics",
+  "lessonDescription": "Learn how to collect, summarize, visualize, and interpret data, from averages and variability to correlation, regression, sampling uncertainty, and hypothesis testing.",
+  "lessonImage": "",
+
+  "section1Title": "What Statistics Studies",
+
+  "section1Content": "Statistics turns data into evidence. Descriptive statistics summarize observations; inferential statistics use samples to reason about larger populations. The difficult part is often not calculation but deciding what was measured, how observations were collected, and which conclusions the data can support. A statistic is a numerical summary computed from observed data, while a parameter describes a population. The distinction matters because a sample statistic can change from one sample to the next even when the population parameter stays fixed. Good analysis begins by stating the question and what observations could answer it. A university wants to know the average weekly study time of all 12,000 students. Measuring 300 students produces a sample mean, not automatically the population mean. The way those 300 were selected affects the inference.",
+
+  "section1Example": "A survey of 200 students can describe those 200 respondents directly. Generalizing to all students requires attention to sampling.",
+
+  "section2Title": "Populations and Samples",
+
+  "section2Content": "A population is the full group of interest, while a sample is the subset observed. A representative sample reflects important features of the population. Random sampling can reduce selection bias, but a large sample does not automatically repair a biased collection method. Selection bias occurs when the way observations enter the sample systematically favors some members of the population. Nonresponse can create another problem if those who decline differ from those who participate. Random sampling helps, but it does not guarantee a perfect sample, and random assignment to a treatment is a separate concept. An online poll asking “Do you love our new app?” on the app’s fan page may attract enthusiastic users. Thousands of responses do not make the poll representative of all potential customers.",
+
+  "section2Example": "Surveying only visitors to a university library may not represent all university students, even if 1,000 people respond.",
+
+  "section3Title": "Types of Data",
+
+  "section3Content": "Categorical data describe groups or labels; numerical data represent counts or measurements. Numerical variables may be discrete or continuous. The data type determines which summaries and graphs make sense. Coding categories with numbers does not make them quantitative measurements. Numerical data can be counts, such as visits per day, or measurements, such as time in seconds. Categorical data can be nominal, with no natural ordering, or ordinal, with ordered categories. A numerical code assigned to a category remains a label unless arithmetic on it has a meaningful interpretation. Suppose satisfaction is recorded as 1 = poor, 2 = fair, 3 = good. The order is meaningful, but the gap from poor to fair need not be equal to the gap from fair to good.",
+
+  "section3Example": "Blood type is categorical. Number of siblings is discrete numerical data. Height is continuous numerical data.",
+
+  "section4Title": "Tables and Frequency",
+
+  "section4Content": "A frequency table counts how often values or categories occur. Relative frequency divides each count by the total. Tables reveal the distribution before more sophisticated analysis begins. Check that categories are defined clearly and that the counts add to the sample size. A frequency table should use categories that do not overlap and that cover the observations being described. Relative frequencies are often easier to compare between groups of different sizes. For numerical data, grouping into intervals sacrifices some detail but can reveal the overall shape. If 12 of 40 students commute by bus, the relative frequency is 12/40 = 0.30, or 30%. If another class has 18 bus riders out of 90, its percentage is only 20%, despite the larger count.",
+
+  "section4Example": "In 20 responses, 8 choose A, 7 choose B, and 5 choose C. Relative frequencies are 40%, 35%, and 25%.",
+
+  "section5Title": "Visualizing Data",
+
+  "section5Content": "Bar charts compare categories; histograms show the distribution of numerical values across intervals; line graphs often show changes over time. Axes, bin widths, and scales can strongly affect interpretation. A graph should clarify the data rather than exaggerate a difference. Choose a display that matches the question. A histogram shows the distribution of a numerical variable, whereas a bar chart compares categories. Scatterplots show relationships between paired numerical variables. Watch for truncated axes, unequal bin widths, missing labels, and visual effects that exaggerate differences. If annual sales rise from 98 to 102 units, a bar chart starting at 97 may make the change look enormous. The actual increase is 4 units, about 4.1% relative to 98.",
+
+  "section5Example": "A bar chart can compare favorite subjects. A histogram can show the distribution of test scores grouped into intervals.",
+
+  "section6Title": "Mean",
+
+  "section6Content": "The arithmetic mean is the sum of observations divided by their count. It uses every value, which is useful, but extreme observations can pull it far from what is typical. Always consider the context before treating the mean as a representative value. The mean is the balance point of the data: positive and negative deviations from it sum to zero. This property makes the mean useful in many mathematical procedures. Yet a few extreme observations can pull it away from the experience of most individuals, so report it alongside a measure of spread. For incomes 20, 22, 24, 26, and 108 thousand euros, the mean is 40 thousand euros. Four of the five incomes are far below that mean, illustrating the influence of an extreme value.",
+
+  "section6Example": "For 2, 3, 4, 5, 6, the mean is (2+3+4+5+6)/5 = 4.",
+
+  "section7Title": "Median and Mode",
+
+  "section7Content": "The median is the middle value after sorting, or the average of the two middle values when the count is even. The mode is the most frequent value. These measures answer different questions and need not agree. The median is often less affected by extreme values than the mean. For an odd number of ordered observations, the median is the middle one. For an even number, it is the average of the two middle observations. The mode may be absent or there may be more than one. None of these summaries is universally best; choose the one that answers the question. For 1, 2, 2, 8, 50, the median is 2 and the mode is 2, while the mean is 12.6. For 1, 2, 3, 4, the median is (2 + 3)/2 = 2.5.",
+
+  "section7Example": "For 2, 3, 3, 4, 100, the mean is 22.4, median is 3, and mode is 3.",
+
+  "section8Title": "Range and Quartiles",
+
+  "section8Content": "The range is maximum minus minimum. Quartiles divide ordered observations into portions, and the interquartile range is Q3 − Q1. The interquartile range summarizes the spread of the middle half of the data. Different software packages may use slightly different quartile conventions. The interquartile range, or IQR, focuses on the middle half of the observations and is less sensitive to extremes than the full range. Boxplots use the median, quartiles, and whiskers to compare distributions. Quartile calculation conventions differ slightly, especially for small samples, so software outputs may not always match exactly. For ordered data 1, 2, 3, 4, 5, 6, 7, using the median-of-halves convention gives Q1 = 2, median = 4, Q3 = 6, and IQR = 4.",
+
+  "section8Example": "For 1, 2, 3, 4, 5, the range is 5 − 1 = 4. The median is 3.",
+
+  "section9Title": "Variance and Standard Deviation",
+
+  "section9Content": "Variance measures average squared deviation from the mean, with different formulas for populations and samples. Standard deviation takes the square root to return to the original units. A small standard deviation means observations cluster more closely around their mean. Population variance divides the sum of squared deviations by N. The usual sample variance divides by n − 1 when estimating population variance from an independent random sample. Squaring deviations prevents positive and negative differences from cancelling. Standard deviation takes the square root, returning the measure to the original units. For the population {2, 4, 6}, the mean is 4 and variance is [(−2)² + 0² + 2²]/3 = 8/3. Population standard deviation is √(8/3) ≈ 1.63.",
+
+  "section9Example": "The values 4, 4, 4 have standard deviation 0. The values 1, 4, 7 have the same mean but a larger spread.",
+
+  "section10Title": "Outliers and Robust Summaries",
+
+  "section10Content": "An outlier is an observation unusually far from the rest. It may be a genuine rare value, a data-entry error, or a sign of a different process. Do not delete it automatically. Compare summaries with and without it and investigate its origin when possible. An unusual value should be investigated, not automatically discarded. It might reflect an error, a rare but real event, or a mixture of different groups. Robust summaries such as the median and IQR reduce the influence of extremes. Reporting both robust and conventional summaries can reveal important features of the data. A clinic records patient waits of 5, 6, 7, 8, and 90 minutes. The mean is 23.2 minutes and median is 7. The 90-minute wait matters, but the mean alone poorly describes a typical visit.",
+
+  "section10Example": "In 10, 11, 12, 12, 100, the value 100 strongly raises the mean, while the median remains 12.",
+
+  "section11Title": "Correlation",
+
+  "section11Content": "Correlation describes the direction and strength of association between two numerical variables. A positive correlation means larger values tend to accompany larger values; a negative one means the opposite. Correlation alone does not establish causation, because confounding and reverse causation may explain the relationship. Pearson correlation ranges from −1 to 1 and measures linear association. A value near zero does not rule out a strong curved relationship. Outliers can greatly change the coefficient, so examine a scatterplot before relying on one number. Neither correlation nor regression alone proves that one variable causes another. For x = −2, −1, 0, 1, 2 and y = x², there is a clear U-shaped relationship, yet Pearson correlation is zero because positive and negative linear contributions cancel.",
+
+  "section11Example": "Ice-cream sales and swimming incidents may both rise in summer. Temperature can influence both without ice cream causing incidents.",
+
+  "section12Title": "Regression",
+
+  "section12Content": "Regression models a relationship between an outcome and one or more predictors. In simple linear regression, a line summarizes the average trend. Residuals are the differences between observed and predicted values. Extrapolating far beyond the data is risky because the relationship may not continue. A regression line is often chosen to minimize the sum of squared residuals, where each residual is observed minus predicted. The slope describes the predicted change in outcome for a one-unit increase in the predictor. Its interpretation depends on units and assumptions; a fitted line is not necessarily a causal law. If predicted exam score is 40 + 5 × study hours, then 4 hours predicts 60 points. A student scoring 67 has residual 67 − 60 = 7 points.",
+
+  "section12Example": "A model y = 2x + 5 predicts y = 13 when x = 4. If the observed value is 15, the residual is 2.",
+
+  "section13Title": "Sampling Uncertainty",
+
+  "section13Content": "A sample statistic varies from sample to sample. Standard errors quantify this sampling variability under a model. Confidence intervals express uncertainty about a population parameter using a procedure with a stated long-run coverage rate. They do not guarantee that a particular interval contains the parameter. Sampling uncertainty generally decreases as sample size grows, but the improvement is slower than linear: under common conditions, standard error scales approximately with 1/√n. Doubling the sample size does not halve standard error; quadrupling it roughly does. Systematic bias does not disappear merely by collecting more observations. If a sample mean has standard error 4 at n = 100, a comparable design with n = 400 would have standard error about 2, assuming the same population variability and sampling conditions.",
+
+  "section13Example": "A 95% confidence-interval procedure captures the fixed population parameter in about 95% of repeated samples under its assumptions.",
+
+  "section14Title": "Hypothesis Tests and P-values",
+
+  "section14Content": "A hypothesis test compares observed evidence with a specified null hypothesis. A p-value is the probability, assuming the null model is true, of results at least as extreme as those observed under the chosen test. It is not the probability that the null hypothesis is true. Statistical significance also does not guarantee practical importance. A hypothesis test starts with a null model, a test statistic, and a rule for assessing unusual data under that model. A small p-value indicates tension between the observations and the null assumptions, not the probability that the null is true. Confidence intervals and effect sizes often communicate practical importance better than a significance label alone. A trial finds a mean difference of 0.2 points with p = 0.01. The result may be statistically detectable yet practically small. Conversely, an imprecise estimate may be important even if its p-value exceeds 0.05.",
+
+  "section14Example": "A p-value of 0.03 does not mean there is a 3% chance the null is true. It describes the extremeness of the data under that null model.",
+
+  "section15Title": "Communicating Results Responsibly",
+
+  "section15Content": "A good statistical report states the question, data source, sample size, method, numerical results, uncertainty, and limitations. Avoid claiming causation from observational association alone. Consider missing data, measurement quality, and whether findings generalize to the intended population. A responsible conclusion distinguishes what the data show from what they merely suggest. Describe missing observations, possible confounders, measurement errors, and uncertainty. Avoid treating a convenient sample as a population census or claiming causation from association. Good reporting makes it possible for another reader to judge the strength of the evidence. Instead of “extra sleep causes higher grades,” an observational study might conclude “students reporting longer sleep also had higher grades; other differences between students could contribute to the association.”",
+
+  "section15Example": "Instead of “the program improved scores,” a cautious observational report might say “participants had higher average scores, but the design does not establish that the program caused the difference.”",
+
+  "quiz": [
+    {
+      "question": "What is a parameter?",
+      "optionA": "A numerical summary of a population",
+      "optionB": "Any individual observation",
+      "optionC": "A graph label",
+      "optionD": "A sample size only",
+      "correctAnswer": "A",
+      "explanation": "A parameter describes the population; a statistic is calculated from sample data."
+    },
+    {
+      "question": "What is a risk of surveying only a company fan page?",
+      "optionA": "Perfect randomization",
+      "optionB": "Selection bias",
+      "optionC": "Zero sampling error",
+      "optionD": "A guaranteed census",
+      "correctAnswer": "B",
+      "explanation": "Enthusiastic followers may not represent the broader population."
+    },
+    {
+      "question": "Which variable is categorical?",
+      "optionA": "Height in cm",
+      "optionB": "Number of visits",
+      "optionC": "Blood type",
+      "optionD": "Age in years",
+      "correctAnswer": "C",
+      "explanation": "Blood type is a category, not a numerical measurement."
+    },
+    {
+      "question": "12 of 40 students take the bus. What is the relative frequency?",
+      "optionA": "12%",
+      "optionB": "40%",
+      "optionC": "3%",
+      "optionD": "30%",
+      "correctAnswer": "D",
+      "explanation": "12/40 = 0.30 = 30%."
+    },
+    {
+      "question": "Which plot is most suitable for a numerical distribution?",
+      "optionA": "Histogram",
+      "optionB": "Pie chart only",
+      "optionC": "Flowchart",
+      "optionD": "Organization chart",
+      "correctAnswer": "A",
+      "explanation": "A histogram groups numerical observations into intervals."
+    },
+    {
+      "question": "What is the mean of 2, 4, and 6?",
+      "optionA": "3",
+      "optionB": "4",
+      "optionC": "6",
+      "optionD": "12",
+      "correctAnswer": "B",
+      "explanation": "(2 + 4 + 6)/3 = 4."
+    },
+    {
+      "question": "What is the median of 1, 2, 2, 8, 50?",
+      "optionA": "12.6",
+      "optionB": "8",
+      "optionC": "2",
+      "optionD": "1",
+      "correctAnswer": "C",
+      "explanation": "The middle of five sorted values is the third, 2."
+    },
+    {
+      "question": "Using median-of-halves, what is the IQR of 1, 2, 3, 4, 5, 6, 7?",
+      "optionA": "2",
+      "optionB": "3",
+      "optionC": "6",
+      "optionD": "4",
+      "correctAnswer": "D",
+      "explanation": "Q1 = 2 and Q3 = 6, so IQR = 4."
+    },
+    {
+      "question": "Why is sample variance commonly divided by n − 1?",
+      "optionA": "To correct the usual downward bias of dividing squared deviations by n",
+      "optionB": "Because every sample has one outlier",
+      "optionC": "To make the variance zero",
+      "optionD": "Because the mean is always one",
+      "correctAnswer": "A",
+      "explanation": "The n − 1 divisor yields an unbiased variance estimator under standard independent-sampling assumptions."
+    },
+    {
+      "question": "Which summary is usually more resistant to an extreme outlier?",
+      "optionA": "Mean",
+      "optionB": "Median",
+      "optionC": "Maximum",
+      "optionD": "Range",
+      "correctAnswer": "B",
+      "explanation": "The median depends mainly on order, not on the magnitude of an extreme value."
+    },
+    {
+      "question": "Does zero Pearson correlation prove no relationship exists?",
+      "optionA": "Yes, for every relationship",
+      "optionB": "Yes, if the sample is large",
+      "optionC": "No, a nonlinear relationship may remain",
+      "optionD": "Only if units are metres",
+      "correctAnswer": "C",
+      "explanation": "Pearson correlation measures linear association; curved relationships can have zero correlation."
+    },
+    {
+      "question": "A regression predicts 60, but the observed value is 67. What is the residual?",
+      "optionA": "−7",
+      "optionB": "60",
+      "optionC": "127",
+      "optionD": "7",
+      "correctAnswer": "D",
+      "explanation": "Residual = observed − predicted = 67 − 60 = 7."
+    },
+    {
+      "question": "If standard error is 4 at n = 100, what is it approximately at n = 400 under comparable conditions?",
+      "optionA": "2",
+      "optionB": "1",
+      "optionC": "4",
+      "optionD": "8",
+      "correctAnswer": "A",
+      "explanation": "Standard error scales approximately with 1/√n, so quadrupling n halves it."
+    },
+    {
+      "question": "What does a p-value of 0.03 mean?",
+      "optionA": "The null hypothesis has a 3% probability of being true",
+      "optionB": "Under the null model, data at least as extreme have probability 3%",
+      "optionC": "There is a 97% probability the effect is important",
+      "optionD": "The sample is 3% biased",
+      "correctAnswer": "B",
+      "explanation": "A p-value is calculated under the null model; it is not a posterior probability of the null."
+    },
+    {
+      "question": "What conclusion is justified by correlation alone?",
+      "optionA": "One variable causes the other",
+      "optionB": "The study has no limitations",
+      "optionC": "The variables are associated, but causation is not established",
+      "optionD": "All confounding has been removed",
+      "correctAnswer": "C",
+      "explanation": "Observational association does not by itself establish a causal effect."
+    }
+  ]
+}
