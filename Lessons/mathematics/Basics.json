@@ -1,0 +1,237 @@
+{
+  "lessonId": "math_001",
+  "lessonNumber": 1,
+  "lessonTitle": "Basics",
+  "lessonType": "Theory",
+  "lessonSubject": "Mathematics",
+  "lessonDescription": "An accessible, detailed introduction to basics, with explanations, worked examples, and a knowledge check.",
+  "lessonImage": "",
+
+  "section1Title": "What Mathematics Studies",
+
+  "section1Content": "Mathematics is the study of patterns, quantities, structures, and relationships. It begins with questions that can be stated precisely: how many, how far, what changes, and what must follow from an assumption? A good mathematical answer is more than a result; it explains why the result holds. Definitions tell us what words mean, examples show how ideas work, and proofs establish conclusions that apply beyond one example.",
+
+  "section1Example": "If two routes are 3 km and 5 km long, arithmetic compares their lengths. Geometry can describe their shapes, and algebra can express how distance changes with time.",
+
+  "section2Title": "Statements and Mathematical Language",
+
+  "section2Content": "An equation says that two expressions have the same value. An inequality compares values. Symbols such as =, <, >, and ≠ shorten statements, but reading them aloud is a useful habit. A variable is a symbol for a value that may be unknown or may vary. Precision matters: “some numbers” is different from “all numbers,” and a single counterexample can disprove a universal claim.",
+
+  "section2Example": "The statement 2 + 3 = 5 is true. The statement x + 3 = 5 becomes true when x = 2. The inequality 4 < 7 says four is less than seven.",
+
+  "section3Title": "Sets and Membership",
+
+  "section3Content": "A set is a collection of distinct objects called elements. We often describe a set by listing its elements or by giving a rule for membership. The symbol ∈ means “is an element of,” while ⊆ means “is a subset of.” Sets help us organize number systems, possible outcomes, and solutions to equations. The empty set contains no elements, but it is still a set.",
+
+  "section3Example": "Let A = {2, 4, 6}. Then 4 ∈ A and 5 ∉ A. The set {2, 4} is a subset of A.",
+
+  "section4Title": "Order of Operations",
+
+  "section4Content": "A mathematical expression must have an unambiguous interpretation. Parentheses take priority, followed by powers, then multiplication and division at the same level, then addition and subtraction at the same level. Operations of equal priority are normally evaluated from left to right. This convention prevents different readers from obtaining different answers from the same expression.",
+
+  "section4Example": "Compute 3 + 4 × 2 = 11, not 14. But (3 + 4) × 2 = 14. For 12 ÷ 3 × 2, work left to right to obtain 8.",
+
+  "section5Title": "Units and Dimensions",
+
+  "section5Content": "A numerical measurement needs a unit. Five seconds and five metres share the same numeral but refer to different quantities. Before adding measurements, check that their units are compatible. Conversions multiply by a factor equal to one, expressed using two equivalent units. Dimensional checks are a practical way to catch mistakes in formulas.",
+
+  "section5Example": "Convert 2.5 km to metres: 2.5 × 1000 = 2500 m. You can add 2 m and 30 cm after converting 30 cm to 0.30 m, giving 2.30 m.",
+
+  "section6Title": "Estimation and Reasonableness",
+
+  "section6Content": "An estimate is a quick approximation used to anticipate the size of an answer. It can expose misplaced decimal points or incorrect operations before a detailed calculation. Rounding makes numbers easier to work with, but the rounded value should not be confused with the exact one. In science, precision also depends on how carefully a quantity was measured.",
+
+  "section6Example": "€19.80 + €30.10 + €9.95 is close to €20 + €30 + €10 = €60. The exact total is €59.85.",
+
+  "section7Title": "Variables and Expressions",
+
+  "section7Content": "An expression combines numbers, variables, and operations without necessarily claiming an equality. Substitution means replacing a variable with a specified value. Like terms can be combined when their variable parts match. Expressions are a bridge from arithmetic with particular numbers to general rules that hold for many numbers.",
+
+  "section7Example": "For x = 4, the expression 3x + 2 has value 3 × 4 + 2 = 14. The expression 2x + 5x simplifies to 7x.",
+
+  "section8Title": "Patterns and Generalization",
+
+  "section8Content": "A pattern suggests a rule, but observing a few examples is not the same as proving that the rule always works. Mathematics asks us to identify what stays the same when the numbers change. Writing a general rule with a variable often reveals a pattern more clearly than listing many examples.",
+
+  "section8Example": "The sequence 2, 4, 6, 8, ... suggests the nth term 2n for positive integers n. The first five terms support the rule, but a formal definition specifies it.",
+
+  "section9Title": "Coordinates and Graphs",
+
+  "section9Content": "A coordinate system gives a location using numbers. On a Cartesian plane, a point is written (x, y): the first value measures horizontal position and the second vertical position. Graphs make numerical relationships visible and can reveal trends, intersections, and rates of change. Always read the axis labels and scales before interpreting a graph.",
+
+  "section9Example": "The point (3, −2) lies three units right of the origin and two units below it. The points (0, 0), (1, 2), and (2, 4) lie on y = 2x.",
+
+  "section10Title": "Logical Reasoning",
+
+  "section10Content": "Mathematical arguments connect assumptions to conclusions. A statement of the form “if P, then Q” says that whenever P holds, Q follows. The converse, “if Q, then P,” need not be true. Careful reasoning distinguishes evidence from proof and avoids drawing conclusions that are stronger than the assumptions permit.",
+
+  "section10Example": "If an integer is divisible by 4, it is even. The converse is false: 6 is even but is not divisible by 4.",
+
+  "section11Title": "Counterexamples and Proof",
+
+  "section11Content": "To disprove a statement claiming something is true for every case, one counterexample is enough. To prove a universal statement, testing a handful of cases is not enough. Proofs may use definitions, known results, contradiction, or other logical methods. At this level, the goal is to learn to ask what would justify a claim.",
+
+  "section11Example": "The claim “all prime numbers are odd” is false because 2 is prime and even. The claim “the sum of two even integers is even” follows because 2a + 2b = 2(a + b).",
+
+  "section12Title": "Ratios and Proportions",
+
+  "section12Content": "A ratio compares two quantities. A proportion states that two ratios are equal. Ratios appear in recipes, maps, speeds, and percentages. When solving a proportion, keep track of what each number represents; a correct-looking calculation can still answer the wrong question if the units or quantities are mixed up.",
+
+  "section12Example": "If 3 notebooks cost €6, one costs €2 and 5 cost €10, assuming the unit price stays constant.",
+
+  "section13Title": "Reading a Word Problem",
+
+  "section13Content": "Begin by identifying the known quantities, the unknown, and the relationship connecting them. Translate the words into an expression or equation only after the situation is clear. Solve, then substitute the result back into the original statement. A final answer should include the appropriate unit and a brief interpretation.",
+
+  "section13Example": "A taxi charges €4 plus €2 per kilometre. For a 7 km trip, the fare is 4 + 2 × 7 = €18.",
+
+  "section14Title": "Common Errors to Avoid",
+
+  "section14Content": "Several mistakes recur across mathematics: treating = as a signal to calculate rather than a relationship, forgetting units, dividing by zero, confusing a negative sign with subtraction, and applying an operation to only one side of an equation. The best defense is to write intermediate steps and check each one against the original problem.",
+
+  "section14Example": "To solve x + 5 = 12, subtract 5 from both sides: x = 7. Check: 7 + 5 = 12.",
+
+  "section15Title": "Review and Next Steps",
+
+  "section15Content": "The foundations of mathematics are habits of precise language, logical reasoning, careful calculation, and checking. You should now be comfortable reading basic symbols, using variables, interpreting graphs, and distinguishing an example from a proof. These skills support every later topic, from arithmetic and algebra to statistics and calculus.",
+
+  "section15Example": "Try this: evaluate 2(3 + 4) − 5, convert 0.6 km to metres, and give a counterexample to “every odd number is prime.” Answers: 9, 600 m, and 9.",
+
+  "quiz": [
+    {
+      "question": "What does the symbol ∈ mean?",
+      "optionA": "Is an element of",
+      "optionB": "Is greater than",
+      "optionC": "Is approximately equal",
+      "optionD": "Is a derivative",
+      "correctAnswer": "A",
+      "explanation": "The correct answer is Is an element of. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Evaluate 3 + 4 × 2.",
+      "optionA": "14",
+      "optionB": "11",
+      "optionC": "10",
+      "optionD": "7",
+      "correctAnswer": "B",
+      "explanation": "The correct answer is 11. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "How many metres are in 2.5 km?",
+      "optionA": "25",
+      "optionB": "250",
+      "optionC": "2500",
+      "optionD": "25000",
+      "correctAnswer": "C",
+      "explanation": "The correct answer is 2500. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Which is a counterexample to “all primes are odd”?",
+      "optionA": "3",
+      "optionB": "5",
+      "optionC": "7",
+      "optionD": "2",
+      "correctAnswer": "D",
+      "explanation": "The correct answer is 2. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Evaluate 3x + 2 at x = 4.",
+      "optionA": "14",
+      "optionB": "12",
+      "optionC": "9",
+      "optionD": "8",
+      "correctAnswer": "A",
+      "explanation": "The correct answer is 14. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is the sum of two even integers?",
+      "optionA": "Odd",
+      "optionB": "Even",
+      "optionC": "Always prime",
+      "optionD": "Undefined",
+      "correctAnswer": "B",
+      "explanation": "The correct answer is Even. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Which statement best reflects the section “Variables and Expressions”?",
+      "optionA": "An expression combines numbers, variables, and operations without necessarily claiming an equality.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Patterns and Generalization”?",
+      "optionA": "A pattern suggests a rule, but observing a few examples is not the same as proving that the rule always works.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Coordinates and Graphs”?",
+      "optionA": "A coordinate system gives a location using numbers.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Logical Reasoning”?",
+      "optionA": "Mathematical arguments connect assumptions to conclusions.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Counterexamples and Proof”?",
+      "optionA": "To disprove a statement claiming something is true for every case, one counterexample is enough.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Ratios and Proportions”?",
+      "optionA": "A ratio compares two quantities.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Reading a Word Problem”?",
+      "optionA": "Begin by identifying the known quantities, the unknown, and the relationship connecting them.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Common Errors to Avoid”?",
+      "optionA": "Several mistakes recur across mathematics: treating = as a signal to calculate rather than a relationship, forgetting units, dividing by zero, confusing a negative sign with subtraction, and applying an operation to only one side of an equation.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Review and Next Steps”?",
+      "optionA": "The foundations of mathematics are habits of precise language, logical reasoning, careful calculation, and checking.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    }
+  ]
+}
