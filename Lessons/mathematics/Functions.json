@@ -1,0 +1,237 @@
+{
+  "lessonId": "math_004",
+  "lessonNumber": 4,
+  "lessonTitle": "Functions",
+  "lessonType": "Theory",
+  "lessonSubject": "Mathematics",
+  "lessonDescription": "An accessible, detailed introduction to functions, with explanations, worked examples, and a knowledge check.",
+  "lessonImage": "",
+
+  "section1Title": "What Is a Function?",
+
+  "section1Content": "A function assigns exactly one output to each permitted input. The input is often called x and the output f(x). A function can be described by a formula, table, graph, or verbal rule. The key requirement is uniqueness of the output for each input, not that different inputs must produce different outputs.",
+
+  "section1Example": "The rule f(x) = x² sends 2 to 4 and −2 to 4. This is still a function because each individual input has only one output.",
+
+  "section2Title": "Domain and Range",
+
+  "section2Content": "The domain is the set of permitted inputs; the range is the set of outputs actually produced. Domain restrictions may come from division by zero, square roots in real-number work, or real-world limits. Always distinguish a mathematical domain from the practical domain of a model.",
+
+  "section2Example": "For f(x) = 1/x over the reals, x = 0 is excluded. For g(x) = √x over the reals, x must be at least 0.",
+
+  "section3Title": "Function Notation",
+
+  "section3Content": "The notation f(3) means evaluate the function at input 3; it does not mean multiply f by 3. Substitution is performed in the function rule. Keeping function names and inputs explicit helps when comparing several relationships.",
+
+  "section3Example": "If f(x) = 2x + 5, then f(3) = 11 and f(−1) = 3.",
+
+  "section4Title": "Tables and Graphs",
+
+  "section4Content": "A table records selected input-output pairs. A graph plots them in a coordinate system. The graph can reveal increasing and decreasing behavior, intercepts, symmetry, and discontinuities. A graph does not automatically show every input, so the domain still matters.",
+
+  "section4Example": "For f(x) = x², inputs −2, −1, 0, 1, 2 produce outputs 4, 1, 0, 1, 4. The graph forms a U-shaped parabola.",
+
+  "section5Title": "The Vertical Line Test",
+
+  "section5Content": "A graph represents a function of x only if each vertical line intersects it at most once. This visual test encodes the one-output-per-input rule. A circle fails the test because some x-values correspond to two y-values.",
+
+  "section5Example": "The circle x² + y² = 1 is not a function y of x over the full circle: x = 0 corresponds to y = 1 and y = −1.",
+
+  "section6Title": "Linear Functions",
+
+  "section6Content": "A linear function of the form f(x) = mx + b changes by a constant amount for each unit increase in x. The slope m measures this rate, while b is the value at x = 0. Linear models are useful when a constant rate is reasonable over the range studied.",
+
+  "section6Example": "For f(x) = 3x + 2, increasing x by 1 increases f(x) by 3. The graph crosses the vertical axis at 2.",
+
+  "section7Title": "Quadratic Functions",
+
+  "section7Content": "A quadratic function has the form ax² + bx + c with a ≠ 0. Its graph is a parabola. The sign of a determines whether it opens upward or downward, and its vertex marks a minimum or maximum. Quadratics model some areas, trajectories, and optimization problems.",
+
+  "section7Example": "For f(x) = (x − 2)² + 1, the minimum value is 1 at x = 2.",
+
+  "section8Title": "Polynomial Functions",
+
+  "section8Content": "Polynomials combine nonnegative integer powers of x. Their graphs are smooth and continuous, though their shapes can vary widely with degree and coefficients. Factoring can help locate zeros, while the leading term often predicts behavior far from the origin.",
+
+  "section8Example": "f(x) = x³ − x = x(x − 1)(x + 1), so its zeros are −1, 0, and 1.",
+
+  "section9Title": "Rational Functions",
+
+  "section9Content": "A rational function is a ratio of polynomials with a denominator that must not be zero. Such functions may have vertical asymptotes or removable holes. Simplifying an expression does not restore input values excluded from the original denominator.",
+
+  "section9Example": "f(x) = (x² − 1)/(x − 1) simplifies to x + 1 for x ≠ 1, but the original function is undefined at x = 1.",
+
+  "section10Title": "Exponential Functions",
+
+  "section10Content": "In an exponential function, the variable appears in the exponent. A base greater than one produces growth; a base between zero and one produces decay. Exponential models describe processes in which the change is proportional to the current amount, at least approximately.",
+
+  "section10Example": "A quantity doubling each period follows f(t) = 100 × 2^t. After three periods, f(3) = 800.",
+
+  "section11Title": "Function Transformations",
+
+  "section11Content": "Adding a constant outside a function shifts its graph vertically; changing the input shifts it horizontally. Multiplying outputs stretches or reflects the graph vertically. Working from a familiar parent function helps predict a transformed graph without plotting many points.",
+
+  "section11Example": "Starting with f(x) = x², the graph of g(x) = (x − 3)² + 2 is shifted three units right and two units up.",
+
+  "section12Title": "Composition of Functions",
+
+  "section12Content": "Composition applies one function to the output of another. The notation f(g(x)) means calculate g(x) first, then use that result as the input to f. Order matters: f(g(x)) need not equal g(f(x)).",
+
+  "section12Example": "If f(x) = 2x and g(x) = x + 3, then f(g(4)) = 14, while g(f(4)) = 11.",
+
+  "section13Title": "Inverse Functions",
+
+  "section13Content": "An inverse function reverses the input-output relationship, but a function must be one-to-one on its chosen domain to have a function inverse. Graphically, inverse graphs reflect across the line y = x. Domain restrictions may be needed to make an inverse possible.",
+
+  "section13Example": "If f(x) = 3x + 2, then f⁻¹(x) = (x − 2)/3. Check: f⁻¹(f(4)) = 4.",
+
+  "section14Title": "Rates of Change",
+
+  "section14Content": "Average rate of change compares output change to input change over an interval. It is the slope of the secant line joining two graph points. For a linear function the rate is constant; for nonlinear functions it varies with the interval. This idea prepares students for derivatives in calculus.",
+
+  "section14Example": "For f(x) = x² from x = 1 to x = 3, the average rate is (9 − 1)/(3 − 1) = 4.",
+
+  "section15Title": "Choosing and Testing a Model",
+
+  "section15Content": "A function model is useful only when its assumptions fit the situation. A straight line may describe a short interval well but fail over a longer one. Identify the domain, units, and limitations, then compare the model’s predictions with observations.",
+
+  "section15Example": "A phone plan costing €10 plus €0.05 per minute can be modelled by C(m) = 10 + 0.05m for m ≥ 0, assuming no extra fees.",
+
+  "quiz": [
+    {
+      "question": "What defines a function?",
+      "optionA": "One output for each permitted input",
+      "optionB": "One input for each output",
+      "optionC": "Only straight-line graphs",
+      "optionD": "Only positive outputs",
+      "correctAnswer": "A",
+      "explanation": "The correct answer is One output for each permitted input. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is f(3) for f(x) = 2x + 5?",
+      "optionA": "8",
+      "optionB": "11",
+      "optionC": "6",
+      "optionD": "15",
+      "correctAnswer": "B",
+      "explanation": "The correct answer is 11. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is excluded from the domain of 1/x?",
+      "optionA": "1",
+      "optionB": "−1",
+      "optionC": "0",
+      "optionD": "2",
+      "correctAnswer": "C",
+      "explanation": "The correct answer is 0. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is the minimum of (x−2)²+1?",
+      "optionA": "0",
+      "optionB": "2",
+      "optionC": "−1",
+      "optionD": "1",
+      "correctAnswer": "D",
+      "explanation": "The correct answer is 1. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is the slope of y = 3x + 2?",
+      "optionA": "3",
+      "optionB": "2",
+      "optionC": "5",
+      "optionD": "−3",
+      "correctAnswer": "A",
+      "explanation": "The correct answer is 3. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is the average rate of x² from 1 to 3?",
+      "optionA": "2",
+      "optionB": "4",
+      "optionC": "6",
+      "optionD": "8",
+      "correctAnswer": "B",
+      "explanation": "The correct answer is 4. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Which statement best reflects the section “Quadratic Functions”?",
+      "optionA": "A quadratic function has the form ax² + bx + c with a ≠ 0.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Polynomial Functions”?",
+      "optionA": "Polynomials combine nonnegative integer powers of x.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Rational Functions”?",
+      "optionA": "A rational function is a ratio of polynomials with a denominator that must not be zero.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Exponential Functions”?",
+      "optionA": "In an exponential function, the variable appears in the exponent.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Function Transformations”?",
+      "optionA": "Adding a constant outside a function shifts its graph vertically; changing the input shifts it horizontally.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Composition of Functions”?",
+      "optionA": "Composition applies one function to the output of another.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Inverse Functions”?",
+      "optionA": "An inverse function reverses the input-output relationship, but a function must be one-to-one on its chosen domain to have a function inverse.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Rates of Change”?",
+      "optionA": "Average rate of change compares output change to input change over an interval.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Choosing and Testing a Model”?",
+      "optionA": "A function model is useful only when its assumptions fit the situation.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    }
+  ]
+}
