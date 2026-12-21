@@ -1,0 +1,237 @@
+{
+  "lessonId": "math_008",
+  "lessonNumber": 8,
+  "lessonTitle": "Probability",
+  "lessonType": "Theory",
+  "lessonSubject": "Mathematics",
+  "lessonDescription": "An accessible but substantial introduction to uncertainty, events, conditional probability, counting methods, random variables, expected value, and Bayes’ rule, with worked examples and a detailed quiz.",
+  "lessonImage": "",
+
+  "section1Title": "Uncertainty and Probability",
+
+  "section1Content": "Probability provides a mathematical language for uncertainty. It assigns values from 0 to 1 to events, where 0 means impossible and 1 means certain within a model. A probability is not a promise about one outcome; it describes how likely outcomes are under stated assumptions. A probability model begins by specifying what can happen and what assumptions we make about the process. Probability 0 does not always mean an event is logically impossible in a continuous model, and probability 1 does not always mean a logical necessity. For elementary finite experiments, however, impossible and certain events are useful starting points. Imagine a weather forecast assigning a 70% chance of rain. It is not predicting rain on 70% of the area or for 70% of the day. It is expressing uncertainty about the event under the forecast model. A single rainy or dry day cannot by itself establish whether the forecast was well calibrated.",
+
+  "section1Example": "A fair coin has probability 1/2 of heads on one toss. That does not guarantee exactly one head in every two tosses.",
+
+  "section2Title": "Experiments and Outcomes",
+
+  "section2Content": "A random experiment has possible outcomes that cannot be predicted with certainty in advance. The sample space is the set of all outcomes, and an event is a subset of that space. Clearly defining the experiment prevents confusion about what is being counted. A sample space should describe outcomes at the level needed to answer the question. Two coin tosses have ordered outcomes HH, HT, TH and TT, not merely “zero, one, or two heads” if the order matters. An event collects the outcomes that satisfy a condition. Events can overlap, be disjoint, or cover the entire sample space. For two coin tosses, the event “exactly one head” is {HT, TH}. The event “first toss is heads” is {HH, HT}. These events overlap at HT, which matters when adding their probabilities.",
+
+  "section2Example": "For one roll of a standard die, the sample space is {1, 2, 3, 4, 5, 6}. The event “even” is {2, 4, 6}.",
+
+  "section3Title": "Equally Likely Outcomes",
+
+  "section3Content": "When outcomes are equally likely, probability is favorable outcomes divided by total outcomes. This shortcut is valid only if equal likelihood is justified. A biased coin or uneven spinner requires a different model. Counting favorable outcomes works only when the elementary outcomes really are equally likely. For a fair die, each face has probability 1/6. For a loaded die, the six faces still form the sample space, but they need not have equal probabilities. Never assume that two broad categories are equally likely merely because there are two of them. On a fair die, “less than 3” has two favorable faces, 1 and 2, so its probability is 2/6 = 1/3. “Not less than 3” has four faces, giving 4/6 = 2/3.",
+
+  "section3Example": "For a fair six-sided die, P(rolling an even number) = 3/6 = 1/2.",
+
+  "section4Title": "Complementary Events",
+
+  "section4Content": "The complement of an event A consists of all outcomes in which A does not occur. Since either A or its complement must occur, their probabilities sum to one. Complements are often easier to count than the event itself. The complement rule is especially valuable for questions involving “at least one.” Instead of counting all ways that an event can happen, calculate the probability that it never happens and subtract from one. This works because an event and its complement are disjoint and together exhaust all outcomes. For three independent fair coin tosses, the probability of at least one head is 1 − P(no heads) = 1 − (1/2)^3 = 7/8. Counting every successful sequence individually would take longer.",
+
+  "section4Example": "If P(rain) = 0.3, then P(no rain) = 1 − 0.3 = 0.7.",
+
+  "section5Title": "Adding Probabilities",
+
+  "section5Content": "For mutually exclusive events, the probability of either occurring is the sum of their probabilities. For overlapping events, subtract the probability of the overlap to avoid counting it twice. The general addition rule is P(A or B) = P(A) + P(B) − P(A and B). The word “or” is inclusive in the standard addition rule: A or B means A, B, or both. If the events overlap, their intersection was counted twice when we added P(A) and P(B), so we subtract it once. Mutually exclusive events have no overlap, making the subtraction term zero. For a fair die, let A be “even” and B be “at least 4.” Then A = {2,4,6}, B = {4,5,6}, and A ∩ B = {4,6}. Thus P(A ∪ B) = 3/6 + 3/6 − 2/6 = 4/6.",
+
+  "section5Example": "On a die, P(even or greater than 4) = 3/6 + 2/6 − 1/6 = 4/6.",
+
+  "section6Title": "Independence",
+
+  "section6Content": "Two events are independent if learning that one occurred does not change the probability of the other. Independent events satisfy P(A and B) = P(A)P(B). Repeated fair coin tosses are modelled as independent, but many real-world events are not. Independence is a statement about probabilities, not about whether events sound unrelated. If A and B are independent, knowing B happened leaves P(A) unchanged. Mutually exclusive events with positive probabilities cannot be independent, because one happening rules out the other. Sampling without replacement often creates dependence. A bag has three red and two blue balls. If you draw twice without replacement, the chance of red on the second draw changes depending on the first color. If you replace the first ball and mix again, the draws can be modelled as independent.",
+
+  "section6Example": "For two independent fair coin tosses, P(two heads) = 1/2 × 1/2 = 1/4.",
+
+  "section7Title": "Conditional Probability",
+
+  "section7Content": "Conditional probability asks how likely A is given that B has occurred. When P(B) > 0, P(A|B) = P(A and B)/P(B). The conditioning event changes the group of outcomes being considered. Conditional probability changes the reference group. Instead of asking about every outcome in the original sample space, we restrict attention to those where B happened. The formula P(A|B) = P(A∩B)/P(B) requires P(B) > 0. Confusing P(A|B) with P(B|A) is a common and consequential error. From a standard deck, P(ace | heart) = 1/13 because there is one ace among thirteen hearts. But P(heart | ace) = 1/4 because one of the four aces is a heart. These probabilities answer different questions.",
+
+  "section7Example": "A card is drawn from a standard 52-card deck. Given that it is a heart, the probability it is an ace is 1/13.",
+
+  "section8Title": "Counting with the Multiplication Principle",
+
+  "section8Content": "If one choice can be made in m ways and a second independent choice of option has n possibilities for each first choice, there are mn combined possibilities. This counting principle underlies permutations, combinations, and many probability calculations. The multiplication principle counts sequences of choices, whether or not the choices are probabilistically independent. If the number of options changes after a choice, multiply the appropriate stage counts. In probability problems, this count often provides the denominator for equally likely arrangements. A four-digit PIN using digits 0–9 with repetition allowed has 10^4 = 10,000 possible sequences, including 0000. If digits cannot repeat, the count is 10 × 9 × 8 × 7 = 5,040.",
+
+  "section8Example": "Three shirts and four pairs of trousers make 3 × 4 = 12 possible outfits.",
+
+  "section9Title": "Permutations",
+
+  "section9Content": "Permutations count arrangements where order matters. For n distinct objects, the number of arrangements is n!. For selecting and ordering r of n distinct objects without replacement, the count is n!/(n−r)!. Factorial notation n! means n × (n−1) × ... × 1, with 0! defined as 1. A permutation selects objects and assigns them distinct positions, so switching their order changes the outcome. Before choosing a formula, ask whether positions such as first and second place really matter. There are 6! = 720 ways to arrange six different books on a shelf. Selecting a president and vice president from six people gives 6 × 5 = 30 outcomes, because the two roles differ.",
+
+  "section9Example": "Choosing first and second place from 5 runners gives 5 × 4 = 20 ordered possibilities.",
+
+  "section10Title": "Combinations",
+
+  "section10Content": "Combinations count selections where order does not matter. The number of ways to choose r objects from n distinct objects is n!/[r!(n−r)!]. Deciding whether order matters is the crucial step before using a counting formula. In a combination, the same selected group is counted only once, regardless of ordering. The binomial coefficient “n choose r” divides ordered selections by the r! arrangements of each selected group. This distinction between combinations and permutations is central to card probabilities and sampling problems. A committee of three selected from eight people can be chosen in C(8,3) = 8!/(3!5!) = 56 ways. If three different offices were assigned instead, there would be 8 × 7 × 6 = 336 arrangements.",
+
+  "section10Example": "Selecting 2 students from 5 gives 5!/(2!3!) = 10 groups.",
+
+  "section11Title": "Random Variables",
+
+  "section11Content": "A random variable assigns a numerical value to each outcome of a random experiment. It may be discrete, such as the number of heads in three tosses, or continuous, such as a measured waiting time. Its probability distribution describes the likelihood of different values. A probability distribution lists or describes the possible values of a random variable and their probabilities. For a discrete variable, the probabilities must be nonnegative and sum to one. A continuous variable instead uses a density; probabilities correspond to areas over intervals, not the height of the density at a single point. For X = number of heads in two independent fair tosses, P(X=0)=1/4, P(X=1)=1/2 and P(X=2)=1/4. These add to 1. The distribution describes counts rather than ordered sequences.",
+
+  "section11Example": "Let X be the number of heads in two fair coin tosses. Then X can be 0, 1, or 2 with probabilities 1/4, 1/2, and 1/4.",
+
+  "section12Title": "Expected Value",
+
+  "section12Content": "Expected value is a probability-weighted average. It describes a long-run average under repeated comparable trials, not necessarily an outcome that can occur in one trial. It is useful for evaluating games, insurance, and uncertain decisions. Expected value is linear: E(X+Y)=E(X)+E(Y), even when X and Y are dependent, provided expectations exist. It is a useful measure for comparing repeated decisions, but it says nothing by itself about how widely outcomes vary. A high expected payoff may come with considerable risk. A game pays €10 with probability 0.2 and €0 otherwise. Its expected payout is 0.2 × €10 + 0.8 × €0 = €2. If entry costs €3, the expected net result is −€1 per play.",
+
+  "section12Example": "For a fair die, E(X) = (1+2+3+4+5+6)/6 = 3.5, even though 3.5 cannot appear on a roll.",
+
+  "section13Title": "Variance and Spread",
+
+  "section13Content": "Two random variables can have the same expected value but different uncertainty. Variance measures the expected squared distance from the mean, and standard deviation is its square root. Larger spread means outcomes tend to vary more around the expected value. Variance is E[(X−E(X))²]. Squaring makes positive and negative deviations contribute rather than cancel. Standard deviation is measured in the original units and is often easier to interpret. Two choices with the same expectation may have very different variability, which matters in financial and operational decisions. A certain €10 payout has expected value €10 and standard deviation zero. A payout of €0 or €20 with equal chances also averages €10, but its standard deviation is €10.",
+
+  "section13Example": "A fixed payment of €10 has variance zero. A fair 50–50 outcome of €0 or €20 has the same mean €10 but greater variance.",
+
+  "section14Title": "Bayes’ Rule",
+
+  "section14Content": "Bayes’ rule updates a probability when new evidence becomes available. It combines a prior probability with how likely the evidence is under competing explanations. Base rates matter: even a reasonably accurate test can produce many false positives when a condition is rare. Bayes’ rule is P(A|B)=P(B|A)P(A)/P(B) when P(B)>0. The prior probability P(A) matters as much as the test or evidence. To avoid confusing percentages, it can help to imagine a population of 10,000 people and count true and false positives explicitly. Suppose 100 of 10,000 people have a condition. A test detects 90 of them and falsely flags 990 of the 9,900 healthy people. Among 1,080 positive tests, only 90 are true positives: 90/1080 ≈ 8.33%.",
+
+  "section14Example": "If 1% have a condition, a test detects 90% of cases and falsely flags 10% of healthy people, P(condition | positive) = 0.009/(0.009 + 0.099) ≈ 8.3%.",
+
+  "section15Title": "Probability in Decisions",
+
+  "section15Content": "Probability helps us compare uncertain choices, but the quality of a conclusion depends on the model. Check whether events are independent, whether outcomes are equally likely, and whether probabilities come from reliable data. A small sample or a biased process can make confident-looking numbers misleading. Probability is most useful when the assumptions are visible. A fair die, an independent trial, or a representative sample is a model choice, not a fact to take for granted. Check how the data were collected, whether outcomes affect one another, and whether a rare event carries a large consequence. A lottery with a 1-in-1,000,000 chance of a €100,000 prize has expected gross payout €0.10 per ticket. If a ticket costs €2, its expected net value is −€1.90, ignoring any other prizes. This does not predict the result of one ticket.",
+
+  "section15Example": "A forecast of 70% rain does not mean rain must occur. Across many comparable situations assigned 70%, a well-calibrated forecast should see rain about 70% of the time.",
+
+  "quiz": [
+    {
+      "question": "What does a probability of 0.7 describe?",
+      "optionA": "An event must occur today.",
+      "optionB": "An event has a modelled likelihood of 70%.",
+      "optionC": "An event lasts 70% of the day.",
+      "optionD": "An event covers 70% of the area.",
+      "correctAnswer": "B",
+      "explanation": "Probability describes uncertainty about an event under a specified model."
+    },
+    {
+      "question": "How many ordered outcomes are there for two coin tosses?",
+      "optionA": "2",
+      "optionB": "3",
+      "optionC": "4",
+      "optionD": "8",
+      "correctAnswer": "C",
+      "explanation": "HH, HT, TH and TT are four distinct ordered outcomes."
+    },
+    {
+      "question": "On a fair die, what is P(rolling less than 3)?",
+      "optionA": "1/3",
+      "optionB": "1/2",
+      "optionC": "2/3",
+      "optionD": "1/6",
+      "correctAnswer": "A",
+      "explanation": "The favorable outcomes are 1 and 2, giving 2/6 = 1/3."
+    },
+    {
+      "question": "What is P(at least one head) in three independent fair tosses?",
+      "optionA": "1/8",
+      "optionB": "1/2",
+      "optionC": "3/8",
+      "optionD": "7/8",
+      "correctAnswer": "D",
+      "explanation": "Use the complement: 1 − P(all tails) = 1 − 1/8 = 7/8."
+    },
+    {
+      "question": "For events A and B, what is P(A or B)?",
+      "optionA": "P(A)+P(B) always",
+      "optionB": "P(A)+P(B)−P(A and B)",
+      "optionC": "P(A)P(B) always",
+      "optionD": "P(A)−P(B)",
+      "correctAnswer": "B",
+      "explanation": "Subtract the intersection to avoid double-counting overlapping outcomes."
+    },
+    {
+      "question": "Two events with positive probabilities are mutually exclusive. Can they be independent?",
+      "optionA": "Always",
+      "optionB": "Only for coin tosses",
+      "optionC": "No",
+      "optionD": "Only if equally likely",
+      "correctAnswer": "C",
+      "explanation": "If one occurs, the other cannot; independence would require a positive joint probability."
+    },
+    {
+      "question": "Given a card is a heart, what is the probability it is an ace?",
+      "optionA": "1/13",
+      "optionB": "1/4",
+      "optionC": "4/13",
+      "optionD": "1/52",
+      "correctAnswer": "A",
+      "explanation": "One of the thirteen hearts is an ace."
+    },
+    {
+      "question": "How many four-digit PIN sequences are possible if digits can repeat, including 0000?",
+      "optionA": "40",
+      "optionB": "5040",
+      "optionC": "1000",
+      "optionD": "10000",
+      "correctAnswer": "D",
+      "explanation": "There are 10 choices at each of four positions: 10⁴."
+    },
+    {
+      "question": "How many arrangements of six different books are possible?",
+      "optionA": "36",
+      "optionB": "720",
+      "optionC": "120",
+      "optionD": "6",
+      "correctAnswer": "B",
+      "explanation": "The number of arrangements is 6! = 720."
+    },
+    {
+      "question": "How many three-person committees can be chosen from eight people?",
+      "optionA": "336",
+      "optionB": "24",
+      "optionC": "56",
+      "optionD": "8",
+      "correctAnswer": "C",
+      "explanation": "C(8,3) = 8!/(3!5!) = 56."
+    },
+    {
+      "question": "For two fair tosses, what is P(exactly one head)?",
+      "optionA": "1/2",
+      "optionB": "1/4",
+      "optionC": "3/4",
+      "optionD": "1",
+      "correctAnswer": "A",
+      "explanation": "HT and TH are two of four equally likely ordered outcomes."
+    },
+    {
+      "question": "A game pays €10 with probability 0.2 and €0 otherwise. What is its expected payout?",
+      "optionA": "€10",
+      "optionB": "€5",
+      "optionC": "€0.20",
+      "optionD": "€2",
+      "correctAnswer": "D",
+      "explanation": "Expected payout = 0.2×10 + 0.8×0 = €2."
+    },
+    {
+      "question": "Which quantity measures spread in the same units as the variable?",
+      "optionA": "Variance",
+      "optionB": "Standard deviation",
+      "optionC": "Probability mass",
+      "optionD": "Expected square only",
+      "correctAnswer": "B",
+      "explanation": "Standard deviation is the square root of variance and uses the original units."
+    },
+    {
+      "question": "If a rare condition affects 1% of people, why can a positive test still have low predictive value?",
+      "optionA": "Tests cannot detect rare conditions.",
+      "optionB": "All positives are false.",
+      "optionC": "False positives among many healthy people can outnumber true positives.",
+      "optionD": "The prior probability never matters.",
+      "correctAnswer": "C",
+      "explanation": "Bayes’ rule combines test accuracy with the base rate."
+    },
+    {
+      "question": "A ticket costs €2 and has expected gross payout €0.10. What is its expected net value?",
+      "optionA": "−€1.90",
+      "optionB": "€2.10",
+      "optionC": "€0.10",
+      "optionD": "−€0.10",
+      "correctAnswer": "A",
+      "explanation": "Subtract the ticket cost: €0.10 − €2 = −€1.90."
+    }
+  ]
+}
