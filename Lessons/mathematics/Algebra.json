@@ -1,0 +1,237 @@
+{
+  "lessonId": "math_003",
+  "lessonNumber": 3,
+  "lessonTitle": "Algebra",
+  "lessonType": "Theory",
+  "lessonSubject": "Mathematics",
+  "lessonDescription": "An accessible, detailed introduction to algebra, with explanations, worked examples, and a knowledge check.",
+  "lessonImage": "",
+
+  "section1Title": "Why Algebra Uses Letters",
+
+  "section1Content": "Algebra extends arithmetic by using symbols for unknown or changing quantities. A variable does not have to be mysterious: it is a name for a value. Equations express relationships, and solving them means finding values that make those relationships true. Algebra lets us describe an entire family of problems with one rule.",
+
+  "section1Example": "If each ticket costs €8, the cost of n tickets is 8n. For n = 5, the cost is €40.",
+
+  "section2Title": "Expressions and Terms",
+
+  "section2Content": "An algebraic expression may contain numbers, variables, and operations. A term is a part separated by addition or subtraction. A coefficient multiplies a variable. Like terms share the same variable part and powers; unlike terms cannot be combined merely by adding their coefficients.",
+
+  "section2Example": "In 3x + 5x − 2, the first two terms are like terms. Simplifying gives 8x − 2, not 8x² − 2.",
+
+  "section3Title": "Substitution",
+
+  "section3Content": "Substitution replaces variables with known values. Parentheses are especially important when substituting negative numbers, because squaring −3 and taking the negative of 3² are not the same expression. Substitution is also a useful way to check an equation after solving it.",
+
+  "section3Example": "For x = −3, x² + 2x = (−3)² + 2(−3) = 9 − 6 = 3.",
+
+  "section4Title": "Equality and Balance",
+
+  "section4Content": "An equation is a statement that two expressions are equal. If we add, subtract, multiply, or divide both sides by the same appropriate quantity, equality is preserved. Dividing by a variable requires care because that variable might be zero. The balance idea is the foundation of solving equations.",
+
+  "section4Example": "x + 7 = 15. Subtract 7 from both sides to obtain x = 8. Check: 8 + 7 = 15.",
+
+  "section5Title": "One-Step Equations",
+
+  "section5Content": "One-step equations can be solved by undoing an operation with its inverse. Addition is undone by subtraction; multiplication by nonzero numbers is undone by division. The purpose is to isolate the variable without changing the set of solutions.",
+
+  "section5Example": "5x = 35 gives x = 7 after dividing both sides by 5. The equation x − 9 = 4 gives x = 13.",
+
+  "section6Title": "Multi-Step Equations",
+
+  "section6Content": "When an equation has several operations, simplify each side first, then collect variable terms and constants. Work carefully through parentheses and negative signs. Finally, substitute the answer into the original equation, not only into a simplified intermediate line.",
+
+  "section6Example": "3(x + 2) − 4 = 17 becomes 3x + 2 = 17, then 3x = 15, so x = 5.",
+
+  "section7Title": "The Distributive Property",
+
+  "section7Content": "Multiplication distributes across addition and subtraction: a(b + c) = ab + ac. Expanding removes parentheses; factoring reverses the process by finding a common factor. Both are useful, but neither should change the value of the expression.",
+
+  "section7Example": "4(2x − 3) = 8x − 12. In reverse, 6x + 9 = 3(2x + 3).",
+
+  "section8Title": "Fractions in Equations",
+
+  "section8Content": "An equation may contain fractions or decimal coefficients. Multiplying both sides by a common nonzero denominator often simplifies the calculation. Keep track of excluded denominator values when variables appear in denominators.",
+
+  "section8Example": "x/3 + 2 = 6. Subtract 2 to get x/3 = 4, then multiply by 3: x = 12.",
+
+  "section9Title": "Inequalities",
+
+  "section9Content": "An inequality describes values that are greater or smaller rather than exactly equal. Most equation-solving operations also work for inequalities, but multiplying or dividing by a negative number reverses the inequality sign. Solutions often form an interval rather than one value.",
+
+  "section9Example": "−2x < 6. Divide by −2 and reverse the sign: x > −3.",
+
+  "section10Title": "Coordinates and Linear Relationships",
+
+  "section10Content": "A linear relationship has a constant rate of change. The equation y = mx + b describes a line with slope m and vertical intercept b. Tables and graphs show how the output changes when the input changes. The slope can be positive, negative, or zero.",
+
+  "section10Example": "For y = 2x + 1, the points (0,1), (1,3), and (2,5) lie on the line. Each increase of 1 in x adds 2 to y.",
+
+  "section11Title": "Solving Two Equations",
+
+  "section11Content": "A system of equations asks for values that satisfy multiple relationships at once. Substitution replaces one variable using another equation; elimination combines equations to remove a variable. Geometrically, two nonparallel lines meet at one point.",
+
+  "section11Example": "Solve x + y = 7 and x − y = 1. Adding gives 2x = 8, so x = 4 and y = 3.",
+
+  "section12Title": "Exponents and Algebraic Rules",
+
+  "section12Content": "Exponent laws make repeated multiplication easier to express. For the same nonzero base, multiplying powers adds exponents, while dividing powers subtracts them. A power raised to a power multiplies the exponents. These laws require attention to bases, parentheses, and zero restrictions.",
+
+  "section12Example": "x³ × x² = x⁵. Also (x²)³ = x⁶. But x² + x³ cannot be simplified to x⁵.",
+
+  "section13Title": "Polynomials",
+
+  "section13Content": "A polynomial is a sum of terms with nonnegative integer powers of variables. Its degree is the highest power present after simplification. Adding polynomials combines like terms. Multiplying them uses the distributive property repeatedly.",
+
+  "section13Example": "(x + 2)(x + 3) = x² + 5x + 6. The polynomial x² + 5x + 6 has degree 2.",
+
+  "section14Title": "Quadratic Equations",
+
+  "section14Content": "A quadratic equation contains a squared variable as its highest power. Some quadratics can be solved by factoring; others require completing the square or the quadratic formula. Solutions may be real, repeated, or nonreal depending on the coefficients.",
+
+  "section14Example": "x² − 5x + 6 = 0 factors as (x − 2)(x − 3) = 0. Therefore x = 2 or x = 3.",
+
+  "section15Title": "Modelling and Checking",
+
+  "section15Content": "The value of algebra is not only solving symbols. It helps translate real constraints into mathematical relationships. Define the variable clearly, form an equation, solve it, and interpret the answer in the original setting. Reject values that violate practical restrictions, even if they solve the algebraic equation.",
+
+  "section15Example": "A taxi charges €5 plus €2 per kilometre. If the fare is €23, solve 5 + 2d = 23 to obtain d = 9 km.",
+
+  "quiz": [
+    {
+      "question": "Simplify 3x + 5x.",
+      "optionA": "8x²",
+      "optionB": "8x",
+      "optionC": "15x",
+      "optionD": "2x",
+      "correctAnswer": "B",
+      "explanation": "The correct answer is 8x. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Solve x + 7 = 15.",
+      "optionA": "7",
+      "optionB": "15",
+      "optionC": "8",
+      "optionD": "22",
+      "correctAnswer": "C",
+      "explanation": "The correct answer is 8. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Solve −2x < 6.",
+      "optionA": "x < −3",
+      "optionB": "x < 3",
+      "optionC": "x > 3",
+      "optionD": "x > −3",
+      "correctAnswer": "D",
+      "explanation": "The correct answer is x > −3. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What is the slope of y = 2x + 1?",
+      "optionA": "2",
+      "optionB": "1",
+      "optionC": "0",
+      "optionD": "−2",
+      "correctAnswer": "A",
+      "explanation": "The correct answer is 2. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Solve x + y = 7 and x − y = 1 for x.",
+      "optionA": "3",
+      "optionB": "4",
+      "optionC": "5",
+      "optionD": "6",
+      "correctAnswer": "B",
+      "explanation": "The correct answer is 4. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "What are the roots of x² − 5x + 6 = 0?",
+      "optionA": "1 and 6",
+      "optionB": "−2 and −3",
+      "optionC": "2 and 3",
+      "optionD": "0 and 5",
+      "correctAnswer": "C",
+      "explanation": "The correct answer is 2 and 3. Review the relevant explanation and worked example in the lesson."
+    },
+    {
+      "question": "Which statement best reflects the section “The Distributive Property”?",
+      "optionA": "Multiplication distributes across addition and subtraction: a(b + c) = ab + ac.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Fractions in Equations”?",
+      "optionA": "An equation may contain fractions or decimal coefficients.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Inequalities”?",
+      "optionA": "An inequality describes values that are greater or smaller rather than exactly equal.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Coordinates and Linear Relationships”?",
+      "optionA": "A linear relationship has a constant rate of change.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Solving Two Equations”?",
+      "optionA": "A system of equations asks for values that satisfy multiple relationships at once.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Exponents and Algebraic Rules”?",
+      "optionA": "Exponent laws make repeated multiplication easier to express.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Polynomials”?",
+      "optionA": "A polynomial is a sum of terms with nonnegative integer powers of variables.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Quadratic Equations”?",
+      "optionA": "A quadratic equation contains a squared variable as its highest power.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    },
+    {
+      "question": "Which statement best reflects the section “Modelling and Checking”?",
+      "optionA": "The value of algebra is not only solving symbols.",
+      "optionB": "Every calculation is valid without checking its assumptions.",
+      "optionC": "The same numerical method works for every problem without exception.",
+      "optionD": "Definitions and units never affect a mathematical answer.",
+      "correctAnswer": "A",
+      "explanation": "The section explains the stated principle and illustrates its use. The alternatives make unjustified universal claims."
+    }
+  ]
+}
