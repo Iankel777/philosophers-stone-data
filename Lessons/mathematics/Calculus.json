@@ -1,0 +1,237 @@
+{
+  "lessonId": "math_007",
+  "lessonNumber": 7,
+  "lessonTitle": "Calculus",
+  "lessonType": "Theory",
+  "lessonSubject": "Mathematics",
+  "lessonDescription": "A clear introduction to limits, derivatives, integrals, and the fundamental theorem of calculus, with carefully worked examples, real-world interpretations, and a comprehensive quiz.",
+  "lessonImage": "",
+
+  "section1Title": "Change and Accumulation",
+
+  "section1Content": "Calculus is built around two questions: how quickly is something changing at an instant, and how much accumulates over an interval? Derivatives address rates of change; integrals address accumulation. Both rely on limits, which make it possible to reason about quantities that approach a value. The central insight is that a changing quantity can be studied locally and globally. Locally, we ask what its rate is at a particular instant. Globally, we ask what the total effect of that changing rate is across an interval. The two questions are connected, but they are not interchangeable. A car may travel 100 km in two hours, giving an average speed of 50 km/h, yet its speedometer may read 30 km/h at one instant and 70 km/h at another. The average does not reveal every instantaneous value.",
+
+  "section1Example": "Speed describes how distance changes with time. Total distance travelled can be found by accumulating speed over time when the direction and conditions are appropriate.",
+
+  "section2Title": "Functions as Models",
+
+  "section2Content": "Before differentiating or integrating, identify the function, its input, its output, and the units involved. A model might give position as a function of time or cost as a function of quantity. Calculus studies how that function behaves, not just individual numerical outputs. A formula is a model, not the physical process itself. The input domain matters: negative time may be meaningless for a particular experiment, even when the formula accepts it. Units are equally important because they tell us what a derivative or integral represents. If a tank contains V(t) = 100 + 4t litres after t minutes, its volume increases at 4 litres per minute. The model cannot remain valid forever if the tank has finite capacity.",
+
+  "section2Example": "If s(t) = t² metres for time t in seconds, the position at t = 3 is 9 m.",
+
+  "section3Title": "Average Rate of Change",
+
+  "section3Content": "The average rate of change between two inputs is the difference in outputs divided by the difference in inputs. On a graph, it is the slope of the secant line through two points. It tells us what happened over an interval, not necessarily at one instant. For a function f, average rate over [a,b] is [f(b) − f(a)]/(b − a), with a ≠ b. This is a slope calculation. If the rate varies across the interval, the average may differ substantially from the rate at either endpoint. Shrinking the interval around one input leads toward the idea of a derivative. For f(x) = x², the average rate from 2 to 2.1 is (4.41 − 4)/0.1 = 4.1. From 2 to 2.01 it is (4.0401 − 4)/0.01 = 4.01. Both approach 4.",
+
+  "section3Example": "For f(x) = x² from x = 1 to x = 3, the average rate is (9 − 1)/(3 − 1) = 4.",
+
+  "section4Title": "The Idea of a Limit",
+
+  "section4Content": "A limit describes what value a function approaches as its input approaches a point. The function need not be defined at that exact point for the limit to exist. Limits let us make precise sense of rates over intervals that become arbitrarily small. The notation lim as x approaches a of f(x) = L means that f(x) can be made as close to L as desired by taking x sufficiently close to a, without necessarily setting x equal to a. Left-hand and right-hand limits must agree for a two-sided limit to exist. A graph may approach a height from both sides even when the point itself is missing. Consider f(x) = (x² − 4)/(x − 2) for x ≠ 2. Factoring gives x + 2 wherever the fraction is defined. As x approaches 2, f(x) approaches 4, although f(2) is undefined.",
+
+  "section4Example": "For x ≠ 1, (x² − 1)/(x − 1) = x + 1. As x approaches 1, the expression approaches 2 even though the original fraction is undefined at x = 1.",
+
+  "section5Title": "Continuity",
+
+  "section5Content": "A function is continuous at a point when its value agrees with its limit there. Informally, the graph has no jump or hole at that point. Continuity matters because many theorems about change and accumulation assume it. A graph can be continuous yet have a sharp corner. Continuity at a requires three conditions: f(a) exists, the limit as x approaches a exists, and that limit equals f(a). A removable discontinuity can sometimes be repaired by defining one missing value. A jump discontinuity cannot be repaired that way because the two one-sided limits disagree. Define f(x) = x + 2 for x ≠ 2 and f(2) = 9. The limit at 2 is 4 but f(2) = 9, so the function is not continuous there. Redefining f(2) = 4 would make it continuous.",
+
+  "section5Example": "The function f(x) = |x| is continuous at x = 0, but its graph has a corner there.",
+
+  "section6Title": "The Derivative",
+
+  "section6Content": "The derivative measures instantaneous rate of change. It is defined as the limit of an average rate over a shrinking interval when that limit exists. Geometrically, it gives the slope of the tangent line. Physically, a position derivative gives velocity. The derivative is f′(a) = lim as h approaches 0 of [f(a+h) − f(a)]/h, provided the limit exists. The denominator is never set equal to zero in the fraction; instead, we study values of h approaching zero. A sharp corner, cusp, or certain discontinuities can prevent a derivative from existing. For f(x) = x², [f(x+h) − f(x)]/h = [2xh + h²]/h = 2x + h for h ≠ 0. Taking h toward zero gives f′(x) = 2x.",
+
+  "section6Example": "For f(x) = x², the derivative is f′(x) = 2x. At x = 3, the tangent slope is 6.",
+
+  "section7Title": "Basic Differentiation Rules",
+
+  "section7Content": "The derivative of a constant is zero. The power rule differentiates xⁿ as nxⁿ⁻¹ for applicable exponents. Sums are differentiated term by term, and constant factors can be taken outside. These rules make many derivatives faster than returning to the limit definition each time. For differentiable functions, the power rule extends beyond positive whole-number powers wherever the expressions are defined. A constant multiple stays outside differentiation, and derivatives distribute across sums. A quick estimate of the slope can help catch mistakes in sign or exponent. Differentiate f(x) = 5x⁴ − 3x² + 8: f′(x) = 20x³ − 6x. At x = 1, the slope is 14.",
+
+  "section7Example": "If f(x) = 3x³ − 5x + 7, then f′(x) = 9x² − 5.",
+
+  "section8Title": "Product and Quotient Rules",
+
+  "section8Content": "When functions are multiplied or divided, derivatives require more than differentiating each piece independently. The product rule is (uv)′ = u′v + uv′. The quotient rule has a related structure and requires a nonzero denominator. The product rule matters because changing one factor changes the whole product even if the other factor is temporarily fixed. For u/v, the quotient rule is (u′v − uv′)/v² wherever v ≠ 0. Memorizing the rules is useful, but checking them on simple examples makes them easier to trust. For f(x) = x/(x+1), the quotient rule gives [(x+1) − x]/(x+1)² = 1/(x+1)² for x ≠ −1.",
+
+  "section8Example": "For f(x) = x² sin x, f′(x) = 2x sin x + x² cos x.",
+
+  "section9Title": "The Chain Rule",
+
+  "section9Content": "The chain rule differentiates compositions of functions. Differentiate the outer function while keeping the inner expression, then multiply by the derivative of the inner expression. Recognizing the inner and outer layers is often the key step. Many formulas have layers: an outer operation applied to an inner expression. The chain rule says the rate of the whole depends on both layers. For y = f(g(x)), dy/dx = f′(g(x))g′(x). This is also the foundation of related-rates problems, where two changing quantities are linked by an equation. If y = √(1 + x²), then y′ = [1/(2√(1+x²))] × 2x = x/√(1+x²). The inner derivative 2x cannot be omitted.",
+
+  "section9Example": "For f(x) = (3x + 1)⁴, f′(x) = 4(3x + 1)³ × 3 = 12(3x + 1)³.",
+
+  "section10Title": "Derivatives and Motion",
+
+  "section10Content": "If position is a differentiable function of time, velocity is its derivative. Acceleration is the derivative of velocity. The sign of velocity indicates direction, while its magnitude gives speed. Units provide an immediate check: metres differentiated with respect to seconds produce metres per second. Velocity is signed: a negative velocity indicates motion in the negative coordinate direction. Speed is the magnitude of velocity. Acceleration describes the rate of change of velocity, not necessarily whether the object is moving quickly. A moving object can have zero acceleration if its velocity is constant. For s(t) = 12t − 2t², velocity is v(t) = 12 − 4t and acceleration is −4. At t = 4, velocity is −4 units per second, so speed is 4 units per second.",
+
+  "section10Example": "If s(t) = 5t² metres, then v(t) = 10t m/s and a(t) = 10 m/s².",
+
+  "section11Title": "Optimization",
+
+  "section11Content": "Derivatives help locate local maxima and minima. At a differentiable interior extremum, the derivative is zero, but not every point with zero derivative is an extremum. Check the function’s behavior and any endpoints or constraints before deciding on an optimum. To find an optimum on a closed interval, examine critical points inside the interval and also its endpoints. A critical point occurs where the derivative is zero or undefined, provided the function itself is defined there. A sign change in the derivative can reveal whether a function rises or falls around the point. For f(x) = x(10 − x) on [0,10], f′(x) = 10 − 2x. The critical point is x = 5, giving f(5) = 25. At both endpoints the value is zero, so 25 is the maximum.",
+
+  "section11Example": "For f(x) = −(x − 2)² + 5, the maximum value is 5 at x = 2.",
+
+  "section12Title": "Antiderivatives",
+
+  "section12Content": "An antiderivative reverses differentiation. If F′(x) = f(x), then F is an antiderivative of f. Because differentiating a constant gives zero, indefinite integrals include an arbitrary constant C. Antiderivatives are useful for reconstructing accumulated quantities from their rates. Antiderivatives are not unique: adding any constant gives the same derivative. The notation ∫f(x) dx = F(x) + C records this family. When integrating powers, the familiar power rule becomes xⁿ⁺¹/(n+1) for n ≠ −1; the exceptional case ∫1/x dx is ln|x| + C on intervals avoiding zero. Integrate 6x² − 4x + 3: the result is 2x³ − 2x² + 3x + C. Differentiate it to check that you recover the original expression.",
+
+  "section12Example": "Since the derivative of x³/3 is x², ∫x² dx = x³/3 + C.",
+
+  "section13Title": "Definite Integrals",
+
+  "section13Content": "A definite integral accumulates signed contributions across an interval. For a nonnegative continuous function, it equals the area between the graph and the horizontal axis. For functions below the axis, the signed contribution is negative. Units reflect the product of the function’s units and the input’s units. A definite integral can be approximated by dividing an interval into many narrow pieces and summing rectangles. As the widths shrink, the sums approach a limit for sufficiently well-behaved functions. The signed-area interpretation is important: portions below the horizontal axis subtract from the integral, even though their geometric area is positive. For f(x) = x on [0,2], the exact integral is 2. For f(x) = x on [−1,1], the signed integral is 0 because the negative and positive triangular contributions cancel.",
+
+  "section13Example": "∫ from 0 to 2 of x dx = 2, the area of a triangle with base 2 and height 2.",
+
+  "section14Title": "The Fundamental Theorem",
+
+  "section14Content": "The fundamental theorem of calculus connects differentiation and integration. Under suitable conditions, integrating a rate over an interval gives the net change in the original quantity. It also allows many definite integrals to be calculated using antiderivatives. If F′ = f and f is continuous, then the integral of f from a to b equals F(b) − F(a). Conversely, differentiating the accumulation function A(x) = ∫ from a to x of f(t) dt gives A′(x) = f(x) under suitable conditions. This is the remarkable connection between rate and total change. If velocity is v(t) = 3t² metres per second, displacement from t = 1 to t = 3 is ∫ from 1 to 3 of 3t² dt = [t³] from 1 to 3 = 26 metres.",
+
+  "section14Example": "∫ from 1 to 3 of 2x dx = [x²] from 1 to 3 = 9 − 1 = 8.",
+
+  "section15Title": "What Calculus Can and Cannot Tell Us",
+
+  "section15Content": "Calculus supports physics, engineering, economics, biology, and data modelling. Its results depend on assumptions such as smoothness, suitable domains, and accurate models. A mathematically correct derivative cannot rescue a model that does not represent reality. Always interpret the result with its units and context. A derivative can describe sensitivity, an integral can describe total change, and both can support decisions. But the mathematical output is only as reliable as the underlying model and measurements. In applied work, explain whether a result is exact within the model or merely an estimate of reality. If a business models cost as C(q) = 100 + 5q + 0.01q², then marginal cost at q = 100 is C′(100) = 7 currency units per additional item, approximately for a small change in output.",
+
+  "section15Example": "If a cost model is C(q) = 100 + 5q + 0.01q², then C′(q) = 5 + 0.02q describes marginal cost in currency per item.",
+
+  "quiz": [
+    {
+      "question": "Which question is answered by a derivative?",
+      "optionA": "How much has accumulated over an interval?",
+      "optionB": "How quickly is a quantity changing at one instant?",
+      "optionC": "How many outcomes are possible?",
+      "optionD": "What is the total area of a circle?",
+      "correctAnswer": "B",
+      "explanation": "A derivative gives an instantaneous rate of change where it exists."
+    },
+    {
+      "question": "For V(t) = 100 + 4t litres, what is dV/dt?",
+      "optionA": "100 litres",
+      "optionB": "104 litres",
+      "optionC": "4 litres per minute",
+      "optionD": "4 minutes per litre",
+      "correctAnswer": "C",
+      "explanation": "The derivative of 100 + 4t with respect to time is 4 litres per minute."
+    },
+    {
+      "question": "What is the average rate of f(x)=x² from x=1 to x=3?",
+      "optionA": "4",
+      "optionB": "6",
+      "optionC": "2",
+      "optionD": "8",
+      "correctAnswer": "A",
+      "explanation": "(9 − 1)/(3 − 1) = 8/2 = 4."
+    },
+    {
+      "question": "What is the limit of (x²−4)/(x−2) as x approaches 2?",
+      "optionA": "0",
+      "optionB": "2",
+      "optionC": "Undefined as a limit",
+      "optionD": "4",
+      "correctAnswer": "D",
+      "explanation": "For x ≠ 2 the expression simplifies to x+2, whose limit is 4."
+    },
+    {
+      "question": "What is required for continuity at x=a?",
+      "optionA": "Only that f(a) exists",
+      "optionB": "f(a) exists and equals the limit at a",
+      "optionC": "Only that a derivative exists",
+      "optionD": "Only that a graph can be drawn",
+      "correctAnswer": "B",
+      "explanation": "Continuity requires the function value and the two-sided limit to exist and agree."
+    },
+    {
+      "question": "What is the derivative of x²?",
+      "optionA": "x",
+      "optionB": "x³",
+      "optionC": "2x",
+      "optionD": "2",
+      "correctAnswer": "C",
+      "explanation": "The limit definition or power rule gives 2x."
+    },
+    {
+      "question": "Differentiate 5x⁴−3x²+8.",
+      "optionA": "20x³−6x",
+      "optionB": "5x³−3x",
+      "optionC": "20x⁴−6x",
+      "optionD": "x⁵−x³",
+      "correctAnswer": "A",
+      "explanation": "Apply the power rule to each term; the constant derivative is zero."
+    },
+    {
+      "question": "Differentiate x/(x+1), for x ≠ −1.",
+      "optionA": "1/(x+1)",
+      "optionB": "x/(x+1)²",
+      "optionC": "−1/(x+1)²",
+      "optionD": "1/(x+1)²",
+      "correctAnswer": "D",
+      "explanation": "The quotient rule simplifies to [(x+1)−x]/(x+1)²."
+    },
+    {
+      "question": "Differentiate (3x+1)⁴.",
+      "optionA": "4(3x+1)³",
+      "optionB": "12(3x+1)³",
+      "optionC": "12x³",
+      "optionD": "(3x+1)⁵",
+      "correctAnswer": "B",
+      "explanation": "Use the chain rule: multiply the outer derivative by the inner derivative 3."
+    },
+    {
+      "question": "If s(t)=12t−2t², what is acceleration?",
+      "optionA": "12",
+      "optionB": "12−4t",
+      "optionC": "−4",
+      "optionD": "−2t",
+      "correctAnswer": "C",
+      "explanation": "Velocity is 12−4t and its derivative is −4."
+    },
+    {
+      "question": "Where does f(x)=x(10−x) reach its maximum on [0,10]?",
+      "optionA": "x=5",
+      "optionB": "x=0",
+      "optionC": "x=10",
+      "optionD": "x=2",
+      "correctAnswer": "A",
+      "explanation": "The derivative 10−2x vanishes at 5, and endpoint values are lower."
+    },
+    {
+      "question": "Which is an antiderivative of 6x²−4x+3?",
+      "optionA": "6x³−4x²+3x",
+      "optionB": "3x²−4x+3",
+      "optionC": "2x³−4x²+3",
+      "optionD": "2x³−2x²+3x+C",
+      "correctAnswer": "D",
+      "explanation": "Differentiating 2x³−2x²+3x+C recovers the integrand."
+    },
+    {
+      "question": "What is the definite integral of x from 0 to 2?",
+      "optionA": "1",
+      "optionB": "2",
+      "optionC": "4",
+      "optionD": "0",
+      "correctAnswer": "B",
+      "explanation": "An antiderivative is x²/2, giving 4/2−0=2."
+    },
+    {
+      "question": "Evaluate the integral of 3t² from 1 to 3.",
+      "optionA": "8",
+      "optionB": "24",
+      "optionC": "26",
+      "optionD": "27",
+      "correctAnswer": "C",
+      "explanation": "The antiderivative t³ gives 27−1=26."
+    },
+    {
+      "question": "If C(q)=100+5q+0.01q², what is C′(100)?",
+      "optionA": "7",
+      "optionB": "5",
+      "optionC": "100",
+      "optionD": "2",
+      "correctAnswer": "A",
+      "explanation": "C′(q)=5+0.02q, so at 100 it is 7."
+    }
+  ]
+}
