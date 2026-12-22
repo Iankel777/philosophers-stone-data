@@ -1,0 +1,221 @@
+{
+  "lessonId": "psych_019",
+  "lessonNumber": 19,
+  "lessonTitle": "Organizational Psychology",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Explore how psychological science informs recruitment, leadership, teamwork, motivation, workplace wellbeing, organizational change, and ethical people analytics.",
+  "lessonImage": "",
+
+  "section1Title": "What Organizational Psychology Studies",
+  "section1Content": "Organizational psychology examines behavior in workplaces, including motivation, teamwork, leadership, job design, selection, and wellbeing. It uses surveys, observation, experiments, and personnel records to understand how people and systems influence one another. Its purpose is not merely to make employees work harder; good practice considers fairness, safety, dignity, and organizational effectiveness together. Research findings need to be tested in the context where they will be applied.",
+  "section1Example": "A distribution company studies whether clearer shift handovers improve both delivery reliability and employees’ reported workload.",
+
+  "section2Title": "Job Analysis and Role Design",
+  "section2Content": "Job analysis identifies the tasks, responsibilities, knowledge, and skills a role actually requires. It provides a basis for recruitment, training, performance criteria, and reasonable accommodations. Job design also considers autonomy, feedback, task variety, and meaningfulness. Poorly specified roles can create conflicting expectations even among capable employees. Organizations should revisit analyses when technology or workflows change.",
+  "section2Example": "Before hiring warehouse coordinators, a company observes daily work and discovers that exception handling matters more than the typing speed emphasized in its old job description.",
+
+  "section3Title": "Recruitment and Selection",
+  "section3Content": "Selection methods should predict relevant job performance while minimizing unfair barriers. Structured interviews, appropriate work samples, and validated assessments often provide more defensible evidence than informal impressions alone. A test can be consistent yet still measure something irrelevant to the job. Employers should evaluate accessibility, adverse impact, privacy, and local employment law. No method guarantees a perfect hiring decision.",
+  "section3Example": "Applicants for a customer-support role respond to the same realistic scenario using a scoring rubric rather than receiving entirely different conversational questions.",
+
+  "section4Title": "Onboarding and Organizational Socialization",
+  "section4Content": "New employees must learn formal procedures as well as unwritten expectations about communication and decision-making. Effective onboarding clarifies responsibilities, provides usable resources, and creates opportunities to ask questions. Socialization can support belonging, but pressure to conform should not suppress legitimate concerns. Early feedback helps organizations identify confusing systems rather than blaming newcomers for every mistake.",
+  "section4Example": "A new technician receives a mentor, a clear escalation map, and scheduled check-ins instead of being expected to infer safety procedures by watching others.",
+
+  "section5Title": "Work Motivation and Goal Setting",
+  "section5Content": "Work motivation concerns the direction, intensity, and persistence of effort. Goals can improve performance when they are specific, meaningful, achievable, and supported by feedback and resources. Narrow targets can also encourage shortcuts or neglect of unmeasured responsibilities. Rewards matter, but employees may also value competence, autonomy, and purpose. A good system examines what behavior incentives actually produce.",
+  "section5Example": "A call center rewards issue resolution quality alongside response time so agents are not encouraged to end calls before customers receive help.",
+
+  "section6Title": "Performance Management and Feedback",
+  "section6Content": "Performance management combines expectations, observation, coaching, and decisions about development. Evaluations should use job-relevant evidence rather than a supervisor’s general impression. Common biases include recency effects, halo effects, and unequal standards across groups. Frequent constructive conversations can be more useful than one annual score. Metrics need safeguards against gaming and should not replace professional judgment.",
+  "section6Example": "A manager reviews several documented projects and customer outcomes rather than judging an employee mainly by the most recent difficult week.",
+
+  "section7Title": "Leadership and Influence",
+  "section7Content": "Leadership involves shaping shared direction, coordinating action, and enabling others to contribute. Different situations call for different combinations of structure, support, participation, and decision speed. Charisma alone is not evidence of good leadership. Researchers evaluate outcomes such as trust, learning, turnover, safety, and performance, while considering organizational conditions. Ethical leadership also requires accountability for power.",
+  "section7Example": "During an equipment failure, a supervisor gives direct safety instructions; afterward, the team participates in reviewing causes and improving procedures.",
+
+  "section8Title": "Teams and Coordination",
+  "section8Content": "Teams succeed when members have complementary expertise, clear roles, dependable communication, and a shared understanding of goals. Coordination failures can occur even when each individual is competent. Team size, task interdependence, and communication channels influence performance. Effective meetings make decisions and ownership explicit rather than simply increasing discussion.",
+  "section8Example": "A hospital handover uses a standardized checklist so medication changes, pending tests, and responsibility for follow-up are not lost between shifts.",
+
+  "section9Title": "Psychological Safety and Speaking Up",
+  "section9Content": "Psychological safety describes a shared belief that interpersonal risks such as asking questions or reporting mistakes can be taken without humiliation or retaliation. It does not mean avoiding standards or disagreement. Leaders support it by inviting concerns, responding constructively, and following through on reported problems. Safety-critical settings especially benefit when near misses are discussed honestly.",
+  "section9Example": "A junior mechanic reports a possible inspection error, and the supervisor investigates the issue rather than punishing the person for raising it.",
+
+  "section10Title": "Organizational Culture and Climate",
+  "section10Content": "Organizational culture includes enduring shared assumptions and practices, while climate concerns employees’ perceptions of current policies and experiences. Posters describing values may differ from what promotions and daily decisions reward. Researchers look for patterns across teams and levels rather than assuming one uniform company culture. Change requires aligning systems and behavior, not simply introducing new slogans.",
+  "section10Example": "A company claims that safety comes first but consistently rewards production speed over reporting hazards; workers learn which priority actually governs decisions.",
+
+  "section11Title": "Conflict, Negotiation, and Fairness",
+  "section11Content": "Workplace conflict can concern tasks, resources, relationships, or procedures. Some task disagreement improves decisions when handled respectfully, whereas personal hostility often damages collaboration. Perceived fairness includes outcomes, decision processes, and interpersonal treatment. Negotiation works better when participants clarify interests and constraints instead of treating every disagreement as a contest of personalities.",
+  "section11Example": "Two departments competing for equipment discover that staggered scheduling meets both teams’ critical deadlines without requiring either to surrender its entire request.",
+
+  "section12Title": "Occupational Stress, Burnout, and Recovery",
+  "section12Content": "High demands combined with limited control, insufficient resources, or poor support can contribute to occupational stress. Burnout is an occupational phenomenon associated with exhaustion, cynicism, and reduced professional efficacy; it is not a substitute diagnosis for every mental health problem. Individual coping may help, but workload and staffing changes are often necessary. Recovery time, predictable schedules, and safe reporting systems matter.",
+  "section12Example": "An understaffed service adds extra breaks but sees little improvement until it also adjusts workload allocation and covers vacancies.",
+
+  "section13Title": "Diversity, Inclusion, and Accessibility",
+  "section13Content": "Workforces differ in experience, disability, age, language, and other characteristics. Inclusion concerns whether people can participate, contribute, and advance fairly. Organizations should examine hiring, promotion, accommodations, and informal networks for avoidable barriers. Diversity initiatives are more credible when paired with measurable processes and accountability rather than symbolic events alone.",
+  "section13Example": "A firm audits promotion criteria and makes meetings accessible so employees who use assistive technology can contribute on equal terms.",
+
+  "section14Title": "Organizational Change and Resistance",
+  "section14Content": "Changes to technology, structure, or policy alter routines and sometimes threaten valued expertise or security. Resistance may signal poor communication, unrealistic timelines, or genuine risks, not merely stubbornness. Effective change management involves explaining reasons, testing workflows, training users, and collecting feedback. Leaders should monitor unintended consequences and adjust rather than declare success at launch.",
+  "section14Example": "Before replacing a scheduling system, a factory pilots it on one shift and discovers that the interface hides an important maintenance constraint.",
+
+  "section15Title": "Evidence, Ethics, and People Analytics",
+  "section15Content": "People analytics uses workforce data to study outcomes such as retention, absenteeism, and training effectiveness. Predictive models can reproduce historical bias, and correlations do not automatically justify interventions. Ethical use requires clear purposes, proportionate data collection, privacy safeguards, transparency, and human review of consequential decisions. Organizations should evaluate whether analytics improves outcomes without eroding trust.",
+  "section15Example": "A retention model flags teams with high turnover, but managers investigate workload and leadership conditions rather than treating individual workers as risks to be removed.",
+
+  "quiz": [
+    {
+      "question": "What is a central goal of organizational psychology?",
+      "optionA": "Only maximizing hours worked",
+      "optionB": "Understanding workplace behavior and improving effectiveness with wellbeing",
+      "optionC": "Replacing all management decisions",
+      "optionD": "Measuring intelligence only",
+      "correctAnswer": "B",
+      "explanation": "The field studies people and organizational systems together."
+    },
+
+    {
+      "question": "What is job analysis used for?",
+      "optionA": "Identifying actual tasks and requirements of a role",
+      "optionB": "Ranking personalities by popularity",
+      "optionC": "Predicting national culture",
+      "optionD": "Replacing safety training",
+      "correctAnswer": "A",
+      "explanation": "Job analysis grounds hiring, training, and performance criteria."
+    },
+
+    {
+      "question": "Which hiring method is generally more defensible?",
+      "optionA": "Unstructured first impressions",
+      "optionB": "Questions unrelated to the job",
+      "optionC": "Structured interviews with job-relevant criteria",
+      "optionD": "Selecting only familiar applicants",
+      "correctAnswer": "C",
+      "explanation": "Consistent, relevant methods reduce arbitrary judgment."
+    },
+
+    {
+      "question": "What supports effective onboarding?",
+      "optionA": "Leaving procedures implicit",
+      "optionB": "Avoiding questions",
+      "optionC": "Only sending a welcome email",
+      "optionD": "Clear expectations, resources, and feedback",
+      "correctAnswer": "D",
+      "explanation": "Onboarding helps employees learn roles and systems."
+    },
+
+    {
+      "question": "Why can narrow performance targets be harmful?",
+      "optionA": "They always improve quality",
+      "optionB": "They may encourage neglect of unmeasured work",
+      "optionC": "They remove all incentives",
+      "optionD": "They guarantee fairness",
+      "correctAnswer": "B",
+      "explanation": "Metrics can distort behavior if important outcomes are omitted."
+    },
+
+    {
+      "question": "What is a recency bias in appraisal?",
+      "optionA": "Overweighting the most recent events",
+      "optionB": "Using several months of evidence",
+      "optionC": "Applying a clear rubric",
+      "optionD": "Considering job responsibilities",
+      "correctAnswer": "A",
+      "explanation": "Recency bias gives disproportionate weight to recent performance."
+    },
+
+    {
+      "question": "Which statement about leadership is most accurate?",
+      "optionA": "Charisma always predicts success",
+      "optionB": "One style fits all tasks",
+      "optionC": "Effective approaches depend partly on context and outcomes",
+      "optionD": "Leadership excludes accountability",
+      "correctAnswer": "C",
+      "explanation": "Different conditions call for different leadership behaviors."
+    },
+
+    {
+      "question": "Why can a team fail despite skilled members?",
+      "optionA": "Skills never matter",
+      "optionB": "Teams need no roles",
+      "optionC": "More meetings always solve problems",
+      "optionD": "Coordination and handovers may be poor",
+      "correctAnswer": "D",
+      "explanation": "Interdependent work requires shared information and responsibility."
+    },
+
+    {
+      "question": "What does psychological safety support?",
+      "optionA": "Avoiding standards",
+      "optionB": "Speaking up about errors without fear of humiliation",
+      "optionC": "Never disagreeing",
+      "optionD": "Removing all accountability",
+      "correctAnswer": "B",
+      "explanation": "It enables candid learning and reporting while retaining standards."
+    },
+
+    {
+      "question": "How can organizational culture be observed?",
+      "optionA": "Through what everyday decisions and rewards reinforce",
+      "optionB": "Only through company logos",
+      "optionC": "Only through mission statements",
+      "optionD": "Only through office design",
+      "correctAnswer": "A",
+      "explanation": "Actual practices reveal values more reliably than slogans."
+    },
+
+    {
+      "question": "Which approach can help resolve resource conflict?",
+      "optionA": "Personal attacks",
+      "optionB": "Ignoring constraints",
+      "optionC": "Clarifying interests and exploring workable schedules",
+      "optionD": "Hiding information",
+      "correctAnswer": "C",
+      "explanation": "Interest-based negotiation can reveal solutions beyond fixed positions."
+    },
+
+    {
+      "question": "What is important in preventing burnout?",
+      "optionA": "Only telling staff to relax",
+      "optionB": "Removing all responsibility",
+      "optionC": "Assuming stress is always individual",
+      "optionD": "Addressing workload and organizational resources",
+      "correctAnswer": "D",
+      "explanation": "Structural demands and supports influence burnout risk."
+    },
+
+    {
+      "question": "What demonstrates meaningful inclusion?",
+      "optionA": "Only an annual celebration",
+      "optionB": "Accessible participation and fair advancement processes",
+      "optionC": "Assuming everyone has identical needs",
+      "optionD": "Avoiding promotion reviews",
+      "correctAnswer": "B",
+      "explanation": "Inclusion depends on opportunities and fair systems."
+    },
+
+    {
+      "question": "Why should leaders listen to resistance during change?",
+      "optionA": "It may reveal genuine workflow risks",
+      "optionB": "It always proves disloyalty",
+      "optionC": "It means change is impossible",
+      "optionD": "It should be punished immediately",
+      "correctAnswer": "A",
+      "explanation": "Concerns can identify implementation problems."
+    },
+
+    {
+      "question": "What is an ethical requirement for people analytics?",
+      "optionA": "Collecting all available private data",
+      "optionB": "Automating all disciplinary decisions",
+      "optionC": "Purpose limitation, privacy, and human review",
+      "optionD": "Assuming predictions are causal",
+      "correctAnswer": "C",
+      "explanation": "Workforce analytics requires safeguards and careful interpretation."
+    }
+  ]
+}
