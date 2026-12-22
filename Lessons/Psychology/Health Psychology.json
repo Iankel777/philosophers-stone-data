@@ -1,0 +1,221 @@
+{
+  "lessonId": "psych_017",
+  "lessonNumber": 17,
+  "lessonTitle": "Health Psychology",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Learn how behavior, stress, beliefs, relationships, and healthcare systems influence physical health, prevention, and living with illness.",
+  "lessonImage": "",
+
+  "section1Title": "What Health Psychology Studies",
+  "section1Content": "Health psychology examines how thoughts, emotions, behavior, and social circumstances influence physical health, illness, and healthcare. It studies prevention, adjustment to diagnosis, treatment participation, and quality of life. Its focus is not the claim that attitudes alone cause or cure disease. Biological processes and material conditions remain essential. Researchers ask how psychological knowledge can improve care while avoiding blame toward people who become ill.",
+  "section1Example": "A clinic studies whether clearer appointment instructions and transport support improve attendance at follow-up visits after surgery.",
+
+  "section2Title": "The Biopsychosocial Model in Healthcare",
+  "section2Content": "The biopsychosocial model considers biological processes, psychological experiences, and social conditions together. These levels can interact: symptoms affect mood, work conditions affect recovery, and beliefs influence when people seek care. A useful model identifies specific pathways instead of treating every factor as equally important. Clinicians still need medical examinations and evidence-based treatments.",
+  "section2Example": "For persistent back pain, assessment may include tissue injury, sleep, fear of movement, workplace demands, and access to rehabilitation.",
+
+  "section3Title": "Social Determinants of Health",
+  "section3Content": "Income, housing, education, employment, discrimination, and access to services shape exposure to health risks and opportunities for recovery. These conditions are not simply individual lifestyle choices. Psychological interventions work best when practical barriers are recognized rather than interpreted as lack of motivation. Research can compare neighborhoods or policies, but must distinguish association from causation.",
+  "section3Example": "Advice to eat fresh food is difficult to follow when affordable shops are far away and a household has limited transport.",
+
+  "section4Title": "Stress Appraisal and Coping Resources",
+  "section4Content": "Stress involves demands that challenge a person’s perceived or actual resources. Appraisal concerns how a situation is interpreted, including whether it seems threatening and manageable. Coping can involve solving problems, seeking support, or managing emotional responses. No single coping strategy is best in every situation; usefulness depends on what can be changed. Chronic exposure to uncontrollable demands can be especially burdensome.",
+  "section4Example": "A caregiver arranges respite services for a practical burden and also seeks a support group to manage emotional strain.",
+
+  "section5Title": "Physiological Stress Responses",
+  "section5Content": "Acute stress can activate sympathetic nervous system responses and hormonal pathways, including the hypothalamic-pituitary-adrenal axis. These systems help mobilize energy, but prolonged dysregulation may affect sleep, cardiovascular function, and other processes. Effects vary with duration, context, health status, and individual differences. It is inaccurate to claim that stress directly causes every illness.",
+  "section5Example": "Before an emergency presentation, heart rate increases and attention narrows; after the event, recovery and rest help return the body toward baseline.",
+
+  "section6Title": "Health Beliefs and Risk Perception",
+  "section6Content": "People’s decisions depend partly on perceived susceptibility, severity, benefits, and barriers. Risk judgments may be distorted by vivid stories or unfamiliar statistics. Effective communication uses clear absolute numbers and acknowledges uncertainty. Fear alone does not reliably produce protective action if people lack resources or a feasible next step.",
+  "section6Example": "A screening invitation stating that 20 out of 1,000 people may benefit is easier to interpret than an unexplained claim of a 50 percent relative improvement.",
+
+  "section7Title": "Behavior Change and Habit Formation",
+  "section7Content": "Health behaviors develop through intentions, routines, cues, rewards, and environmental constraints. Setting specific, achievable plans and monitoring progress can support change, but habit formation varies greatly across people and behaviors. Motivation matters, yet opportunity and access are equally important. Interventions should avoid framing lapses as moral failure.",
+  "section7Example": "Someone trying to walk more chooses a safe ten-minute route after lunch and tracks completion, adjusting the plan during bad weather.",
+
+  "section8Title": "Sleep, Activity, and Everyday Health",
+  "section8Content": "Sleep and physical activity influence wellbeing through multiple biological and behavioral pathways. Public-health recommendations provide population guidance, not a guarantee that every person can meet a fixed target. Shift work, disability, caregiving, and illness can change what is feasible. Health psychologists examine how routines, environment, and support affect sustainable behavior.",
+  "section8Example": "A rotating-shift worker experiments with light exposure and a consistent wind-down routine while discussing persistent sleep difficulties with a clinician.",
+
+  "section9Title": "Eating Behavior and Health Communication",
+  "section9Content": "Eating is influenced by appetite, culture, cost, time, advertising, and social relationships. Health communication should emphasize sustainable access to nutritious food rather than shame or simplistic labels of good and bad people. Weight alone is an incomplete measure of health. Psychological research can help explain food choices without overlooking medical conditions or eating-disorder risk.",
+  "section9Example": "A workplace cafeteria makes affordable balanced meals easy to find, reducing the effort required to choose them during a short break.",
+
+  "section10Title": "Pain as a Multidimensional Experience",
+  "section10Content": "Pain is a real sensory and emotional experience shaped by biological signals, attention, expectations, prior learning, and social context. Psychological approaches can support coping and functioning alongside medical care; they do not imply that pain is imaginary. Fear of movement and disrupted sleep may sometimes amplify disability. Treatment plans should be individualized and attentive to red flags.",
+  "section10Example": "After medical assessment, a patient with persistent pain gradually resumes valued activities while learning pacing strategies to reduce cycles of overexertion.",
+
+  "section11Title": "Living With Chronic Illness",
+  "section11Content": "Long-term conditions can affect identity, relationships, work, finances, and daily routines. Adjustment is not a single predictable sequence of emotional stages. People may alternate between acceptance, frustration, grief, and confidence. Psychological support can address uncertainty, problem-solving, communication, and maintaining meaningful roles. It should complement, not replace, disease-specific medical management.",
+  "section11Example": "Someone with diabetes negotiates a manageable monitoring routine and talks with family about how to offer help without becoming controlling.",
+
+  "section12Title": "Treatment Adherence and Shared Decisions",
+  "section12Content": "Following a treatment plan depends on understanding, beliefs, side effects, affordability, complexity, and trust. The term adherence should not obscure legitimate reasons a plan may be impractical. Shared decision-making can improve fit by exploring goals and alternatives. Reminder systems help some people, but access and adverse effects may require clinical changes.",
+  "section12Example": "A patient misses doses because a medicine causes dizziness at work; discussing this with the prescriber is safer than assuming the person is careless.",
+
+  "section13Title": "Patient-Clinician Communication",
+  "section13Content": "Clear communication helps patients understand diagnoses, choices, and warning signs. Techniques such as teach-back ask patients to explain a plan in their own words, revealing where instructions need clarification. Interpreters and accessible formats may be necessary. Listening also matters: symptoms and priorities can be missed when consultations are rushed or assumptions are made.",
+  "section13Example": "After explaining home care, a nurse asks a patient to describe when they would seek urgent help and corrects a misunderstanding before discharge.",
+
+  "section14Title": "Prevention, Screening, and Public Health",
+  "section14Content": "Primary prevention seeks to reduce disease occurrence, secondary prevention identifies problems earlier, and tertiary prevention limits complications or disability. Screening can offer benefits but may also produce false positives, false negatives, and overdiagnosis. Health psychology studies participation, communication, and informed choices rather than assuming more testing is always better. Population programs should be evaluated for effectiveness and fairness.",
+  "section14Example": "A screening program reports both the number of serious conditions detected and the number of unnecessary follow-up procedures prompted by false alarms.",
+
+  "section15Title": "Resilience, Support, and Ethical Health Promotion",
+  "section15Content": "Social support, flexible coping, and access to care can protect wellbeing, but resilience should not become an excuse to leave harmful conditions unchanged. Ethical health promotion uses accurate evidence, respects autonomy, and avoids stigmatizing illness. Interventions should measure outcomes and unintended effects across different groups. Sustainable improvements often combine personal skills with better services and environments.",
+  "section15Example": "A hospital offers peer support for patients while also improving appointment access, rather than telling people simply to become more resilient.",
+
+  "quiz": [
+    {
+      "question": "What is a central concern of health psychology?",
+      "optionA": "Replacing medicine with optimism",
+      "optionB": "How behavior and social context interact with health",
+      "optionC": "Studying only mental disorders",
+      "optionD": "Guaranteeing prevention of all disease",
+      "correctAnswer": "B",
+      "explanation": "Health psychology studies psychological and social influences alongside biology."
+    },
+
+    {
+      "question": "What does a biopsychosocial assessment add to medical care?",
+      "optionA": "Attention to interacting psychological and social factors",
+      "optionB": "Proof that symptoms are imaginary",
+      "optionC": "A reason to skip medical tests",
+      "optionD": "The assumption that all causes are equal",
+      "correctAnswer": "A",
+      "explanation": "The model integrates levels without replacing medical evaluation."
+    },
+
+    {
+      "question": "Which is a social determinant of health?",
+      "optionA": "A temporary mood",
+      "optionB": "An individual preference for music",
+      "optionC": "Stable access to safe housing",
+      "optionD": "A single pulse measurement",
+      "correctAnswer": "C",
+      "explanation": "Housing conditions shape health opportunities and exposures."
+    },
+
+    {
+      "question": "Which coping approach is most appropriate?",
+      "optionA": "One method for every stressor",
+      "optionB": "Always avoiding the problem",
+      "optionC": "Never asking for help",
+      "optionD": "Matching strategies to demands and available control",
+      "correctAnswer": "D",
+      "explanation": "Effective coping depends on the situation and resources."
+    },
+
+    {
+      "question": "Which system is involved in the hormonal stress response?",
+      "optionA": "The digestive microbiome alone",
+      "optionB": "The hypothalamic-pituitary-adrenal axis",
+      "optionC": "Only skeletal muscle",
+      "optionD": "The visual cortex alone",
+      "correctAnswer": "B",
+      "explanation": "The HPA axis coordinates important hormonal responses to stress."
+    },
+
+    {
+      "question": "Why are absolute risk numbers useful?",
+      "optionA": "They clarify the size of possible outcomes",
+      "optionB": "They eliminate uncertainty",
+      "optionC": "They guarantee behavior change",
+      "optionD": "They replace informed consent",
+      "correctAnswer": "A",
+      "explanation": "Absolute figures help people interpret risk more clearly."
+    },
+
+    {
+      "question": "Which plan best supports sustainable behavior change?",
+      "optionA": "Relying only on willpower",
+      "optionB": "Setting impossible targets",
+      "optionC": "Using specific feasible routines and adjusting barriers",
+      "optionD": "Treating lapses as failure",
+      "correctAnswer": "C",
+      "explanation": "Practical cues, realistic goals, and access support habit change."
+    },
+
+    {
+      "question": "What should a health psychologist consider when discussing sleep routines?",
+      "optionA": "Everyone has identical schedules",
+      "optionB": "Only motivation matters",
+      "optionC": "Shift work never affects sleep",
+      "optionD": "Work patterns and individual constraints",
+      "correctAnswer": "D",
+      "explanation": "Daily circumstances shape feasible sleep and activity patterns."
+    },
+
+    {
+      "question": "Which statement about eating behavior is most accurate?",
+      "optionA": "Food choice reflects character alone",
+      "optionB": "Cost, context, and access influence choices",
+      "optionC": "Body weight reveals all health risks",
+      "optionD": "Shame improves nutrition reliably",
+      "correctAnswer": "B",
+      "explanation": "Eating behavior is shaped by multiple social and practical influences."
+    },
+
+    {
+      "question": "What does psychological care for persistent pain imply?",
+      "optionA": "Pain can be real while coping and context affect functioning",
+      "optionB": "Pain is always imagined",
+      "optionC": "Medical assessment is unnecessary",
+      "optionD": "All pain has one cause",
+      "correctAnswer": "A",
+      "explanation": "Pain is multidimensional and may benefit from integrated care."
+    },
+
+    {
+      "question": "What is accurate about adjusting to chronic illness?",
+      "optionA": "Everyone follows fixed stages",
+      "optionB": "Frustration means treatment failure",
+      "optionC": "Adjustment varies and can change over time",
+      "optionD": "Medical care becomes irrelevant",
+      "correctAnswer": "C",
+      "explanation": "People adapt through different, non-linear experiences."
+    },
+
+    {
+      "question": "Why might a person not follow a prescribed plan?",
+      "optionA": "They necessarily reject science",
+      "optionB": "They lack all motivation",
+      "optionC": "They are always careless",
+      "optionD": "Side effects, cost, or complexity may be barriers",
+      "correctAnswer": "D",
+      "explanation": "Treatment fit and practical constraints influence adherence."
+    },
+
+    {
+      "question": "What is the purpose of teach-back?",
+      "optionA": "To test intelligence",
+      "optionB": "To check whether instructions were understood",
+      "optionC": "To shorten all consultations",
+      "optionD": "To avoid answering questions",
+      "correctAnswer": "B",
+      "explanation": "Patients explain the plan so misunderstandings can be corrected."
+    },
+
+    {
+      "question": "Which is a potential harm of screening?",
+      "optionA": "False positives leading to unnecessary follow-up",
+      "optionB": "Earlier detection in some cases",
+      "optionC": "Clearer information",
+      "optionD": "Informed decision-making",
+      "correctAnswer": "A",
+      "explanation": "Screening can cause downstream harms as well as benefits."
+    },
+
+    {
+      "question": "What makes health promotion ethically stronger?",
+      "optionA": "Blaming individuals for illness",
+      "optionB": "Ignoring unequal access",
+      "optionC": "Combining accurate information with accessible support",
+      "optionD": "Using fear without practical options",
+      "correctAnswer": "C",
+      "explanation": "Respectful, evidence-based programs address both behavior and conditions."
+    }
+  ]
+}
