@@ -1,0 +1,222 @@
+{
+  "lessonId": "psych_007",
+  "lessonNumber": 7,
+  "lessonTitle": "Memory",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Study how memories are encoded, maintained, retrieved, reconstructed, and forgotten, with attention to working memory, long-term systems, evidence, and effective study methods.",
+
+  "lessonImage": "",
+
+  "section1Title": "Memory as a Set of Processes",
+  "section1Content": "Memory is not a single container in which experiences are stored unchanged. It includes processes that encode information, maintain it over time, and make it available for later use. Different tasks draw on different systems: remembering a telephone number for seconds differs from recalling a childhood event or executing a practiced movement. Successful remembering depends on what was noticed, how information was organized, the conditions of retrieval, and what happened in between. Researchers examine memory using recall, recognition, reaction times, and changes in performance. A person may possess information without being able to retrieve it at a particular moment, so forgetting on one test does not always imply that every trace has vanished.",
+  "section1Example": "Someone may fail to recall a former classmate’s name but recognize it immediately when offered several alternatives.",
+
+  "section2Title": "Encoding and Depth of Processing",
+  "section2Content": "Encoding transforms experience into representations that can later support memory. Attention strongly influences what is encoded, but simply looking at material repeatedly does not ensure durable learning. Processing meaning, relating new material to existing knowledge, and generating explanations often improve retention compared with focusing only on superficial appearance. Elaborative encoding creates useful connections, although irrelevant associations can also distract. Organization helps distinguish important relationships among ideas. Encoding is selective: even a vivid event contains more details than a person can retain. Good study methods therefore require active engagement with meaning rather than passive exposure.",
+  "section2Example": "Explaining why a historical event occurred creates more useful retrieval connections than copying its date ten times without considering context.",
+
+  "section3Title": "Sensory Memory and Brief Traces",
+  "section3Content": "Sensory memory refers to very brief persistence of information after a stimulus ends. Iconic memory concerns visual information, while echoic memory concerns auditory information. These traces help the nervous system integrate rapidly changing input, but they are not complete photographic or audio recordings. Experimental techniques such as partial-report tasks reveal that more information may be briefly available than can be reported before it fades. Attention determines which portions receive further processing. Sensory persistence is distinct from long-term remembering: the presence of a momentary trace does not guarantee durable storage.",
+  "section3Example": "After a sparkler moves through the dark, a short-lived visual trace can contribute to the impression of a continuous trail.",
+
+  "section4Title": "Working Memory and Limited Capacity",
+  "section4Content": "Working memory supports temporary maintenance and manipulation of information needed for an ongoing task. It is involved in mental arithmetic, following directions, reading complex sentences, and comparing alternatives. Capacity is limited and varies with the material, the task, and how information is grouped. Interference from a second demanding activity can disrupt performance even when the original material remains visible. Models distinguish functions such as attentional control and temporary verbal or visuospatial maintenance, but the exact architecture remains debated. Working memory should not be reduced to a fixed number of items for everyone in every situation.",
+  "section4Example": "Calculating 27 × 14 mentally requires keeping partial products available while combining them, which becomes harder when another person asks unrelated questions.",
+
+  "section5Title": "Chunking and Meaningful Organization",
+  "section5Content": "Chunking groups separate elements into larger meaningful units. It can improve immediate recall when a person already knows patterns that bind the elements together. Experts often remember domain-specific arrangements better than novices because they recognize familiar structures, not because they possess unlimited general memory. Chunking is less effective when material is random or the chunks themselves are unfamiliar. Hierarchies, categories, and concise summaries can also organize information for later retrieval. Effective organization preserves relationships rather than merely shortening a list.",
+  "section5Example": "A chess player may remember a realistic board position by recognizing strategic patterns, yet gain much less advantage with pieces placed randomly.",
+
+  "section6Title": "Long-Term Memory Systems",
+  "section6Content": "Long-term memory supports retention over minutes, years, and sometimes a lifetime. Declarative memory includes episodic memories of events and semantic knowledge of facts and concepts. Nondeclarative forms include skills, habits, and changes in performance produced by prior experience. These categories overlap in everyday behavior: learning to drive involves factual instructions, practiced movements, and remembered episodes. Differences between memory systems are supported partly by patterns observed after neurological injury, but the systems are not isolated compartments. Researchers distinguish what a person can consciously report from what prior learning reveals through performance.",
+  "section6Example": "A person might describe the rules of cycling in words yet still need practice to balance and steer smoothly.",
+
+  "section7Title": "Episodic Memory and Autobiographical Experience",
+  "section7Content": "Episodic memory allows a person to recollect events with information about their circumstances, such as where and when something happened. Autobiographical memory combines particular episodes with broader personal knowledge and narratives. Remembering an event involves reconstructing details from stored information and present cues rather than replaying a perfect recording. Emotional significance, repeated retelling, and later information can alter which details become accessible. Confidence and vividness are not guarantees of accuracy. Memory for the general meaning of an event may persist when exact details have changed.",
+  "section7Example": "A person may clearly remember enjoying a graduation ceremony while misremembering the order of speeches or who sat nearby.",
+
+  "section8Title": "Semantic Memory and Knowledge Networks",
+  "section8Content": "Semantic memory contains concepts, word meanings, and general knowledge not necessarily tied to a single learning episode. Concepts are connected through relations such as category membership, similarity, and association. Activation of one idea can make related ideas easier to recognize, a phenomenon studied through semantic priming. Knowledge structures help people infer missing details and interpret unfamiliar information, but they can also encourage stereotyped assumptions. Expertise depends partly on how well concepts are organized and connected, not simply on the quantity of memorized facts.",
+  "section8Example": "Hearing the word “doctor” may make “nurse” easier to recognize shortly afterward because related concepts are activated.",
+
+  "section9Title": "Procedural Memory and Skill Acquisition",
+  "section9Content": "Procedural memory supports skills and habits expressed through action. Improvement often requires repeated practice with feedback, gradually reducing the need for deliberate control. Motor and cognitive skills can become more fluent, yet automatic routines may remain vulnerable when conditions change. Brain systems involved in procedural learning include networks associated with the basal ganglia, cerebellum, and motor regions, depending on the task. Someone can retain a skill while having difficulty explaining each component verbally. Procedural learning is therefore assessed through performance over trials rather than only through factual questions.",
+  "section9Example": "A pianist can play a familiar passage fluently but may struggle to describe the exact finger movement used for every note.",
+
+  "section10Title": "Consolidation and the Role of Sleep",
+  "section10Content": "Consolidation refers to processes through which memories become more stable or are reorganized after learning. Changes occur at synapses and across broader neural networks over different timescales. Sleep can support consolidation for some tasks, but benefits depend on the material, prior learning, sleep conditions, and testing procedures. Consolidation does not imply that a memory becomes permanently fixed or immune to later influence. Researchers separate initial encoding, post-learning intervals, and retrieval to identify which phase contributes to performance.",
+  "section10Example": "Two students may learn the same vocabulary list equally well at first, but differences in later retention can emerge after different intervals of sleep and wakefulness.",
+
+  "section11Title": "Retrieval Cues and Context",
+  "section11Content": "Retrieval is aided by cues that overlap with information present during encoding. Environmental context, internal state, category labels, and related concepts can all provide access routes. The encoding-specificity principle emphasizes the match between the way information was learned and the cues available later. A cue helps only when it distinguishes the intended memory from competing alternatives. Recognition often provides more cues than free recall, although it can introduce false familiarity. Practicing retrieval under varied conditions may make knowledge more flexible than depending on one familiar setting.",
+  "section11Example": "A student who always practices definitions in the same order may struggle when an exam asks about them in a different sequence.",
+
+  "section12Title": "Forgetting, Interference, and Retrieval Failure",
+  "section12Content": "Forgetting has multiple causes. Information may be weakly encoded, difficult to retrieve, altered by later learning, or disrupted by competing memories. Proactive interference occurs when older learning hinders newer material; retroactive interference occurs when newer learning disrupts access to older material. Retrieval failure can sometimes be reversed by a useful cue. The shape of forgetting over time depends on the task, rehearsal, meaning, and conditions of testing. Treating every forgotten item as a permanently erased trace is therefore misleading.",
+  "section12Example": "After changing a password, the old password may repeatedly intrude when trying to remember the new one, illustrating proactive interference.",
+
+  "section13Title": "Reconstruction, Suggestibility, and False Memories",
+  "section13Content": "Remembering involves inference as well as retrieval. Schemas and expectations can fill gaps, while misleading questions or later descriptions may alter reports of an earlier event. The misinformation effect demonstrates how post-event information can influence memory, although the size of the effect depends on the circumstances. Source-monitoring errors occur when someone remembers information but confuses whether it came from direct experience, imagination, or another person. These findings matter for eyewitness interviews and everyday disagreements. Interviewers should avoid suggestive wording and distinguish confidence from independently verified accuracy.",
+  "section13Example": "After hearing a friend describe a blue car at an accident scene, a witness may later report seeing blue even if the original observation was uncertain.",
+
+  "section14Title": "Memory Across Age and Health",
+  "section14Content": "Memory abilities change across the lifespan, but different components follow different trajectories. Children gradually develop strategies and knowledge that support recall. Older adults may experience greater difficulty with some new episodic learning and divided-attention tasks while retaining substantial semantic knowledge. Sleep, stress, sensory loss, medication, and illness can affect performance at any age. Typical aging should not be equated with dementia, which involves clinically significant decline requiring evaluation. Neurological conditions can selectively impair certain forms of memory, revealing how complex the system is. Assessment requires considering a person’s baseline functioning and everyday impact.",
+  "section14Example": "An older adult may recall extensive professional knowledge while needing more time to learn a new device interface; this pattern alone does not establish a disorder.",
+
+  "section15Title": "Evidence-Based Strategies for Remembering",
+  "section15Content": "Durable learning is often improved by spaced practice, active retrieval, meaningful explanation, and varied examples. Spacing distributes study over time instead of concentrating it into one long session. Retrieval practice tests what can be produced from memory and exposes gaps that rereading may conceal. Interleaving related problem types can improve selection of appropriate strategies, though it may feel harder during practice. Mnemonics provide cues but do not replace conceptual understanding. Effective strategies are evaluated by delayed retention and transfer, not by how fluent material feels immediately after studying.",
+  "section15Example": "Rather than rereading a chapter five times in one evening, a learner can explain its ideas from memory across several days and check errors after each attempt.",
+
+  "quiz": [
+    {
+      "question": "Which statement best describes memory?",
+      "optionA": "A perfect recording of experience",
+      "optionB": "Only a store of childhood events",
+      "optionC": "A single brain location",
+      "optionD": "Processes of encoding, maintaining, and retrieving information",
+      "correctAnswer": "D",
+      "explanation": "Memory involves several interacting processes and systems."
+    },
+
+    {
+      "question": "Which activity typically promotes elaborative encoding?",
+      "optionA": "Explaining how new information relates to known ideas",
+      "optionB": "Copying words without considering meaning",
+      "optionC": "Looking at a page without reading",
+      "optionD": "Repeating only its font color",
+      "correctAnswer": "A",
+      "explanation": "Meaningful connections can support later retrieval."
+    },
+
+    {
+      "question": "What is iconic memory?",
+      "optionA": "A lifelong store of images",
+      "optionB": "A brief visual sensory trace",
+      "optionC": "A memory for motor skills",
+      "optionD": "A record of personal identity",
+      "correctAnswer": "B",
+      "explanation": "Iconic memory is a short-lived persistence of visual information."
+    },
+
+    {
+      "question": "Which task particularly uses working memory?",
+      "optionA": "Recognizing a familiar smell",
+      "optionB": "Executing a spinal reflex",
+      "optionC": "Keeping partial calculations in mind during arithmetic",
+      "optionD": "Growing taller during adolescence",
+      "correctAnswer": "C",
+      "explanation": "Working memory maintains and manipulates task-relevant information."
+    },
+
+    {
+      "question": "Why can chunking improve recall?",
+      "optionA": "It removes all capacity limits",
+      "optionB": "It prevents forgetting forever",
+      "optionC": "It works equally well for random and familiar patterns",
+      "optionD": "It groups elements into meaningful units",
+      "correctAnswer": "D",
+      "explanation": "Meaningful grouping allows several elements to be treated as a unit."
+    },
+
+    {
+      "question": "Which is an example of semantic memory?",
+      "optionA": "Knowing that Paris is the capital of France",
+      "optionB": "Remembering a particular birthday party",
+      "optionC": "Automatically tying shoelaces",
+      "optionD": "A brief visual afterimage",
+      "correctAnswer": "A",
+      "explanation": "Semantic memory stores general knowledge and concepts."
+    },
+
+    {
+      "question": "What makes episodic memory distinctive?",
+      "optionA": "It is always perfectly accurate",
+      "optionB": "It concerns personally experienced events in context",
+      "optionC": "It contains only word definitions",
+      "optionD": "It cannot change with retelling",
+      "correctAnswer": "B",
+      "explanation": "Episodic remembering includes the circumstances of experienced events."
+    },
+
+    {
+      "question": "What does semantic priming demonstrate?",
+      "optionA": "All concepts are isolated",
+      "optionB": "Skills require no practice",
+      "optionC": "Activation of related concepts can facilitate recognition",
+      "optionD": "Every word is remembered equally",
+      "correctAnswer": "C",
+      "explanation": "Related concepts can influence how quickly information is processed."
+    },
+
+    {
+      "question": "Which measure best reveals procedural learning?",
+      "optionA": "A personality questionnaire",
+      "optionB": "A list of historical dates",
+      "optionC": "A report of favorite foods",
+      "optionD": "Improved performance on a practiced skill",
+      "correctAnswer": "D",
+      "explanation": "Procedural memory is often expressed through skilled performance."
+    },
+
+    {
+      "question": "What is memory consolidation?",
+      "optionA": "Processes that stabilize or reorganize memories after learning",
+      "optionB": "The immediate loss of all information",
+      "optionC": "A guarantee that memory never changes",
+      "optionD": "A synonym for sensory detection",
+      "correctAnswer": "A",
+      "explanation": "Consolidation concerns changes in memory after initial acquisition."
+    },
+
+    {
+      "question": "What does encoding specificity emphasize?",
+      "optionA": "All retrieval cues are interchangeable",
+      "optionB": "Retrieval benefits from overlap with encoding conditions",
+      "optionC": "Recall never depends on context",
+      "optionD": "Recognition always proves accuracy",
+      "correctAnswer": "B",
+      "explanation": "The usefulness of cues depends partly on their relationship to encoding."
+    },
+
+    {
+      "question": "What is proactive interference?",
+      "optionA": "New learning disrupting older learning",
+      "optionB": "Complete erasure caused by sleep",
+      "optionC": "Older learning interfering with newer learning",
+      "optionD": "Improved recall from spacing",
+      "correctAnswer": "C",
+      "explanation": "Earlier information can intrude on retrieval of more recent information."
+    },
+
+    {
+      "question": "What is a source-monitoring error?",
+      "optionA": "Forgetting how to read",
+      "optionB": "Learning a new motor skill",
+      "optionC": "Recognizing a familiar object",
+      "optionD": "Confusing where remembered information came from",
+      "correctAnswer": "D",
+      "explanation": "A person may recall content but misattribute its origin."
+    },
+
+    {
+      "question": "Which statement about normal aging is accurate?",
+      "optionA": "Some memory abilities change while others remain relatively preserved",
+      "optionB": "All memory disappears at a fixed age",
+      "optionC": "Any retrieval difficulty proves dementia",
+      "optionD": "Semantic knowledge always vanishes first",
+      "correctAnswer": "A",
+      "explanation": "Memory components can follow different age-related patterns."
+    },
+
+    {
+      "question": "Which study method is generally better for long-term retention?",
+      "optionA": "Massed rereading immediately before a test",
+      "optionB": "Spaced retrieval practice with feedback",
+      "optionC": "Highlighting every sentence without testing",
+      "optionD": "Studying only what already feels familiar",
+      "correctAnswer": "B",
+      "explanation": "Spacing and active retrieval can improve delayed recall and reveal gaps."
+    }
+  ]
+}
