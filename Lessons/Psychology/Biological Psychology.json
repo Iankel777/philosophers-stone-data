@@ -1,0 +1,222 @@
+{
+  "lessonId": "psych_003",
+  "lessonNumber": 3,
+  "lessonTitle": "Biological Psychology",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Study how neurons, brain circuits, hormones, genes, and bodily systems support sensation, action, learning, emotion, and behavior.",
+
+  "lessonImage": "",
+
+  "section1Title": "Levels of Biological Explanation",
+  "section1Content": "Biological psychology connects behavior and experience with processes in cells, neural circuits, organs, and the whole organism. A complete explanation may involve several levels at once. A reflex can be traced through sensory and motor pathways, while a decision may depend on distributed brain networks, bodily signals, and prior learning. Explaining behavior biologically does not mean treating it as predetermined. Environments shape physiology, and physiological changes alter how people respond to environments. Researchers distinguish mechanisms, which describe how an effect occurs, from evolutionary accounts, which explore why a capacity may have developed. Neither perspective makes psychological or social explanations unnecessary. The central task is to identify which biological processes are relevant to a specific question and how strongly evidence supports the proposed link.",
+  "section1Example": "A racing heartbeat during public speaking involves autonomic activity, but the person’s interpretation of the audience can influence that response.",
+
+  "section2Title": "Neurons and Glial Cells",
+  "section2Content": "Neurons receive, integrate, and transmit information through specialized structures. Dendrites receive many incoming signals, the cell body integrates them, and an axon carries output toward other cells. Glial cells are not passive filler: different types support metabolism, regulate the chemical environment, produce myelin, and participate in immune responses. The nervous system contains many neuron types with different shapes, connections, and firing properties. Neural communication depends on networks rather than isolated cells acting alone. Damage to supporting cells can impair signaling even when neurons initially remain intact. Understanding the division of labor between neurons and glia helps explain why healthy brain function requires more than electrical impulses.",
+  "section2Example": "Myelin produced by specialized glial cells helps electrical signals travel efficiently along many axons; disrupted myelin can slow communication.",
+
+  "section3Title": "Electrical Signaling in Neurons",
+  "section3Content": "Neural membranes maintain differences in ion concentration and electrical charge. At rest, the inside of many neurons is negative relative to the outside. When inputs sufficiently depolarize the membrane near the axon initial segment, voltage-gated ion channels generate an action potential. This brief electrical event propagates along the axon without simply fading like a passive voltage change. Action potentials are largely all-or-none, but information can be represented by their timing and frequency. Refractory periods limit immediate refiring and help signals travel in a preferred direction. Myelinated axons conduct rapidly by regenerating signals at gaps called nodes of Ranvier. The precise details vary by neuron type and physiological conditions.",
+  "section3Example": "A stronger sensory stimulus may increase the frequency of action potentials in a responsive neuron rather than making each individual action potential larger.",
+
+  "section4Title": "Synapses and Neurotransmitters",
+  "section4Content": "At many chemical synapses, an arriving action potential opens calcium channels in the presynaptic terminal. Calcium entry helps vesicles release neurotransmitter into the synaptic cleft. Receptors on the receiving cell then change its electrical or biochemical state. Some effects are excitatory, others inhibitory, and many depend on receptor subtype and circuit context. Glutamate and GABA are major excitatory and inhibitory transmitters in much of the brain, while dopamine, serotonin, and acetylcholine serve diverse signaling roles. Neurotransmitters are not simple labels for emotions: dopamine is involved in movement, learning, and motivation, not merely pleasure. Signaling ends through uptake, breakdown, or diffusion.",
+  "section4Example": "The same chemical messenger can produce different outcomes when it binds to different receptors on different cells.",
+
+  "section5Title": "Organization of the Nervous System",
+  "section5Content": "The central nervous system comprises the brain and spinal cord. The peripheral nervous system links them to sensory receptors, muscles, glands, and internal organs. Sensory pathways carry information toward the central nervous system; motor pathways convey commands outward. Somatic motor pathways control skeletal muscles, whereas autonomic pathways regulate many internal functions. Sympathetic and parasympathetic divisions often have contrasting effects, but they coordinate rather than simply acting as on-off switches. The enteric nervous system also organizes much of the gastrointestinal tract’s activity. These divisions are useful maps, although real bodily regulation involves interacting feedback loops.",
+  "section5Example": "When a person stands up quickly, autonomic adjustments help stabilize blood pressure while sensory and motor pathways maintain posture.",
+
+  "section6Title": "Spinal Cord, Reflexes, and Movement",
+  "section6Content": "The spinal cord carries signals between brain and body and contains circuits capable of producing rapid responses. In a withdrawal reflex, sensory input can activate spinal interneurons and motor neurons before a person consciously identifies the stimulus. Reflexes are modulated by the brain and are not wholly independent of context. Voluntary movement relies on motor cortex, descending pathways, spinal networks, sensory feedback, and coordinated muscle activity. The cerebellum helps refine timing and coordination, while basal ganglia circuits contribute to selecting and regulating actions. Movement therefore emerges from loops that continually compare intended and actual outcomes.",
+  "section6Example": "Touching a very hot surface can trigger withdrawal rapidly; conscious pain experience and deliberate inspection of the hand may follow.",
+
+  "section7Title": "Cerebral Cortex and Functional Networks",
+  "section7Content": "The cerebral cortex is a folded outer layer involved in perception, action, language, and complex cognition. Broad regions show functional specialization: occipital areas contribute heavily to vision, temporal areas to auditory and object processing, parietal areas to spatial and sensory integration, and frontal areas to planning and action. These descriptions are starting points, not rigid boxes. Most meaningful tasks recruit interacting networks across several regions. The two hemispheres also communicate extensively through connections including the corpus callosum. Claims that people are simply left-brained or right-brained misrepresent this cooperation. Researchers interpret localized activity in the context of network interactions and task demands.",
+  "section7Example": "Reading a sentence draws on visual processing, language-related networks, attention, and working memory rather than a single isolated reading center.",
+
+  "section8Title": "Subcortical Structures and Homeostasis",
+  "section8Content": "Structures beneath the cortex contribute to memory, motivation, bodily regulation, and information routing. The thalamus participates in many sensory and cortical communication pathways. The hypothalamus integrates neural and hormonal signals involved in temperature, hunger, thirst, circadian timing, and other homeostatic functions. The hippocampus is important for forming many kinds of new declarative memories, while the amygdala contributes to detecting and learning about biologically relevant events, including threats. None of these structures has only one psychological function. Homeostasis depends on feedback: the body detects deviations from regulated ranges and initiates compensatory responses.",
+  "section8Example": "When body temperature rises, hypothalamic control systems contribute to sweating and other responses that help release heat.",
+
+  "section9Title": "Brain Development and Plasticity",
+  "section9Content": "The nervous system develops through cell proliferation, migration, differentiation, connection formation, and selective refinement. Genes influence these processes, but experience also affects which connections strengthen or weaken. Synaptic plasticity refers to activity-dependent changes in signaling efficiency; it is central to many forms of learning. Developmental periods differ in sensitivity to particular experiences, yet plasticity continues through adulthood. Brain change is not automatically improvement: maladaptive learning and chronic stress can also alter circuits. Recovery after injury may involve compensation, rehabilitation, and reorganization, but outcomes vary with location and severity. Plasticity should not be confused with unlimited ability to rebuild any damaged function.",
+  "section9Example": "Repeatedly practicing a musical sequence can improve performance as motor and sensory networks adapt through experience.",
+
+  "section10Title": "Endocrine Communication",
+  "section10Content": "The endocrine system releases hormones into the bloodstream, often producing effects that unfold over longer periods than a single neural impulse. The hypothalamus and pituitary coordinate several hormonal pathways, while glands such as the thyroid, adrenals, and pancreas regulate metabolism, stress responses, and energy balance. Hormonal action depends on receptor availability, concentration, timing, and feedback. A hormone rarely produces one fixed behavior across all situations. Cortisol, for example, participates in energy regulation and the stress response, but its effects depend on patterns of exposure and context. Neural and endocrine signaling continually influence one another.",
+  "section10Example": "During prolonged physical exertion, hormonal adjustments help maintain available energy alongside rapid autonomic changes in circulation.",
+
+  "section11Title": "Stress Physiology and Allostasis",
+  "section11Content": "A perceived challenge can engage sympathetic pathways and the hypothalamic-pituitary-adrenal axis. These systems mobilize resources through changes in heart rate, alertness, and hormone secretion. Short-term activation can be adaptive; prolonged or repeatedly dysregulated activation may impose costs on sleep, immune regulation, and cardiovascular functioning. Allostasis describes achieving stability through physiological adjustment, while allostatic load refers to cumulative strain associated with repeated adaptation. Responses vary with controllability, prior experience, and social support. Stress is not a single hormone level, and one measurement rarely captures its full pattern.",
+  "section11Example": "Two employees facing the same deadline may show different physiological responses depending on perceived control, workload, and recovery time.",
+
+  "section12Title": "Genes, Environment, and Epigenetic Regulation",
+  "section12Content": "Genes contribute to the development and functioning of neural systems, but complex psychological traits generally reflect many genetic variants interacting with environments. Heritability estimates describe variation within a particular population and setting; they do not state what percentage of an individual trait is genetically fixed. Gene-environment correlation can arise when inherited tendencies influence the experiences people encounter. Gene-environment interaction occurs when the effect of an exposure depends on genetic variation, or vice versa. Epigenetic mechanisms regulate gene activity without changing DNA sequence, but popular claims that any experience permanently rewrites inherited destiny go beyond the evidence. Careful research separates association from mechanism.",
+  "section12Example": "A heritability estimate for reading performance may differ between educational settings because opportunities and environmental variation differ.",
+
+  "section13Title": "Sensation and Neural Coding",
+  "section13Content": "Sensory receptors transform physical or chemical energy into neural signals, a process called transduction. Vision responds to light, hearing to mechanical vibrations, and somatosensory systems to touch, temperature, and tissue-threatening stimuli. Neural systems encode features through patterns of activity across populations of cells. Sensitivity has limits, and adaptation can reduce responsiveness to sustained stimulation. Perception is not a direct copy of the environment: the brain combines incoming signals with context and expectations. Distinguishing sensation from interpretation helps explain illusions and disagreements about ambiguous stimuli.",
+  "section13Example": "After entering a room with a strong odor, the smell may become less noticeable as sensory and central responses adapt.",
+
+  "section14Title": "Biology of Sleep and Circadian Timing",
+  "section14Content": "Sleep depends on interacting homeostatic and circadian processes. Time awake increases sleep pressure, while internal clocks help coordinate when sleep and wakefulness are likely. The suprachiasmatic nucleus receives light-related input and helps synchronize daily rhythms; melatonin signaling contributes to timing but does not function as a universal sleep switch. Sleep includes non-REM and REM stages with different physiological characteristics. Both sleep duration and timing can affect attention, memory, and mood, although individual needs vary. Chronic sleep disruption can have broad consequences, but a single poor night does not predict identical effects in everyone.",
+  "section14Example": "Bright light late in the evening may shift circadian timing and make it harder for someone to fall asleep at their usual hour.",
+
+  "section15Title": "Methods and Limits of Biological Evidence",
+  "section15Content": "Biological psychologists combine methods because no single instrument reveals the whole nervous system. EEG records electrical activity at the scalp with fine timing but limited spatial precision. Functional MRI estimates changes related to blood oxygenation, providing useful spatial information while measuring an indirect correlate of neural activity. Lesion studies can reveal functions disrupted by damage, though injuries rarely affect only one isolated process. Stimulation methods can help test causal contributions under carefully controlled conditions. Animal models allow some mechanistic experiments but require ethical safeguards and cautious translation to humans. Converging findings are stronger when the strengths of one method compensate for another’s limitations.",
+  "section15Example": "EEG may reveal when a response changes after a stimulus, while fMRI can help locate networks associated with the task; neither alone fully explains the mechanism.",
+
+  "quiz": [
+    {
+      "question": "Which statement best reflects biological psychology?",
+      "optionA": "Behavior is determined only by genes",
+      "optionB": "Neural mechanisms interact with experience and context",
+      "optionC": "Only conscious thoughts matter",
+      "optionD": "Social influences are irrelevant",
+      "correctAnswer": "B",
+      "explanation": "Biological mechanisms operate within changing environments and experiences."
+    },
+
+    {
+      "question": "What is one major function of glial cells?",
+      "optionA": "Producing all conscious thoughts",
+      "optionB": "Replacing every neuron each day",
+      "optionC": "Eliminating all neurotransmitters",
+      "optionD": "Supporting neurons and forming myelin in some pathways",
+      "correctAnswer": "D",
+      "explanation": "Specialized glial cells support neural environments and myelination."
+    },
+
+    {
+      "question": "What commonly changes when a stimulus causes a neuron to signal more strongly?",
+      "optionA": "Action-potential firing frequency",
+      "optionB": "The size of every action potential",
+      "optionC": "The number of chromosomes",
+      "optionD": "The speed of light",
+      "correctAnswer": "A",
+      "explanation": "Information may be encoded through the timing and rate of action potentials."
+    },
+
+    {
+      "question": "What triggers vesicle release at many chemical synapses?",
+      "optionA": "Loss of all membrane proteins",
+      "optionB": "A decrease in atmospheric pressure",
+      "optionC": "Calcium entering the presynaptic terminal",
+      "optionD": "Direct movement of DNA into the cleft",
+      "correctAnswer": "C",
+      "explanation": "Calcium entry initiates molecular steps leading to transmitter release."
+    },
+
+    {
+      "question": "Which system directly includes the brain and spinal cord?",
+      "optionA": "Endocrine system",
+      "optionB": "Central nervous system",
+      "optionC": "Enteric nervous system only",
+      "optionD": "Somatic muscles",
+      "correctAnswer": "B",
+      "explanation": "The central nervous system consists of the brain and spinal cord."
+    },
+
+    {
+      "question": "Why can a withdrawal reflex begin before conscious recognition?",
+      "optionA": "It is controlled only by hormones",
+      "optionB": "It requires no sensory input",
+      "optionC": "It occurs exclusively in the cortex",
+      "optionD": "Spinal circuits can organize a rapid response",
+      "correctAnswer": "D",
+      "explanation": "Spinal pathways can initiate withdrawal before conscious appraisal."
+    },
+
+    {
+      "question": "Which claim about cortical function is most accurate?",
+      "optionA": "Complex tasks typically recruit interacting networks",
+      "optionB": "Every skill occupies one isolated spot",
+      "optionC": "The hemispheres never communicate",
+      "optionD": "Frontal regions only process vision",
+      "correctAnswer": "A",
+      "explanation": "Cortical regions specialize but cooperate across distributed networks."
+    },
+
+    {
+      "question": "Which structure is especially involved in regulating temperature and hunger?",
+      "optionA": "Corpus callosum",
+      "optionB": "Occipital cortex",
+      "optionC": "Hypothalamus",
+      "optionD": "Cerebellar cortex",
+      "correctAnswer": "C",
+      "explanation": "The hypothalamus helps coordinate multiple homeostatic processes."
+    },
+
+    {
+      "question": "What does neural plasticity describe?",
+      "optionA": "The complete replacement of the brain every year",
+      "optionB": "Experience-related changes in neural organization or signaling",
+      "optionC": "An inability to learn after childhood",
+      "optionD": "A guarantee of full recovery after injury",
+      "correctAnswer": "B",
+      "explanation": "Plasticity refers to the capacity of neural systems to change with activity and experience."
+    },
+
+    {
+      "question": "How do hormones typically reach distant target tissues?",
+      "optionA": "Through the bloodstream",
+      "optionB": "Only through synaptic clefts",
+      "optionC": "Through bone marrow channels",
+      "optionD": "Through external light",
+      "correctAnswer": "A",
+      "explanation": "Endocrine signals travel in circulation and act on cells with suitable receptors."
+    },
+
+    {
+      "question": "What does allostatic load refer to?",
+      "optionA": "A single reflex latency",
+      "optionB": "The number of neurons in the brain",
+      "optionC": "A permanent absence of stress",
+      "optionD": "Cumulative physiological strain associated with repeated adaptation",
+      "correctAnswer": "D",
+      "explanation": "Allostatic load describes cumulative costs of ongoing or repeated regulatory demands."
+    },
+
+    {
+      "question": "What does a heritability estimate describe?",
+      "optionA": "The fraction of one person fixed by genes",
+      "optionB": "The certainty of a genetic diagnosis",
+      "optionC": "Population variation attributable to genetic differences under specified conditions",
+      "optionD": "The number of genes for a behavior",
+      "correctAnswer": "C",
+      "explanation": "Heritability is a population-level statistic dependent on context."
+    },
+
+    {
+      "question": "What is sensory transduction?",
+      "optionA": "Converting stimulus energy into neural signals",
+      "optionB": "Remembering an event from childhood",
+      "optionC": "Releasing cortisol from the adrenal gland",
+      "optionD": "Moving the eyes during REM sleep",
+      "correctAnswer": "A",
+      "explanation": "Sensory receptors convert physical or chemical input into neural activity."
+    },
+
+    {
+      "question": "Which structure helps coordinate circadian timing using light-related information?",
+      "optionA": "Hippocampus",
+      "optionB": "Suprachiasmatic nucleus",
+      "optionC": "Spinal motor neuron",
+      "optionD": "Basal ganglia only",
+      "correctAnswer": "B",
+      "explanation": "The suprachiasmatic nucleus is a major circadian pacemaker."
+    },
+
+    {
+      "question": "Why combine EEG and fMRI in research?",
+      "optionA": "Both directly read thoughts",
+      "optionB": "Neither measures biological signals",
+      "optionC": "They always prove causation",
+      "optionD": "They offer complementary timing and spatial information",
+      "correctAnswer": "D",
+      "explanation": "EEG provides fine temporal resolution while fMRI provides useful spatial information through an indirect signal."
+    }
+  ]
+}
