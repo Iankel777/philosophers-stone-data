@@ -1,0 +1,221 @@
+{
+  "lessonId": "psych_015",
+  "lessonNumber": 15,
+  "lessonTitle": "Psychological Disorders",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Understand how psychological disorders are defined, assessed, and classified, and examine major conditions, evidence-based care, and stigma.",
+  "lessonImage": "",
+
+  "section1Title": "Understanding Psychological Disorders",
+  "section1Content": "A psychological disorder involves clinically significant disturbances in cognition, emotion regulation, or behavior, typically associated with distress or impairment. Unusual beliefs or behavior alone do not establish a disorder. Assessment considers duration, severity, developmental stage, cultural context, and whether daily functioning is affected. The boundary between ordinary variation and a clinical condition requires judgment informed by evidence. Diagnosis describes a pattern; it does not define a person or reveal every cause of their experience.",
+  "section1Example": "Feeling nervous before an examination is common. Persistent fear that prevents attendance and disrupts daily life may warrant professional assessment.",
+
+  "section2Title": "Classification: DSM and ICD",
+  "section2Content": "Clinicians use classification systems to communicate patterns of symptoms and guide care. The World Health Organization publishes the International Classification of Diseases (ICD); the American Psychiatric Association publishes the Diagnostic and Statistical Manual of Mental Disorders (DSM). Their categories overlap substantially but are not identical. Criteria help consistency, yet people with the same diagnosis may have different symptoms, needs, and life circumstances. Classification is a practical tool rather than a complete explanation of an individual.",
+  "section2Example": "Two people diagnosed with depression may differ in sleep, appetite, concentration, and agitation, so an identical label does not imply identical treatment needs.",
+
+  "section3Title": "Assessment and Differential Diagnosis",
+  "section3Content": "Assessment gathers information through interviews, history, observation, validated measures, and sometimes medical evaluation. Clinicians ask about symptom timing, medication, substance use, sleep, stressors, and safety. Differential diagnosis means considering alternative explanations, including physical illness and overlapping mental health conditions. A screening questionnaire can identify concerns but cannot independently confirm a diagnosis. Reliable conclusions require context and qualified interpretation.",
+  "section3Example": "Difficulty concentrating could reflect anxiety, sleep deprivation, medication effects, attention difficulties, or several factors together. A score alone cannot distinguish them.",
+
+  "section4Title": "Biopsychosocial Explanations",
+  "section4Content": "Disorders rarely have one simple cause. Biological vulnerabilities, learning histories, cognitive patterns, relationships, and social conditions may interact over time. Risk factors increase probability but do not guarantee illness; protective factors can buffer risk. Researchers distinguish correlations from causal mechanisms and examine how influences accumulate or change. The biopsychosocial perspective discourages blaming people for symptoms while avoiding the opposite error of assuming that every problem is purely biological.",
+  "section4Example": "A person with a family vulnerability may remain well for years, then develop difficulties during prolonged stress; supportive relationships and access to care can influence recovery.",
+
+  "section5Title": "Anxiety Disorders",
+  "section5Content": "Anxiety disorders involve fear or worry that is excessive or difficult to manage and interferes with functioning. Presentations include generalized anxiety, panic disorder, specific phobias, and social anxiety disorder. Fear often concerns immediate threat, whereas anxiety frequently anticipates future danger. Avoidance can provide short-term relief while preserving fear by preventing new learning. Evidence-based care often includes cognitive behavioral approaches and, when appropriate, medication.",
+  "section5Example": "Someone who fears public speaking may decline every presentation. Avoidance reduces distress today but also removes opportunities to discover that feared outcomes are not inevitable.",
+
+  "section6Title": "Obsessive-Compulsive and Related Disorders",
+  "section6Content": "Obsessive-compulsive disorder involves unwanted intrusive thoughts, images, or urges and repetitive behaviors or mental acts intended to reduce distress or prevent feared events. Compulsions are not simply preferences for tidiness, and intrusive thoughts do not imply intent. Related conditions include body dysmorphic disorder and hoarding disorder, although their mechanisms and treatments can differ. Exposure and response prevention is a well-supported treatment for OCD.",
+  "section6Example": "A student repeatedly checks a locked door despite knowing it is probably secure. The checking briefly relieves anxiety, strengthening the urge to check again.",
+
+  "section7Title": "Trauma- and Stressor-Related Disorders",
+  "section7Content": "After frightening or overwhelming events, people may experience distress without developing a psychiatric disorder. Post-traumatic stress disorder involves characteristic symptoms such as intrusive recollections, avoidance, changes in mood or cognition, and heightened arousal following qualifying trauma. Symptoms, duration, and impairment matter for diagnosis. Responses vary across people and circumstances, and many recover with support. Trauma-informed care emphasizes safety, choice, and avoiding unnecessary re-exposure to distress.",
+  "section7Example": "After a serious accident, a survivor avoids the road where it happened and experiences recurring unwanted memories. A clinician assesses the broader symptom pattern and duration.",
+
+  "section8Title": "Depressive Disorders",
+  "section8Content": "Depressive disorders involve sustained changes in mood or interest together with symptoms such as altered sleep, appetite, energy, concentration, or self-evaluation. Depression is not identical to ordinary sadness, nor does it always appear as crying. Assessment considers duration, impairment, medical conditions, and whether episodes of elevated mood suggest a different diagnosis. Effective care may include psychotherapy, medication, or combined approaches depending on severity and preference.",
+  "section8Example": "A person who once enjoyed music and socializing may lose interest for weeks, struggle to complete basic tasks, and feel persistently hopeless even when no single event explains the change.",
+
+  "section9Title": "Bipolar and Related Disorders",
+  "section9Content": "Bipolar disorders involve episodes of depression and episodes of mania or hypomania, characterized by changes in energy, activity, mood, and sleep. Mania can include markedly impaired judgment, risky behavior, and sometimes psychotic features; hypomania is less severe and does not cause the same level of impairment. Ordinary mood swings do not establish bipolar disorder. Accurate history is important because treatment choices can differ from those for unipolar depression.",
+  "section9Example": "Several days of unusually high energy, very little sleep, rapid speech, and reckless spending may indicate a mood episode rather than simply feeling enthusiastic.",
+
+  "section10Title": "Schizophrenia Spectrum and Psychosis",
+  "section10Content": "Psychosis may involve hallucinations, delusions, or disorganized thinking; it is a symptom domain, not a single diagnosis. Schizophrenia can also involve reduced motivation, diminished expression, and cognitive difficulties. Experiences vary widely, and psychosis can occur in other psychiatric or medical conditions. Care combines appropriate clinical treatment, practical support, and attention to social inclusion. Sensational portrayals exaggerate dangerousness and reinforce stigma.",
+  "section10Example": "Hearing a voice that others do not hear requires careful assessment of context, distress, medical causes, and associated symptoms; it does not automatically establish schizophrenia.",
+
+  "section11Title": "Eating Disorders",
+  "section11Content": "Eating disorders are serious conditions involving disturbances in eating behavior and related thoughts or emotions. Anorexia nervosa, bulimia nervosa, and binge-eating disorder have different diagnostic patterns, and body size alone cannot identify them. Medical complications can be severe even when difficulties are not visible. Treatment may involve nutritional, psychological, and medical support. Language that moralizes food or praises extreme restriction can worsen stigma and delay help-seeking.",
+  "section11Example": "Two individuals with similar body weights may have very different eating patterns and medical risks; clinicians assess behavior and health rather than appearance alone.",
+
+  "section12Title": "Substance Use Disorders and Addiction",
+  "section12Content": "Substance use disorders involve impaired control over use and continued consumption despite significant harm. Craving, tolerance, and withdrawal may occur, but their presence and meaning depend on the substance and clinical context. Addiction reflects interacting reward, learning, stress, and social processes rather than a simple failure of willpower. Effective responses may include psychosocial treatment, medication for certain substances, and harm-reduction services. Recovery is often non-linear.",
+  "section12Example": "A person continues drinking despite repeated work problems and attempts to cut down. Assessment examines the full pattern, not just the number of drinks on one occasion.",
+
+  "section13Title": "Neurodevelopmental Disorders",
+  "section13Content": "Neurodevelopmental conditions arise during development and affect domains such as attention, communication, learning, or adaptive functioning. Examples include attention-deficit/hyperactivity disorder, autism spectrum disorder, and specific learning disorder. Profiles are highly variable, and strengths may coexist with substantial support needs. Evaluation considers developmental history and functioning across settings rather than relying on one behavior. Accommodations can reduce barriers without requiring a person to erase their differences.",
+  "section13Example": "A student with persistent reading difficulties may understand spoken explanations very well but need specialized literacy instruction and accessible materials.",
+
+  "section14Title": "Personality Disorders and Enduring Patterns",
+  "section14Content": "Personality disorders concern persistent patterns of inner experience and behavior that are inflexible, pervasive, and associated with distress or impairment. They are not interchangeable with ordinary personality traits or occasional interpersonal conflict. Contemporary approaches increasingly examine severity and trait dimensions rather than treating every presentation as a sharply bounded type. Assessment must consider trauma, culture, developmental history, and the risk of stigmatizing labels. Meaningful improvement is possible with appropriate care.",
+  "section14Example": "Recurring difficulties in relationships across many contexts may merit assessment, but a single argument or strong personality style is not enough to diagnose a disorder.",
+
+  "section15Title": "Comorbidity, Stigma, and Seeking Help",
+  "section15Content": "Many people meet criteria for more than one condition, a pattern called comorbidity. Overlapping symptoms can complicate assessment and require integrated care. Stigma, cost, discrimination, and limited services can delay treatment, while early support can improve functioning. Mental health education should emphasize uncertainty, person-first communication, and the difference between information and diagnosis. If someone is at immediate risk of harm, urgent local emergency support is more appropriate than self-assessment.",
+  "section15Example": "A person experiencing both panic symptoms and harmful alcohol use may need coordinated care that addresses how the two difficulties reinforce each other.",
+
+  "quiz": [
+    {
+      "question": "Which factor most clearly separates a disorder from an unusual but harmless habit?",
+      "optionA": "Personal preference",
+      "optionB": "Clinical distress or functional impairment",
+      "optionC": "A rare hobby",
+      "optionD": "Being different from friends",
+      "correctAnswer": "B",
+      "explanation": "Clinical significance and context matter more than difference alone."
+    },
+
+    {
+      "question": "What is the main purpose of DSM and ICD classifications?",
+      "optionA": "To reveal one exact cause",
+      "optionB": "To replace interviews",
+      "optionC": "To organize and communicate diagnostic patterns",
+      "optionD": "To guarantee identical treatment",
+      "correctAnswer": "C",
+      "explanation": "Classification supports communication but does not capture every individual difference."
+    },
+
+    {
+      "question": "Why is a screening questionnaire insufficient for diagnosis?",
+      "optionA": "It cannot fully evaluate alternatives and context",
+      "optionB": "It always gives false results",
+      "optionC": "It measures only physical symptoms",
+      "optionD": "It is never useful",
+      "correctAnswer": "A",
+      "explanation": "Diagnosis requires contextual assessment and differential consideration."
+    },
+
+    {
+      "question": "Which statement best reflects a biopsychosocial model?",
+      "optionA": "Genes determine every outcome",
+      "optionB": "Stress alone causes all disorders",
+      "optionC": "Social conditions never matter",
+      "optionD": "Multiple interacting influences affect vulnerability and recovery",
+      "correctAnswer": "D",
+      "explanation": "Biological, psychological, and social factors can interact."
+    },
+
+    {
+      "question": "How can avoidance maintain anxiety?",
+      "optionA": "It increases objective danger",
+      "optionB": "It prevents corrective learning",
+      "optionC": "It permanently removes fear",
+      "optionD": "It proves a threat is real",
+      "correctAnswer": "B",
+      "explanation": "Avoidance can block experiences that disconfirm feared predictions."
+    },
+
+    {
+      "question": "Which feature is characteristic of OCD?",
+      "optionA": "Enjoying neat shelves",
+      "optionB": "Occasional indecision",
+      "optionC": "Intrusions accompanied by distressing repetitive rituals",
+      "optionD": "Having ambitious goals",
+      "correctAnswer": "C",
+      "explanation": "OCD involves intrusive experiences and compulsions that can impair functioning."
+    },
+
+    {
+      "question": "What is accurate about responses to trauma?",
+      "optionA": "Not everyone exposed develops PTSD",
+      "optionB": "All survivors have identical symptoms",
+      "optionC": "Distress always means PTSD",
+      "optionD": "Recovery is impossible without medication",
+      "correctAnswer": "A",
+      "explanation": "Trauma exposure does not inevitably result in PTSD."
+    },
+
+    {
+      "question": "Which symptom can be central to depression even without obvious sadness?",
+      "optionA": "High fever",
+      "optionB": "Brief excitement",
+      "optionC": "Temporary hunger",
+      "optionD": "Persistent loss of interest or pleasure",
+      "correctAnswer": "D",
+      "explanation": "Anhedonia is a core depressive symptom."
+    },
+
+    {
+      "question": "What distinguishes mania from ordinary enthusiasm?",
+      "optionA": "Enjoyment of hobbies",
+      "optionB": "Marked changes in energy and behavior with substantial consequences",
+      "optionC": "Being sociable",
+      "optionD": "A good night of sleep",
+      "correctAnswer": "B",
+      "explanation": "Mania involves a clinically significant episode, often with impaired judgment."
+    },
+
+    {
+      "question": "Which statement about psychosis is correct?",
+      "optionA": "It always means schizophrenia",
+      "optionB": "It necessarily predicts violence",
+      "optionC": "It can occur in several psychiatric or medical conditions",
+      "optionD": "It is simply imagination",
+      "correctAnswer": "C",
+      "explanation": "Psychosis is a symptom domain with multiple possible causes."
+    },
+
+    {
+      "question": "Why should eating disorders not be assessed by appearance alone?",
+      "optionA": "Serious disturbances can occur across body sizes",
+      "optionB": "Only weight determines diagnosis",
+      "optionC": "Medical complications are always visible",
+      "optionD": "Eating patterns are irrelevant",
+      "correctAnswer": "A",
+      "explanation": "Behavior, cognition, and medical status require assessment."
+    },
+
+    {
+      "question": "Which pattern is most concerning for substance use disorder?",
+      "optionA": "One drink at a celebration",
+      "optionB": "Disliking a beverage",
+      "optionC": "Learning about addiction",
+      "optionD": "Repeated use despite significant harm and difficulty controlling it",
+      "correctAnswer": "D",
+      "explanation": "Impaired control and continued use despite harm are key features."
+    },
+
+    {
+      "question": "What is important in neurodevelopmental assessment?",
+      "optionA": "One isolated classroom event",
+      "optionB": "Developmental history and functioning across settings",
+      "optionC": "Only an intelligence score",
+      "optionD": "A single online checklist",
+      "correctAnswer": "B",
+      "explanation": "Developmental patterns and multiple contexts help clarify support needs."
+    },
+
+    {
+      "question": "Why is diagnosing a personality disorder from one conflict inappropriate?",
+      "optionA": "Conflicts never matter",
+      "optionB": "All traits are disorders",
+      "optionC": "Diagnosis concerns enduring pervasive patterns and impairment",
+      "optionD": "Personality never changes",
+      "correctAnswer": "C",
+      "explanation": "A single incident cannot establish a persistent pattern."
+    },
+
+    {
+      "question": "What does comorbidity mean?",
+      "optionA": "More than one condition occurring in the same person",
+      "optionB": "A disorder with no symptoms",
+      "optionC": "A guaranteed medical cause",
+      "optionD": "A treatment that always works",
+      "correctAnswer": "A",
+      "explanation": "Comorbidity describes co-occurring conditions."
+    }
+  ]
+}
