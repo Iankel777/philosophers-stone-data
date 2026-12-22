@@ -1,0 +1,222 @@
+{
+  "lessonId": "psych_006",
+  "lessonNumber": 6,
+  "lessonTitle": "Learning and Conditioning",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Understand how experience changes behavior through classical and operant conditioning, observational learning, reinforcement schedules, and cognitive processes.",
+
+  "lessonImage": "",
+
+  "section1Title": "Learning as Lasting Change",
+  "section1Content": "Learning is a relatively enduring change in knowledge, skill, or behavioral tendency resulting from experience. It differs from temporary changes caused by fatigue, medication, or maturation alone. Evidence of learning may appear in improved performance, but performance is not a perfect measure: someone can know a skill yet fail to demonstrate it under pressure. Psychologists investigate how associations form, how consequences shape choices, and how observation supplies information without direct practice. Learning also depends on attention, motivation, prior knowledge, and the structure of an environment. No single theory explains every form of learning, from reflexive responses to solving a novel mathematical problem.",
+  "section1Example": "A learner may understand a foreign-language phrase after practice but hesitate to speak it in a crowded classroom.",
+
+  "section2Title": "Habituation and Sensitization",
+  "section2Content": "Habituation occurs when repeated presentation of a harmless stimulus produces a reduced response. Sensitization is an increased responsiveness that can follow intense or significant stimulation. These are simple forms of non-associative learning because they do not require linking two separate events. Researchers distinguish habituation from sensory adaptation and muscular fatigue by examining whether responses recover after a change in stimulation or a pause. The same person can habituate to one feature while becoming more sensitive to another. These processes help organisms allocate attention toward signals that may matter.",
+  "section2Example": "A resident may stop noticing the regular hum of an air conditioner but become unusually alert to sudden noises after a nearby alarm.",
+
+  "section3Title": "Classical Conditioning: Predictive Cues",
+  "section3Content": "Classical conditioning occurs when a cue comes to predict a biologically or psychologically significant event. An unconditioned stimulus naturally elicits an unconditioned response; a previously neutral cue may become a conditioned stimulus after informative pairings and then elicit a conditioned response. The conditioned response need not be identical to the original response. Predictiveness and timing matter: merely presenting two events together is not always enough for strong learning. Classical conditioning helps explain anticipatory reactions, preferences, and some fear responses, but the learner is not simply a passive machine.",
+  "section3Example": "If a distinctive chime repeatedly precedes a pleasant meal, the chime may eventually prompt anticipatory salivation or approach behavior.",
+
+  "section4Title": "Acquisition, Extinction, and Recovery",
+  "section4Content": "Acquisition describes the development of a conditioned response as an association is learned. Extinction occurs when the conditioned cue is repeatedly presented without the expected event, reducing the learned response. Extinction is not necessarily erasure of the original association; new learning can inhibit its expression. Spontaneous recovery describes the return of a weakened response after time has passed. Renewal can occur when a response returns in a different context, and reinstatement can follow renewed exposure to the original significant event. These patterns matter when trying to reduce learned fears or habits because improvement in one setting may not transfer completely to another.",
+  "section4Example": "A child who becomes less fearful of a harmless dog during repeated calm visits may still show fear when encountering a dog in an unfamiliar park.",
+
+  "section5Title": "Generalization and Discrimination",
+  "section5Content": "Stimulus generalization occurs when a learned response extends to cues resembling the original conditioned stimulus. Discrimination develops when an organism responds differently to cues that predict different outcomes. Generalization can be adaptive because environments rarely repeat events in exactly the same form, but excessive generalization may produce unnecessary avoidance. Discrimination requires attention to informative features rather than superficial similarities. Training across varied examples can influence the breadth of a learned category. These principles connect conditioning with perception and concept learning.",
+  "section5Example": "After learning that one particular alarm signals a drill, an employee may initially react to similar tones but eventually distinguish the drill alarm from a routine notification.",
+
+  "section6Title": "Operant Conditioning and Consequences",
+  "section6Content": "Operant conditioning concerns how consequences change the future likelihood of behavior. A response followed by a reinforcing consequence tends to occur more often in similar conditions; a response followed by a punishing consequence tends to occur less often. The effect defines reinforcement or punishment, not whether the consequence seems pleasant or unpleasant to an observer. Antecedent cues signal when certain consequences are likely, so behavior depends on a three-part relation among situation, action, and outcome. Consequences can have delayed, inconsistent, or unintended effects, and they do not explain every choice.",
+  "section6Example": "If a worker checks equipment more consistently after receiving useful feedback and recognition, those consequences may be reinforcing that safety behavior.",
+
+  "section7Title": "Positive and Negative Reinforcement",
+  "section7Content": "Positive reinforcement adds a consequence that increases behavior; negative reinforcement removes or prevents an aversive condition and also increases behavior. The words positive and negative refer to addition and removal, not good and bad. Negative reinforcement is often confused with punishment, but punishment reduces behavior whereas reinforcement increases it. Escape learning ends an ongoing aversive condition; avoidance learning prevents an anticipated one. To identify the process, researchers observe whether the behavior becomes more frequent under comparable circumstances.",
+  "section7Example": "Fastening a seat belt stops an irritating warning tone; if this makes fastening the belt more likely next time, removal of the tone functions as negative reinforcement.",
+
+  "section8Title": "Punishment, Side Effects, and Alternatives",
+  "section8Content": "Positive punishment adds a consequence that reduces a behavior; negative punishment removes a valued opportunity or item to reduce it. Punishment may suppress behavior without teaching a desirable replacement, and it can produce avoidance, distress, or concealment. Effects depend on consistency, timing, context, and the relationship between the person and the authority applying the consequence. Ethical behavior-change programs prioritize clear expectations, reinforcement of useful alternatives, and proportionate responses. A consequence should not be labeled punishment merely because it was intended to discourage an action; its observed effect matters.",
+  "section8Example": "Removing access to a game after repeated rule-breaking may reduce that behavior, but teaching and reinforcing cooperative play addresses what the child should do instead.",
+
+  "section9Title": "Schedules of Reinforcement",
+  "section9Content": "Reinforcement can follow every response or only some responses. Continuous reinforcement often supports initial acquisition, while intermittent schedules can sustain behavior after rewards become less frequent. Fixed-ratio schedules depend on a set number of responses; variable-ratio schedules vary that number. Fixed-interval schedules make reinforcement available after a set time, while variable-interval schedules use changing intervals. Each schedule tends to produce characteristic patterns, although real behavior is affected by motivation and context. Variable schedules are powerful in some settings, which raises ethical concerns when used to encourage excessive engagement.",
+  "section9Example": "A loyalty program awarding a benefit after every tenth purchase resembles a fixed-ratio schedule, while unpredictable rewards resemble a variable-ratio arrangement.",
+
+  "section10Title": "Shaping and Chaining Complex Skills",
+  "section10Content": "Shaping reinforces successive approximations toward a target behavior instead of waiting for perfect performance. The trainer first rewards a manageable step, then gradually requires closer matches to the final goal. Chaining links component actions into a reliable sequence; forward chaining starts at the beginning, while backward chaining can teach the final step first. Clear task analysis helps identify what the learner already does and where support is needed. Reinforcement should be adjusted as competence develops so the learner does not become dependent on prompts or rewards. These methods can support education, rehabilitation, and practical skill training when applied respectfully.",
+  "section10Example": "To teach a complicated laboratory procedure, an instructor can reinforce correct setup first, then safe measurement, and finally accurate recording of results.",
+
+  "section11Title": "Observational Learning and Modeling",
+  "section11Content": "People learn by watching others, even when they do not directly experience the modeled consequences. Observational learning depends on noticing the model, remembering the action, being able to reproduce it, and having a reason to perform it. A model’s competence, similarity, and perceived credibility can affect attention. Seeing a model rewarded or criticized may change expectations about an action, a process often called vicarious reinforcement or punishment. Observation can transmit prosocial skills as well as harmful habits; whether a behavior is later performed depends on context and personal goals.",
+  "section11Example": "A new employee watches an experienced colleague handle a customer complaint, rehearses the steps mentally, and later adapts them during a real conversation.",
+
+  "section12Title": "Cognitive Maps and Latent Learning",
+  "section12Content": "Not all learning is immediately visible in behavior. Latent learning describes knowledge acquired without an obvious reward that becomes apparent when circumstances create an incentive to use it. Cognitive maps are internal representations of spatial relationships that support flexible navigation beyond repeating a memorized sequence. These ideas challenged explanations that treated every learned action as a direct product of immediate reinforcement. Mental representations also support planning, prediction, and transfer to unfamiliar situations. Demonstrating latent learning requires a design that separates acquiring information from the opportunity or motivation to show it.",
+  "section12Example": "A person who walks through a campus without trying to memorize it may later find a shortcut when a familiar route is blocked.",
+
+  "section13Title": "Biological Preparedness and Constraints",
+  "section13Content": "Organisms do not learn all associations equally easily. Evolutionary history, sensory capacities, and species-typical behavior can make some connections easier to acquire than others. Taste aversion learning, for example, may occur after a long delay between a food and subsequent illness, unlike many laboratory cue-response pairings. Instinctive drift refers to learned performance being disrupted by natural behavioral tendencies. These findings do not eliminate conditioning principles; they show that learning occurs within biological constraints. Generalizing results from one species or task requires attention to the organism’s ecology and the outcome being learned.",
+  "section13Example": "After becoming ill following a particular meal, someone may avoid its distinctive flavor even when the illness began hours later.",
+
+  "section14Title": "Motivation, Feedback, and Self-Regulation",
+  "section14Content": "Effective learning involves more than supplying rewards. Clear goals, timely informative feedback, manageable challenge, and opportunities for practice can improve progress. Extrinsic incentives sometimes support engagement but may undermine interest when experienced as controlling, especially for activities already enjoyed. Intrinsic motivation involves doing an activity for its inherent interest or satisfaction. Self-regulated learners monitor performance, adjust strategies, and seek feedback rather than repeating an ineffective method. Feedback should identify what can be changed, not merely label a learner as talented or incapable. The best approach depends on the task, the person, and the learning environment.",
+  "section14Example": "A student who receives specific feedback about a mistaken algebra step can revise the method more effectively than one who receives only a score.",
+
+  "section15Title": "Applying Learning Principles Responsibly",
+  "section15Content": "Learning principles inform classroom instruction, workplace training, habit formation, and some therapeutic approaches. Applications should begin with a clear behavioral goal, baseline measurement, and attention to context. An intervention is evaluated by whether useful changes occur and persist, not by whether its theoretical label sounds convincing. Generalization matters: success during supervised practice may disappear when prompts or rewards are removed. Consent, dignity, autonomy, and unintended effects must be considered, especially when one person controls another’s consequences. A responsible program builds skills and supportive environments rather than relying on coercion or constant external rewards.",
+  "section15Example": "A workplace hand-hygiene program can combine accessible supplies, reminders, supportive feedback, and follow-up observations to see whether improvements persist.",
+
+  "quiz": [
+    {
+      "question": "Which change best qualifies as learning?",
+      "optionA": "A temporary slowdown caused by fatigue",
+      "optionB": "A reflex present from birth",
+      "optionC": "A lasting improvement in a skill after practice",
+      "optionD": "A momentary drug effect",
+      "correctAnswer": "C",
+      "explanation": "Learning involves a relatively enduring change due to experience."
+    },
+
+    {
+      "question": "What is habituation?",
+      "optionA": "A reduced response after repeated harmless stimulation",
+      "optionB": "An increase in response after an intense event",
+      "optionC": "Learning a relationship between two cues",
+      "optionD": "A reward delivered after every response",
+      "correctAnswer": "A",
+      "explanation": "Habituation is declining responsiveness to repeated inconsequential input."
+    },
+
+    {
+      "question": "In classical conditioning, what does the conditioned stimulus become?",
+      "optionA": "A guaranteed punishment",
+      "optionB": "A cue predicting another significant event",
+      "optionC": "An inherited reflex",
+      "optionD": "A response caused only by fatigue",
+      "correctAnswer": "B",
+      "explanation": "A previously neutral cue gains predictive significance through learning."
+    },
+
+    {
+      "question": "Why can a conditioned fear return after extinction?",
+      "optionA": "Extinction destroys all memory",
+      "optionB": "Extinction is never possible",
+      "optionC": "The cue becomes biologically stronger",
+      "optionD": "Original learning may remain and reappear in new conditions",
+      "correctAnswer": "D",
+      "explanation": "Extinction often involves new inhibitory learning rather than complete erasure."
+    },
+
+    {
+      "question": "What is stimulus discrimination?",
+      "optionA": "Reacting identically to every cue",
+      "optionB": "Ignoring all environmental changes",
+      "optionC": "Learning to respond differently to cues with different meanings",
+      "optionD": "Repeating a behavior without consequences",
+      "correctAnswer": "C",
+      "explanation": "Discrimination depends on distinguishing informative cues."
+    },
+
+    {
+      "question": "How is reinforcement identified?",
+      "optionA": "The behavior becomes more likely afterward",
+      "optionB": "The consequence is always pleasant",
+      "optionC": "The person reports liking the consequence",
+      "optionD": "The consequence must involve money",
+      "correctAnswer": "A",
+      "explanation": "Reinforcement is defined by an increase in future responding."
+    },
+
+    {
+      "question": "Which is an example of negative reinforcement?",
+      "optionA": "Receiving praise after studying",
+      "optionB": "Turning off an annoying alarm by completing an action",
+      "optionC": "Losing a privilege after misbehavior",
+      "optionD": "Receiving a fine for speeding",
+      "correctAnswer": "B",
+      "explanation": "Removing an aversive condition can increase the action that ends it."
+    },
+
+    {
+      "question": "What is a major limitation of punishment alone?",
+      "optionA": "It always improves understanding",
+      "optionB": "It guarantees lasting change",
+      "optionC": "It never alters behavior",
+      "optionD": "It may suppress behavior without teaching an alternative",
+      "correctAnswer": "D",
+      "explanation": "Reducing an action does not automatically build a desirable replacement."
+    },
+
+    {
+      "question": "A reward after every fifth completed task is what schedule?",
+      "optionA": "Variable interval",
+      "optionB": "Fixed interval",
+      "optionC": "Fixed ratio",
+      "optionD": "Variable ratio",
+      "correctAnswer": "C",
+      "explanation": "A fixed-ratio schedule depends on a specified number of responses."
+    },
+
+    {
+      "question": "What does shaping reinforce?",
+      "optionA": "Successively closer approximations to a goal",
+      "optionB": "Only flawless final performance",
+      "optionC": "Unrelated behaviors at random",
+      "optionD": "Only responses learned by observation",
+      "correctAnswer": "A",
+      "explanation": "Shaping develops complex behavior through progressively closer steps."
+    },
+
+    {
+      "question": "Which process is essential for observational learning?",
+      "optionA": "Direct reward on every attempt",
+      "optionB": "Attention to the model",
+      "optionC": "Complete absence of memory",
+      "optionD": "Identical physical abilities in all observers",
+      "correctAnswer": "B",
+      "explanation": "The observer must attend to relevant modeled behavior."
+    },
+
+    {
+      "question": "What does latent learning illustrate?",
+      "optionA": "Learning requires immediate rewards",
+      "optionB": "Memory is unrelated to experience",
+      "optionC": "All knowledge appears instantly in performance",
+      "optionD": "Knowledge may be acquired before it is demonstrated",
+      "correctAnswer": "D",
+      "explanation": "An incentive may reveal information acquired earlier without explicit reward."
+    },
+
+    {
+      "question": "What does taste-aversion learning demonstrate?",
+      "optionA": "All cues are learned equally",
+      "optionB": "Conditioning never involves biology",
+      "optionC": "Some associations can form despite long delays",
+      "optionD": "Food preferences cannot change",
+      "correctAnswer": "C",
+      "explanation": "Biological preparedness can facilitate particular associations over long intervals."
+    },
+
+    {
+      "question": "Which feedback is most useful for revising a skill?",
+      "optionA": "Specific information about a correctable step",
+      "optionB": "A label saying the learner is hopeless",
+      "optionC": "Only a numerical grade without explanation",
+      "optionD": "No information until the course ends",
+      "correctAnswer": "A",
+      "explanation": "Actionable feedback identifies what to change in the next attempt."
+    },
+
+    {
+      "question": "What indicates successful transfer of training?",
+      "optionA": "Performance improves only with the instructor present",
+      "optionB": "The skill is used appropriately in new relevant settings",
+      "optionC": "The learner remembers the reward schedule",
+      "optionD": "The learner receives more reminders forever",
+      "correctAnswer": "B",
+      "explanation": "Transfer means learning carries over beyond the original training context."
+    }
+  ]
+}
