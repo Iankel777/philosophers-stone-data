@@ -1,0 +1,222 @@
+{
+  "lessonId": "psych_002",
+  "lessonNumber": 2,
+  "lessonTitle": "Research Methods in Psychology",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Learn how psychologists turn questions into ethical, testable studies, select participants, measure variables, analyze evidence, and judge the strength and limits of findings.",
+
+  "lessonImage": "",
+
+  "section1Title": "From Question to Research Plan",
+  "section1Content": "A research project begins with a focused question, not a preferred answer. Researchers identify the phenomenon, population, and setting, then review earlier studies to discover what is established and what remains uncertain. A useful question specifies what can be observed and what comparisons would be informative. The plan should also consider practical constraints: access to participants, time, resources, and the consequences of collecting sensitive information. Exploratory studies may map an unfamiliar phenomenon, whereas confirmatory studies test a prespecified prediction. Both can contribute knowledge if their purposes are reported honestly. A research plan links the question to a design capable of answering it; a large amount of data cannot rescue a design that measures the wrong thing.",
+  "section1Example": "Instead of asking whether social media is harmful, a study could ask whether notifications during a 20-minute reading task affect comprehension among first-year university students.",
+
+  "section2Title": "Hypotheses and Falsifiable Predictions",
+  "section2Content": "A hypothesis proposes a relationship or difference that evidence can challenge. It should specify expected observations closely enough that a contrary result would count against it. A directional hypothesis predicts which group will score higher; a nondirectional hypothesis predicts a difference without specifying its direction. Researchers distinguish the substantive hypothesis from a statistical null model used in analysis. Failure to reject a null hypothesis does not prove that two conditions are identical. Vague claims that explain every possible result are difficult to test and offer little scientific leverage. Strong studies state predictions before examining outcomes, especially when the analysis is intended to confirm a theory.",
+  "section2Example": "A directional prediction might state that participants interrupted by notifications will answer fewer comprehension questions correctly than those reading without interruptions.",
+
+  "section3Title": "Variables and Operational Definitions",
+  "section3Content": "A variable is a characteristic that can take different values. In an experiment, the independent variable is the condition manipulated by the researcher; the dependent variable is the measured outcome. Other variables may be held constant, recorded as covariates, or treated as possible confounders. Operational definitions specify exactly how an abstract concept becomes a procedure or score. For example, attention could mean correct responses on a vigilance task, but that operationalization captures only certain aspects of attention. Choosing a measure requires examining whether it represents the intended construct and whether it is sensitive enough to detect meaningful differences. A clear definition lets another researcher reproduce the procedure.",
+  "section3Example": "In a study of background noise, sound level in decibels may be manipulated while the number of correctly recalled words is the outcome.",
+
+  "section4Title": "Experimental Design and Control",
+  "section4Content": "Experiments deliberately vary one or more conditions to investigate causal effects. A comparison group supplies a reference for interpreting outcomes, while standardized instructions and procedures reduce irrelevant differences. Random assignment distributes participant characteristics across conditions on average; it is not the same as randomly sampling people from a population. Within-subject designs expose the same participants to multiple conditions, potentially improving precision but introducing order or carryover effects. Between-subject designs assign different participants to each condition, avoiding some carryover while requiring attention to group comparability. Blinding can reduce expectancy effects when feasible. A controlled experiment supports causal interpretation only to the extent that its procedures exclude plausible alternatives.",
+  "section4Example": "To test whether short breaks improve accuracy, researchers randomly assign participants to a break or no-break condition and administer the same subsequent task.",
+
+  "section5Title": "Quasi-Experiments and Natural Experiments",
+  "section5Content": "Sometimes researchers cannot randomly assign exposure, especially when studying schools, workplaces, or public policies. Quasi-experiments compare existing groups or changes over time while using design and analysis to address alternative explanations. A natural experiment takes advantage of an event or policy that changes exposure outside the researcher’s control. Interrupted time-series designs examine whether an outcome shifts after an intervention relative to its earlier pattern. These designs can be valuable but are vulnerable to history effects, selection differences, and other simultaneous changes. Their conclusions depend on assumptions that should be explicit and tested where possible. Calling a study an experiment does not automatically make its causal claims secure.",
+  "section5Example": "A district introducing later school start times could compare sleep patterns before and after the change, while checking whether other school policies changed at the same time.",
+
+  "section6Title": "Correlational and Longitudinal Studies",
+  "section6Content": "Correlational studies measure how variables vary together without assigning participants to conditions. The strength and direction of an association can guide prediction, but cannot alone determine causal direction. Longitudinal designs repeatedly observe the same participants, making it possible to examine change and the temporal order of events. Cross-sectional designs compare people at one time and are often faster, but age or group differences may reflect cohort or selection effects. Even when one variable precedes another, unmeasured influences may account for the association. Researchers therefore distinguish temporal ordering from proof of causation. The choice between designs depends on whether the question concerns differences, trajectories, or potential causes.",
+  "section6Example": "Following adolescents for three years can show whether sleep patterns precede later changes in reported concentration, without proving that sleep is the sole cause.",
+
+  "section7Title": "Surveys and Questionnaire Design",
+  "section7Content": "Surveys can gather beliefs, experiences, and reported behaviors from many respondents. Their quality depends on the sampling strategy, question wording, response options, administration mode, and nonresponse. Leading questions can push participants toward an answer, while double-barreled questions ask about two things at once and make responses ambiguous. Recall errors and social desirability can distort self-reports, particularly for sensitive topics. Pilot testing helps identify confusing wording and response categories that omit plausible answers. Anonymity may encourage candor but does not guarantee accurate reporting. Researchers should explain whether results describe respondents only or can reasonably be generalized to a wider population.",
+  "section7Example": "“How satisfied are you with your excellent supervisor?” is leading; “How satisfied are you with your supervisor?” with balanced response choices is more neutral.",
+
+  "section8Title": "Observation and Behavioral Recording",
+  "section8Content": "Observational research records behavior in natural or structured settings. Naturalistic observation can preserve everyday context, whereas structured observation creates comparable opportunities for a target behavior to occur. Researchers need a coding scheme that defines which actions count and when they are recorded. Time sampling observes behavior at specified intervals; event sampling records each occurrence of a defined event. Observer expectations may influence coding, so training, blinding, and agreement checks are important. The presence of an observer can also alter behavior. Observation reveals what people do in the studied setting, but the meaning or motivation behind an action may require additional evidence.",
+  "section8Example": "Researchers observing playground cooperation could define a helping event as handing an item to another child after a request and have two coders independently classify events.",
+
+  "section9Title": "Interviews, Case Studies, and Qualitative Analysis",
+  "section9Content": "Interviews and case studies examine experiences and processes in detail, often where standardized measures miss important context. Semistructured interviews use a common guide while allowing participants to elaborate. Qualitative analysis may identify recurring themes, contrasts, and unexpected explanations across transcripts. Researchers document how codes were developed, reflect on their own assumptions, and retain evidence that challenges an emerging interpretation. A rich account can illuminate mechanisms or generate hypotheses, but a small purposive sample is not automatically representative. Quality depends on transparent procedures, careful interpretation, and attention to whose voices are missing, not simply on the number of quotations collected.",
+  "section9Example": "Interviews with new nurses could reveal how shift handovers shape stress, suggesting factors for a later quantitative study.",
+
+  "section10Title": "Sampling and Recruitment",
+  "section10Content": "The target population is the group to which researchers hope to apply their findings; the sample is the set of people actually studied. Probability sampling gives population members a known chance of selection, supporting certain population estimates when assumptions hold. Convenience samples are easier to recruit but may differ systematically from the target group. Inclusion criteria, recruitment channels, incentives, and attrition can all affect who participates. Sample size affects precision, but a very large biased sample may still give a misleading answer. Recruitment should also respect informed consent and avoid undue pressure. Reports should describe who was invited, who participated, and who dropped out so readers can judge generalizability.",
+  "section10Example": "A campus survey shared only through a psychology course may overrepresent students interested in the subject, even if hundreds respond.",
+
+  "section11Title": "Reliability and Measurement Error",
+  "section11Content": "Measurements contain variation arising from the person, task, setting, and instrument. Test-retest reliability examines score stability when the measured characteristic is expected to remain stable. Internal consistency concerns how well items in a multi-item measure work together, although a high coefficient does not prove that all items measure a single construct. Inter-rater reliability assesses agreement between observers. Systematic error can shift scores consistently, while random error makes them less precise. Researchers choose reliability evidence appropriate to the instrument and intended use; a reaction-time task and a personality questionnaire require different checks. Reliability is necessary for many interpretations but cannot establish that a measure captures the right construct.",
+  "section11Example": "Two observers scoring the same recorded interaction should use explicit coding rules and report their agreement rather than assuming they noticed identical events.",
+
+  "section12Title": "Validity, Bias, and Confounding",
+  "section12Content": "Validity concerns whether evidence supports the interpretation and use of study results. Internal validity asks whether an observed effect can reasonably be attributed to the proposed cause; external validity concerns how findings transfer to other people, places, and times. Construct validity examines whether procedures and scores represent the intended psychological concept. Selection bias, expectancy effects, demand characteristics, and uncontrolled confounders threaten different aspects of inference. Researchers can strengthen a design with appropriate comparison groups, preregistered outcomes, multiple measures, and sensitivity analyses. No single label such as “validated” removes the need to inspect how a particular conclusion was reached.",
+  "section12Example": "If a new memory training program is tested only with highly motivated volunteers, improvement may reflect motivation or practice rather than the training alone.",
+
+  "section13Title": "Statistical Analysis and Uncertainty",
+  "section13Content": "Statistical analysis summarizes observed patterns and estimates how uncertain they are. Descriptive statistics show distributions and group differences; inferential methods connect sample results to a model of variation. Effect sizes describe the magnitude of an association or difference, while confidence intervals indicate a range of values compatible with the data under stated assumptions. A p-value assesses how unusual results would be under a specified null model; it is not the probability that the hypothesis is true. Researchers should check assumptions, inspect missing data, and distinguish a small detectable effect from one that matters in practice. The analysis should match the design, measurement scale, and question rather than being chosen solely for a desirable result.",
+  "section13Example": "A study might estimate a two-point improvement on a 100-point scale with a narrow confidence interval; the difference can be precise yet educationally minor.",
+
+  "section14Title": "Ethics, Consent, and Data Protection",
+  "section14Content": "Psychological research can involve sensitive disclosures, unequal power relationships, and risks to privacy. Ethical review weighs expected knowledge against foreseeable harm and asks whether a less risky design could answer the question. Participants need understandable information about procedures, risks, data use, and voluntary participation; consent is an ongoing process rather than a signature alone. Deception requires special justification and suitable debriefing where permitted. Identifiers should be minimized, access restricted, and retention practices defined. Confidentiality has limits that must be communicated, especially where safeguarding or legal duties apply. Ethical research protects people even when doing so makes recruitment or data collection more difficult.",
+  "section14Example": "A study collecting diary entries about anxiety should explain who can read them, how identifying details are protected, and how participants may withdraw.",
+
+  "section15Title": "Replication, Transparency, and Reporting",
+  "section15Content": "A single study rarely settles a psychological question. Direct replication repeats key procedures to assess whether a result recurs; conceptual replication tests the underlying idea using different methods. Preregistration records hypotheses and analysis decisions before results are known, helping distinguish planned tests from exploratory findings. Sharing materials, code, and appropriately protected data can make errors easier to detect and findings easier to evaluate. Reports should disclose exclusions, missing observations, deviations from the plan, effect sizes, uncertainty, and limitations. Publication bias can make positive findings appear more common than they are, so systematic reviews and meta-analyses are useful when study quality and comparability are assessed. Trust grows through scrutiny, not certainty claimed too early.",
+  "section15Example": "If three laboratories test the same attention task and obtain different effects, comparing protocols and participant samples may reveal where the finding does and does not generalize.",
+
+  "quiz": [
+    {
+      "question": "Which research question is most operationally specific?",
+      "optionA": "Does technology ruin minds?",
+      "optionB": "Are phones bad?",
+      "optionC": "Do notifications during a reading task change comprehension scores?",
+      "optionD": "Why is modern life difficult?",
+      "correctAnswer": "C",
+      "explanation": "It specifies an exposure, task, and measurable outcome."
+    },
+
+    {
+      "question": "What makes a hypothesis falsifiable?",
+      "optionA": "Evidence could contradict its prediction",
+      "optionB": "It explains every possible outcome",
+      "optionC": "It is popular among researchers",
+      "optionD": "It requires no measurement",
+      "correctAnswer": "A",
+      "explanation": "A falsifiable prediction identifies observations that would count against it."
+    },
+
+    {
+      "question": "In a noise-and-recall experiment, what is the dependent variable?",
+      "optionA": "The room number",
+      "optionB": "The assigned sound condition",
+      "optionC": "The experimenter’s opinion",
+      "optionD": "The number of words recalled",
+      "correctAnswer": "D",
+      "explanation": "The dependent variable is the measured outcome."
+    },
+
+    {
+      "question": "What is random assignment primarily intended to do?",
+      "optionA": "Guarantee a representative population sample",
+      "optionB": "Improve comparability of experimental groups",
+      "optionC": "Eliminate every measurement error",
+      "optionD": "Make participation compulsory",
+      "correctAnswer": "B",
+      "explanation": "Random assignment helps distribute participant characteristics across conditions."
+    },
+
+    {
+      "question": "Why might a quasi-experiment require extra caution?",
+      "optionA": "It cannot study real settings",
+      "optionB": "It always uses only one person",
+      "optionC": "Groups may differ for reasons besides the intervention",
+      "optionD": "It cannot collect numerical data",
+      "correctAnswer": "C",
+      "explanation": "Without random assignment, selection and concurrent changes may explain effects."
+    },
+
+    {
+      "question": "What is a distinctive advantage of longitudinal research?",
+      "optionA": "Tracking change in the same participants",
+      "optionB": "Guaranteeing causal conclusions",
+      "optionC": "Avoiding participant dropout",
+      "optionD": "Measuring every variable perfectly",
+      "correctAnswer": "A",
+      "explanation": "Repeated observations reveal within-person trajectories over time."
+    },
+
+    {
+      "question": "Which question is double-barreled?",
+      "optionA": "How old are you?",
+      "optionB": "How often do you read?",
+      "optionC": "Which course do you study?",
+      "optionD": "Are your manager and colleagues supportive?",
+      "correctAnswer": "D",
+      "explanation": "One response cannot clearly separate opinions about managers and colleagues."
+    },
+
+    {
+      "question": "What does inter-rater agreement assess?",
+      "optionA": "Whether the sample is random",
+      "optionB": "Whether different observers code similarly",
+      "optionC": "Whether a hypothesis is causal",
+      "optionD": "Whether the study is anonymous",
+      "correctAnswer": "B",
+      "explanation": "Agreement checks the consistency of coding across observers."
+    },
+
+    {
+      "question": "What is an important limitation of a small interview sample?",
+      "optionA": "It cannot reveal new ideas",
+      "optionB": "It must be statistically randomized",
+      "optionC": "Its findings may not represent a broad population",
+      "optionD": "It has no ethical obligations",
+      "correctAnswer": "C",
+      "explanation": "Detailed qualitative findings are not automatically population estimates."
+    },
+
+    {
+      "question": "Which recruitment approach is most likely to cause coverage bias?",
+      "optionA": "Inviting only followers of one student club",
+      "optionB": "Sampling from a complete population list",
+      "optionC": "Tracking invitation responses",
+      "optionD": "Reporting eligibility criteria",
+      "correctAnswer": "A",
+      "explanation": "A narrow recruitment channel excludes many members of the target population."
+    },
+
+    {
+      "question": "What does test-retest reliability examine?",
+      "optionA": "Whether participants liked the test",
+      "optionB": "Whether scores are always high",
+      "optionC": "Whether the treatment works",
+      "optionD": "Whether scores remain consistent across occasions when stability is expected",
+      "correctAnswer": "D",
+      "explanation": "Test-retest evidence concerns stability over repeated measurement."
+    },
+
+    {
+      "question": "Which is an internal validity threat?",
+      "optionA": "Publishing a clear protocol",
+      "optionB": "A third variable differing between conditions",
+      "optionC": "Using a standardized measure",
+      "optionD": "Reporting uncertainty",
+      "correctAnswer": "B",
+      "explanation": "An uncontrolled difference can offer an alternative explanation for the outcome."
+    },
+
+    {
+      "question": "What does an effect size primarily describe?",
+      "optionA": "The probability the null is true",
+      "optionB": "The number of citations",
+      "optionC": "The magnitude of a result",
+      "optionD": "Whether every participant improved",
+      "correctAnswer": "C",
+      "explanation": "Effect sizes quantify the size of a difference or association."
+    },
+
+    {
+      "question": "What should consent information include?",
+      "optionA": "Procedures, risks, and data handling",
+      "optionB": "A promise of zero risk in all cases",
+      "optionC": "A requirement never to withdraw",
+      "optionD": "Other participants’ identities",
+      "correctAnswer": "A",
+      "explanation": "Participants need meaningful information to decide voluntarily."
+    },
+
+    {
+      "question": "Why preregister an analysis plan?",
+      "optionA": "To guarantee significance",
+      "optionB": "To prevent any exploratory work",
+      "optionC": "To replace peer review",
+      "optionD": "To distinguish planned analyses from decisions made after seeing results",
+      "correctAnswer": "D",
+      "explanation": "Preregistration improves transparency about analytic choices."
+    }
+  ]
+}
