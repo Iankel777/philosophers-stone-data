@@ -1,0 +1,222 @@
+{
+  "lessonId": "psych_013",
+  "lessonNumber": 13,
+  "lessonTitle": "Social Psychology",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Explore how social situations shape judgments, attitudes, relationships, conformity, group behavior, prejudice, cooperation, and collective decisions.",
+
+  "lessonImage": "",
+
+  "section1Title": "The Social Nature of Behavior",
+  "section1Content": "Social psychology investigates how people think, feel, and act in relation to others, including people who are imagined or merely implied by a situation. A social setting can change behavior without changing a person’s underlying abilities or values. Researchers examine everyday interactions, group processes, and the meanings people assign to social events. Their explanations distinguish individual differences from situational pressures and wider institutions. An observed behavior may have several causes, so careful research avoids assuming that a person’s character is the only explanation.",
+  "section1Example": "Someone may contribute more ideas in a supportive small group than in a formal meeting where criticism is expected.",
+
+  "section2Title": "Social Cognition and First Impressions",
+  "section2Content": "People rapidly form impressions from appearance, speech, behavior, and context. These impressions help navigate complex social environments but can be distorted by limited evidence and prior expectations. A halo effect occurs when one favorable feature colors judgments of unrelated qualities. First impressions may persist because later information is interpreted in ways that support them. Yet impressions can change when new evidence is clear and repeated. Social cognition research studies the processes behind these judgments rather than assuming they accurately reveal a person’s inner character.",
+  "section2Example": "An interviewer impressed by a candidate’s confident greeting may rate their technical ability more highly before reviewing any work samples.",
+
+  "section3Title": "Attribution and Explanations of Behavior",
+  "section3Content": "Attribution concerns how people explain actions and outcomes. Dispositional explanations emphasize personal qualities, while situational explanations emphasize circumstances and constraints. The fundamental attribution error describes a tendency, especially in some contexts, to overemphasize disposition when explaining others’ behavior. Actors and observers may have different information, so they can interpret the same event differently. Cultural norms and the salience of the situation affect attribution patterns. Better judgments consider what alternatives were available to the person and whether the behavior occurs across different settings.",
+  "section3Example": "A late employee might be judged irresponsible until coworkers learn that a major road closure delayed many commuters.",
+
+  "section4Title": "Attitudes and Their Formation",
+  "section4Content": "An attitude is an evaluation of an object, person, issue, or behavior. Attitudes can involve beliefs, feelings, and behavioral tendencies, but these components do not always align. Direct experience, family, peers, media, and repeated associations contribute to their development. Some attitudes are deliberate and easily reported, while other evaluative responses are more automatic. Researchers use questionnaires and behavioral tasks, recognizing that each has limitations. Attitudes predict behavior more strongly when they are specific, accessible, and relevant to the situation.",
+  "section4Example": "A person may express strong support for recycling but fail to recycle at work when suitable bins are unavailable.",
+
+  "section5Title": "Persuasion and Message Processing",
+  "section5Content": "Persuasion attempts to change attitudes or behavior through communication. People sometimes examine arguments carefully, especially when a topic matters and they have time to think. In other situations, they rely more on cues such as familiarity, source credibility, or apparent consensus. The elaboration likelihood model distinguishes these broad routes without implying that one person always uses the same route. Effective communication also depends on trust, evidence quality, and the recipient’s goals. A persuasive message is not necessarily accurate, so critical evaluation remains important.",
+  "section5Example": "A patient comparing treatment options may scrutinize clinical evidence closely, while an unfamiliar product advertisement may be judged mainly by the spokesperson.",
+
+  "section6Title": "Cognitive Dissonance and Self-Justification",
+  "section6Content": "Cognitive dissonance describes discomfort that can arise when beliefs, actions, or commitments conflict. People may reduce the tension by changing behavior, revising beliefs, or adding justifications. Dissonance is not inevitable after every inconsistency; perceived choice, responsibility, and importance matter. Experimental research has examined how people interpret actions that conflict with their prior attitudes. The concept helps explain some forms of rationalization, but it should not become an unfalsifiable explanation for any decision.",
+  "section6Example": "Someone who values health but regularly skips exercise may change their routine or convince themselves that physical activity is unnecessary.",
+
+  "section7Title": "Social Norms and Conformity",
+  "section7Content": "Social norms are shared expectations about acceptable or common behavior. Informational influence occurs when people use others as evidence about what is correct, especially under uncertainty. Normative influence arises from the desire for acceptance or avoidance of disapproval. Conformity can coordinate useful behavior but can also suppress independent judgment. Classic line-judgment experiments illustrate how group consensus may influence public responses, though results depend on setting and social context. The existence of pressure does not mean every person complies.",
+  "section7Example": "A new team member may follow an inefficient reporting habit because everyone else appears to treat it as standard practice.",
+
+  "section8Title": "Obedience and Authority",
+  "section8Content": "Authority can shape behavior through legitimate coordination, expertise, social expectations, and fear of consequences. Historical obedience experiments showed that some participants followed troubling instructions under controlled conditions, but ethical concerns and methodological limitations complicate interpretation. Obedience varies with perceived legitimacy, institutional setting, proximity to affected people, and opportunities for dissent. Research does not establish that individuals have no agency or that harmful compliance is inevitable. Responsible organizations create channels for questioning instructions and reporting unsafe conduct.",
+  "section8Example": "A worker may hesitate to challenge a senior manager’s unsafe request unless the organization clearly protects employees who raise concerns.",
+
+  "section9Title": "Social Roles and Situational Power",
+  "section9Content": "Roles provide expectations about how people in particular positions should act. They can support coordination but may also encourage rigid behavior when individuals identify too strongly with a role. Power changes access to resources and the consequences of disagreement. Famous demonstrations of role effects have sometimes been overstated, especially when procedures, participant expectations, and researcher influence are not adequately considered. Strong evidence requires comparing conditions and avoiding dramatic stories as substitutes for rigorous findings.",
+  "section9Example": "A temporary team leader may begin making decisions more assertively because the role grants responsibility, not because their underlying personality has suddenly changed.",
+
+  "section10Title": "Group Decision-Making and Groupthink",
+  "section10Content": "Groups can combine diverse knowledge, detect errors, and generate alternatives, but discussion can also create pressure toward premature agreement. Groupthink refers to a pattern in which the pursuit of consensus undermines critical evaluation. Group polarization describes how discussion may move average opinions toward a more extreme position under certain conditions. Decision quality improves when dissent is welcomed, evidence is examined independently, and responsibility for evaluating alternatives is explicit. These effects are not universal properties of all groups.",
+  "section10Example": "A project committee can reduce premature agreement by asking members to write independent risk assessments before the first discussion.",
+
+  "section11Title": "Social Facilitation and Social Loafing",
+  "section11Content": "The presence of others can alter task performance. Social facilitation research suggests that being observed may improve well-learned responses while interfering with difficult or unfamiliar ones. Social loafing occurs when individual effort declines in a group under some conditions, particularly when contributions are hard to identify. Task meaning, group identity, and accountability can moderate these effects. Collaborative work is therefore not automatically more or less productive than individual work; the structure of the task matters.",
+  "section11Example": "A practiced musician may perform confidently before an audience, while a beginner may make more mistakes under the same attention.",
+
+  "section12Title": "Prejudice, Stereotypes, and Discrimination",
+  "section12Content": "A stereotype is a generalized belief about a social group; prejudice involves evaluative attitudes, and discrimination concerns unequal treatment. These can interact but are not identical. Stereotypes can simplify social judgments while obscuring individual differences, and institutions can sustain unequal outcomes even without explicit personal hostility. Researchers examine implicit and explicit measures, intergroup experiences, and structural conditions. An implicit association score should not be treated as a definitive diagnosis of one person’s intentions. Reducing discrimination requires attention to decision procedures and accountability as well as individual attitudes.",
+  "section12Example": "Using structured interview questions and job-relevant scoring criteria can reduce opportunities for irrelevant stereotypes to influence hiring decisions.",
+
+  "section13Title": "Intergroup Identity and Contact",
+  "section13Content": "Social identity theory examines how belonging to groups contributes to self-understanding and how group boundaries shape evaluation. People may favor an ingroup even when group distinctions are arbitrary, but this tendency varies with norms and incentives. Intergroup contact can reduce prejudice under supportive conditions, especially when participants have meaningful cooperation and institutional backing. Contact is not automatically beneficial if interactions are unequal or hostile. Shared goals and recognition of individual differences can help transform group relations.",
+  "section13Example": "Students from different communities working together on a project with equal responsibility may revise assumptions through sustained cooperation.",
+
+  "section14Title": "Helping, Cooperation, and the Bystander Effect",
+  "section14Content": "Prosocial behavior includes helping, sharing, and cooperation. Helping depends on perceived need, empathy, available resources, norms, and the costs or risks of action. The bystander effect describes circumstances in which the presence of others reduces the likelihood that any one person intervenes, often through diffusion of responsibility or uncertainty. It is not a rule that crowds never help. Clear communication and assigning responsibility can improve responses in emergencies. Researchers must distinguish safe assistance from risky or untrained intervention.",
+  "section14Example": "In an emergency, directly asking a specific bystander to call emergency services can reduce ambiguity about who should act.",
+
+  "section15Title": "Relationships, Conflict, and Social Support",
+  "section15Content": "Close relationships develop through repeated interaction, trust, responsiveness, and shared experiences. Attraction can be influenced by proximity, similarity, and reciprocity, but no single factor determines a relationship. Conflict is shaped by interpretations, goals, communication patterns, and power differences. Social support can buffer some effects of stress, although unwanted or mismatched help may be ineffective. Healthy relationships require attention to boundaries and mutual respect, not merely high agreement. Social psychology studies these processes through both controlled research and observation of real relationships.",
+  "section15Example": "A colleague facing a difficult week may benefit more from being asked what support is useful than from receiving unsolicited advice.",
+
+  "quiz": [
+    {
+      "question": "What does social psychology primarily study?",
+      "optionA": "Only genetic differences",
+      "optionB": "How social contexts influence thought and behavior",
+      "optionC": "Only individual memory capacity",
+      "optionD": "Only psychiatric disorders",
+      "correctAnswer": "B",
+      "explanation": "Social psychology examines social influences on individuals and groups."
+    },
+
+    {
+      "question": "What is the halo effect?",
+      "optionA": "A tendency to judge unrelated qualities from one salient impression",
+      "optionB": "An inability to recognize faces",
+      "optionC": "A form of auditory adaptation",
+      "optionD": "A guarantee that first impressions are accurate",
+      "correctAnswer": "A",
+      "explanation": "One favorable or unfavorable feature can bias other judgments."
+    },
+
+    {
+      "question": "Which is a situational attribution for lateness?",
+      "optionA": "The person is always careless",
+      "optionB": "The person lacks intelligence",
+      "optionC": "The person dislikes colleagues",
+      "optionD": "A widespread transport disruption delayed travel",
+      "correctAnswer": "D",
+      "explanation": "Situational attributions emphasize external conditions."
+    },
+
+    {
+      "question": "Why might an attitude fail to predict behavior?",
+      "optionA": "Attitudes never matter",
+      "optionB": "Behavior is entirely random",
+      "optionC": "Practical constraints can prevent the intended action",
+      "optionD": "Only unconscious attitudes influence behavior",
+      "correctAnswer": "C",
+      "explanation": "Opportunities and context can moderate the attitude-behavior link."
+    },
+
+    {
+      "question": "What characterizes careful elaboration in persuasion?",
+      "optionA": "Ignoring the message content",
+      "optionB": "Evaluating the quality of arguments",
+      "optionC": "Following only the most popular speaker",
+      "optionD": "Responding solely to visual design",
+      "correctAnswer": "B",
+      "explanation": "Elaboration involves considering the substantive evidence and reasoning."
+    },
+
+    {
+      "question": "What is one possible response to cognitive dissonance?",
+      "optionA": "Revising a belief or behavior to reduce inconsistency",
+      "optionB": "Forgetting every relevant event",
+      "optionC": "Becoming immune to future conflict",
+      "optionD": "Automatically changing personality",
+      "correctAnswer": "A",
+      "explanation": "People may reduce dissonance through changed actions or interpretations."
+    },
+
+    {
+      "question": "What is informational social influence?",
+      "optionA": "Acting only to receive money",
+      "optionB": "Refusing every group norm",
+      "optionC": "Following an authority under threat",
+      "optionD": "Using others’ judgments as evidence under uncertainty",
+      "correctAnswer": "D",
+      "explanation": "Others can provide information about what may be correct."
+    },
+
+    {
+      "question": "Which condition can make harmful obedience less likely?",
+      "optionA": "No opportunity to question orders",
+      "optionB": "Absolute secrecy",
+      "optionC": "Protected channels for dissent and challenge",
+      "optionD": "Unclear accountability",
+      "correctAnswer": "C",
+      "explanation": "Legitimate opportunities to question authority can support safer decisions."
+    },
+
+    {
+      "question": "Why should dramatic role experiments be interpreted cautiously?",
+      "optionA": "Roles never affect behavior",
+      "optionB": "Researcher influence and procedural weaknesses may affect results",
+      "optionC": "All participants behave identically",
+      "optionD": "Group settings cannot be studied",
+      "correctAnswer": "B",
+      "explanation": "Methodological limitations can undermine broad conclusions."
+    },
+
+    {
+      "question": "Which practice can reduce groupthink?",
+      "optionA": "Soliciting independent criticism before consensus forms",
+      "optionB": "Punishing dissent",
+      "optionC": "Hiding alternative options",
+      "optionD": "Selecting only agreeing members",
+      "correctAnswer": "A",
+      "explanation": "Independent evaluation and protected dissent improve scrutiny."
+    },
+
+    {
+      "question": "When is social loafing more likely?",
+      "optionA": "When each contribution is clearly identifiable",
+      "optionB": "When the task is personally meaningful",
+      "optionC": "When group members are accountable",
+      "optionD": "When individual effort is difficult to identify",
+      "correctAnswer": "D",
+      "explanation": "Low identifiability can reduce individual effort in some groups."
+    },
+
+    {
+      "question": "Which statement distinguishes discrimination from prejudice?",
+      "optionA": "They are exactly identical",
+      "optionB": "Discrimination is only a private belief",
+      "optionC": "Discrimination concerns unequal treatment",
+      "optionD": "Prejudice can never influence behavior",
+      "correctAnswer": "C",
+      "explanation": "Discrimination refers to actions or practices, not only attitudes."
+    },
+
+    {
+      "question": "What can make intergroup contact more constructive?",
+      "optionA": "Unequal power with no shared purpose",
+      "optionB": "Cooperation toward shared goals with institutional support",
+      "optionC": "Competition that rewards hostility",
+      "optionD": "Avoiding all interaction",
+      "correctAnswer": "B",
+      "explanation": "Supportive, cooperative conditions can improve intergroup relations."
+    },
+
+    {
+      "question": "What is diffusion of responsibility?",
+      "optionA": "Assuming others will take action, reducing one’s own felt obligation",
+      "optionB": "Having no knowledge of an event",
+      "optionC": "Always helping faster in groups",
+      "optionD": "A form of sensory adaptation",
+      "correctAnswer": "A",
+      "explanation": "Responsibility may feel distributed among multiple observers."
+    },
+
+    {
+      "question": "What is a useful principle of social support?",
+      "optionA": "Offer the same help to everyone",
+      "optionB": "Assume agreement prevents conflict",
+      "optionC": "Ignore boundaries when helping",
+      "optionD": "Match assistance to the recipient’s needs and preferences",
+      "correctAnswer": "D",
+      "explanation": "Support is more useful when responsive and respectful."
+    }
+  ]
+}
