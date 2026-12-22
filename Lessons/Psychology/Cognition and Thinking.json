@@ -1,0 +1,222 @@
+{
+  "lessonId": "psych_008",
+  "lessonNumber": 8,
+  "lessonTitle": "Cognition and Thinking",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Explore how people represent concepts, reason, solve problems, make decisions, use language, and monitor their own thinking, including common biases and practical methods for improving judgment.",
+
+  "lessonImage": "",
+
+  "section1Title": "The Scope of Cognitive Thinking",
+  "section1Content": "Cognition includes the processes through which people acquire, organize, transform, and use information. Thinking is especially concerned with manipulating representations to draw conclusions, plan actions, and solve problems. These activities are not confined to silent verbal thought: spatial images, mathematical symbols, and learned action patterns can all support reasoning. Researchers infer cognitive operations from choices, response times, errors, and verbal explanations, recognizing that no single measure reveals every mental step. A useful account distinguishes what a person knows from how that knowledge is deployed under time pressure or uncertainty. Thinking is adaptive but limited by attention, experience, and the structure of the task.",
+  "section1Example": "A mechanic may mentally rotate an engine component to predict whether it will fit before physically moving it.",
+
+  "section2Title": "Mental Representations and Models",
+  "section2Content": "A mental representation stands for an object, event, relationship, or possibility when that thing is not immediately present. Representations can be propositional, visual, spatial, or action-oriented, and different tasks favor different formats. Mental models organize how parts of a system interact, enabling predictions about consequences. Models are necessarily selective: they simplify reality, which makes reasoning efficient but can hide important exceptions. A mismatch between a model and the world becomes apparent when predictions fail. Revising the model is often more useful than memorizing an isolated correction.",
+  "section2Example": "A student may imagine a simple circuit as a continuous path for current, then revise that model when a parallel branch behaves differently from what was expected.",
+
+  "section3Title": "Concepts, Categories, and Prototypes",
+  "section3Content": "Concepts group experiences into categories that support recognition and inference. Some categories have explicit definitions, while many everyday categories have fuzzy boundaries. Prototype theories propose that people compare examples with typical members of a category; exemplar theories emphasize memories of particular instances. These accounts can explain why a robin is judged a more typical bird than a penguin even though both belong to the same biological group. Categorization speeds decisions but can obscure meaningful differences within a group. Learning good concepts involves identifying diagnostic features rather than relying solely on superficial resemblance.",
+  "section3Example": "A child may first classify every four-legged animal as a dog, then refine the concept after noticing differences between dogs, cats, and horses.",
+
+  "section4Title": "Schemas, Scripts, and Expectations",
+  "section4Content": "Schemas are organized knowledge structures that guide interpretation and anticipation. Scripts represent familiar sequences of events, such as ordering food at a restaurant. They reduce cognitive effort by supplying plausible expectations, but can lead people to overlook unusual details or infer events that never occurred. A schema is useful when it fits the situation and misleading when the context changes. Researchers study these effects through comprehension tasks, recall errors, and responses to surprising events. Flexible thinking requires noticing when an established script no longer applies.",
+  "section4Example": "Someone entering a self-service restaurant may initially wait for a server because a familiar dining script shapes expectations.",
+
+  "section5Title": "Deductive Reasoning",
+  "section5Content": "Deductive reasoning evaluates whether a conclusion follows necessarily from stated premises. A valid argument preserves truth from premises to conclusion, but validity does not guarantee that the premises themselves are true. People often confuse logical structure with how believable a conclusion sounds. Conditional statements are especially difficult because confirming a consequence does not prove that a particular antecedent occurred. Explicitly representing premises and checking alternative cases can improve performance. Deduction is central to mathematics and formal logic, yet everyday reasoning often relies on incomplete or uncertain information.",
+  "section5Example": "From “All mammals are vertebrates” and “Whales are mammals,” it follows that whales are vertebrates, regardless of whether the conclusion feels surprising.",
+
+  "section6Title": "Inductive Reasoning and Generalization",
+  "section6Content": "Induction uses observed cases to support broader conclusions that remain uncertain. Repeated observations can increase confidence, but their value depends on how cases were selected and whether alternatives were considered. A large convenience sample may be less informative than a smaller representative sample. People often overgeneralize from memorable experiences and underestimate variation. Scientific induction requires specifying the population and checking whether patterns survive new observations. Unlike deduction, a strong inductive argument can still have a false conclusion because future or unobserved cases may differ.",
+  "section6Example": "Seeing several delayed buses on one route suggests a possible reliability problem, but does not establish that every bus in the city is late.",
+
+  "section7Title": "Analogical Reasoning and Transfer",
+  "section7Content": "Analogical reasoning maps relationships from a familiar situation onto a new one. Good analogies preserve relevant structure, not merely surface appearance. They can make unfamiliar problems easier by revealing a shared pattern, but a misleading analogy may import assumptions that do not apply. Successful transfer requires identifying which relationships matter and where the comparison breaks down. Teachers and experts use analogies to introduce complex ideas, then explain their limits.",
+  "section7Example": "Comparing electrical flow to water moving through pipes can help introduce circuits, but the analogy becomes misleading if it suggests that electrical charges are consumed like water.",
+
+  "section8Title": "Problem Representation and Search",
+  "section8Content": "Problem solving begins with representing an initial state, a desired goal, and the operations available to move between them. Poor representation can make an easy problem appear impossible. Algorithms systematically search possibilities and can guarantee an answer under specified conditions, but may be slow or impractical. Heuristics narrow the search by using useful rules of thumb, trading certainty for efficiency. Working backward, dividing a task into subgoals, and drawing a diagram can reveal a path that was initially hidden. The best strategy depends on constraints and how costly errors would be.",
+  "section8Example": "To plan a journey with multiple transfers, a traveler can work backward from the required arrival time rather than examining every possible departure.",
+
+  "section9Title": "Fixation, Insight, and Creative Solutions",
+  "section9Content": "Functional fixedness occurs when familiar uses of objects obscure alternative uses. Mental set refers to persisting with a previously successful method even when a simpler strategy is available. These tendencies can impede problem solving, particularly when assumptions remain unexamined. Insight is the experience of a solution appearing suddenly, but it is often preceded by preparation, failed attempts, and unconscious or deliberate restructuring. Creativity involves generating ideas that are both novel and useful in context; originality alone is insufficient. Diverse examples and deliberate challenges to assumptions can support flexible thinking.",
+  "section9Example": "A person struggling to stabilize a phone for a video may overlook that an ordinary stack of books could serve as a stand.",
+
+  "section10Title": "Heuristics in Judgment",
+  "section10Content": "Heuristics are shortcuts that help people judge quickly under limited information. Availability makes events seem more frequent when examples are easy to recall. Representativeness encourages judgments based on similarity to a stereotype, sometimes neglecting how common a category actually is. Anchoring occurs when an initial number influences later estimates, even if the starting point is arbitrary. These effects are tendencies, not universal mistakes; shortcuts can be useful when environmental cues are informative. Better judgment often requires checking base rates, seeking relevant comparisons, and separating vivid examples from representative evidence.",
+  "section10Example": "After watching several reports of aircraft accidents, a traveler may overestimate their frequency because the examples are unusually memorable.",
+
+  "section11Title": "Probabilistic Reasoning and Base Rates",
+  "section11Content": "Many decisions require combining prior probabilities with new evidence. Base rates describe how common an outcome is before considering a particular signal. Ignoring them can lead to poor judgments about tests, risks, and rare events. A test with high sensitivity can still yield many false positives when the condition being tested is uncommon. Conditional probabilities also differ depending on direction: the probability of a positive test given a condition is not the probability of the condition given a positive test. Natural-frequency examples can make these distinctions easier to understand.",
+  "section11Example": "If 10 of 1,000 people have a condition and a test produces 9 true positives plus 99 false positives, only 9 of 108 positive results identify the condition.",
+
+  "section12Title": "Decision-Making Under Risk",
+  "section12Content": "Choices under risk involve outcomes with uncertain probabilities and consequences. Expected value combines outcome values with probabilities, but people may also consider fairness, loss, and personal circumstances. Prospect theory describes patterns such as loss aversion and sensitivity to how options are framed relative to a reference point. The same outcomes may be evaluated differently when presented as gains versus losses. Good decision processes make assumptions visible, consider plausible alternatives, and distinguish objective probabilities from personal preferences. No single choice rule is best for every situation, especially when outcomes cannot be assigned meaningful monetary values.",
+  "section12Example": "A medical choice described as “90% survival” may feel different from one described as “10% mortality,” despite the equivalent numerical information.",
+
+  "section13Title": "Language and Thought",
+  "section13Content": "Language provides symbols and structures for communicating and organizing ideas. Words can make categories and relationships easier to manipulate, while grammar helps express complex propositions. Thought is not limited to language: infants, animals, and adults performing spatial tasks demonstrate nonverbal cognition. Languages differ in how they habitually encode certain distinctions, which may influence attention or memory in particular tasks without rigidly determining what speakers can think. Researchers examine these questions with cross-language comparisons and carefully matched tasks. Strong claims require distinguishing linguistic effects from cultural and educational differences.",
+  "section13Example": "A navigator can reason about the shape of a route using a mental map without silently describing every turn in words.",
+
+  "section14Title": "Metacognition and Cognitive Calibration",
+  "section14Content": "Metacognition involves monitoring and regulating one’s own thinking. People judge what they know, detect confusion, choose strategies, and decide when to seek help. Confidence can be poorly calibrated: familiar material may feel mastered even when it cannot be recalled independently. Calibration compares confidence with actual accuracy across tasks. Self-testing, explaining a solution, and checking errors provide better evidence than simply rereading. Metacognitive skill also includes recognizing when a problem exceeds current expertise. Accurate self-monitoring supports more efficient learning and safer decisions.",
+  "section14Example": "A student who predicts a high exam score after rereading notes may revise that judgment after attempting practice questions without looking at the answers.",
+
+  "section15Title": "Critical Thinking in Everyday Decisions",
+  "section15Content": "Critical thinking means evaluating claims through clear reasoning, relevant evidence, and openness to revision. It involves identifying assumptions, considering alternative explanations, checking the quality of sources, and distinguishing causal claims from associations. Confirmation bias can lead people to search for supportive evidence while dismissing contrary cases. A useful habit is to ask what observation would change one’s mind before collecting information. Critical thinking does not mean rejecting every claim or treating all viewpoints as equally supported; it means adjusting confidence to the strength of evidence. These skills matter in health, work, education, and digital media.",
+  "section15Example": "Before sharing a dramatic statistic online, a reader can inspect its original source, sample, comparison period, and whether the headline matches the reported finding.",
+
+  "quiz": [
+    {
+      "question": "What is a mental model primarily used for?",
+      "optionA": "Eliminating uncertainty entirely",
+      "optionB": "Representing relationships to predict how a system behaves",
+      "optionC": "Recording every sensory detail",
+      "optionD": "Replacing all observations",
+      "correctAnswer": "B",
+      "explanation": "Mental models support prediction by representing relevant system relationships."
+    },
+
+    {
+      "question": "Why is a robin often judged a more typical bird than a penguin?",
+      "optionA": "Penguins are not birds",
+      "optionB": "Robins are always larger",
+      "optionC": "Birds have strict visual definitions",
+      "optionD": "Robins resemble common category prototypes",
+      "correctAnswer": "D",
+      "explanation": "Typicality can reflect resemblance to a familiar prototype."
+    },
+
+    {
+      "question": "What is a script in cognitive psychology?",
+      "optionA": "An expectation about a familiar event sequence",
+      "optionB": "A written computer program only",
+      "optionC": "A measure of visual acuity",
+      "optionD": "An automatic spinal reflex",
+      "correctAnswer": "A",
+      "explanation": "Scripts organize anticipated steps in recurring situations."
+    },
+
+    {
+      "question": "Which statement about a valid deductive argument is correct?",
+      "optionA": "Its premises must be true",
+      "optionB": "Its conclusion must be popular",
+      "optionC": "If its premises are true, its conclusion must follow",
+      "optionD": "It always involves probability",
+      "correctAnswer": "C",
+      "explanation": "Validity concerns the logical relation between premises and conclusion."
+    },
+
+    {
+      "question": "Why can an inductive conclusion remain uncertain?",
+      "optionA": "It cannot use observations",
+      "optionB": "Unobserved cases may differ from the sample",
+      "optionC": "It must contain a contradiction",
+      "optionD": "It never supports predictions",
+      "correctAnswer": "B",
+      "explanation": "Induction extends beyond the observed cases and is therefore defeasible."
+    },
+
+    {
+      "question": "What makes an analogy useful for solving a new problem?",
+      "optionA": "Matching surface colors",
+      "optionB": "Using the same words",
+      "optionC": "Ignoring differences",
+      "optionD": "Preserving relevant relationships between cases",
+      "correctAnswer": "D",
+      "explanation": "Structural similarities support transfer more than superficial resemblance."
+    },
+
+    {
+      "question": "What is a heuristic?",
+      "optionA": "A practical shortcut that narrows a search or judgment",
+      "optionB": "A guaranteed exhaustive algorithm",
+      "optionC": "A memory disorder",
+      "optionD": "A type of brain cell",
+      "correctAnswer": "A",
+      "explanation": "Heuristics reduce effort but do not guarantee correct results."
+    },
+
+    {
+      "question": "Which example illustrates functional fixedness?",
+      "optionA": "Using a map to plan a route",
+      "optionB": "Comparing two prices",
+      "optionC": "Failing to use a book as a doorstop because it is seen only as reading material",
+      "optionD": "Revising a plan after new evidence",
+      "correctAnswer": "C",
+      "explanation": "Functional fixedness restricts an object to its familiar use."
+    },
+
+    {
+      "question": "Which bias makes vivid recent examples seem unusually common?",
+      "optionA": "Anchoring",
+      "optionB": "Availability",
+      "optionC": "Loss aversion",
+      "optionD": "Hindsight only",
+      "correctAnswer": "B",
+      "explanation": "Ease of recall can distort perceived frequency."
+    },
+
+    {
+      "question": "Why are base rates important when interpreting a positive test?",
+      "optionA": "They change the test’s physical mechanism",
+      "optionB": "They eliminate all false positives",
+      "optionC": "They prove a diagnosis",
+      "optionD": "They affect the probability of the condition given the result",
+      "correctAnswer": "D",
+      "explanation": "The prevalence of a condition matters when interpreting test results."
+    },
+
+    {
+      "question": "Which choice framing may alter decisions despite equivalent outcomes?",
+      "optionA": "Describing a treatment as 90% survival versus 10% mortality",
+      "optionB": "Changing only the font size slightly",
+      "optionC": "Listing the same probability twice",
+      "optionD": "Showing identical labels in the same order",
+      "correctAnswer": "A",
+      "explanation": "Gain and loss framing can influence evaluation of equivalent outcomes."
+    },
+
+    {
+      "question": "Which claim about language and thought is most defensible?",
+      "optionA": "Thinking is impossible without words",
+      "optionB": "Language fully determines all beliefs",
+      "optionC": "Language can influence some cognitive habits without dictating all thought",
+      "optionD": "All languages produce identical judgments in every task",
+      "correctAnswer": "C",
+      "explanation": "Language can shape attention or categorization without rigidly controlling cognition."
+    },
+
+    {
+      "question": "What is metacognitive calibration?",
+      "optionA": "Learning vocabulary by repetition",
+      "optionB": "Comparing confidence judgments with actual accuracy",
+      "optionC": "Estimating another person’s height",
+      "optionD": "Ignoring errors after a test",
+      "correctAnswer": "B",
+      "explanation": "Calibration measures how well confidence tracks performance."
+    },
+
+    {
+      "question": "What is a useful response to confirmation bias?",
+      "optionA": "Seek only supportive examples",
+      "optionB": "Avoid specifying assumptions",
+      "optionC": "Treat all sources as equally reliable",
+      "optionD": "Deliberately examine evidence that could challenge the claim",
+      "correctAnswer": "D",
+      "explanation": "Considering disconfirming evidence reduces one-sided evaluation."
+    },
+
+    {
+      "question": "Which practice best reflects critical thinking?",
+      "optionA": "Checking a statistic’s source, context, and limitations",
+      "optionB": "Accepting a claim because it sounds scientific",
+      "optionC": "Rejecting every unfamiliar idea",
+      "optionD": "Relying only on personal anecdotes",
+      "correctAnswer": "A",
+      "explanation": "Critical thinking evaluates evidence and adjusts conclusions accordingly."
+    }
+  ]
+}
