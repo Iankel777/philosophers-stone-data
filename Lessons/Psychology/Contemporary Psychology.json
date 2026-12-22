@@ -1,0 +1,221 @@
+{
+  "lessonId": "psych_020",
+  "lessonNumber": 20,
+  "lessonTitle": "Contemporary Psychology",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Examine modern psychological research, replication, open science, neuroscience, computational models, AI, global evidence, and ethical innovation.",
+  "lessonImage": "",
+
+  "section1Title": "Psychology as an Evolving Science",
+  "section1Content": "Contemporary psychology is not one unified theory of human behavior. It is a collection of research traditions that study mental processes, development, relationships, and behavior using different kinds of evidence. Progress comes from refining questions, improving measurements, testing predictions, and revising explanations that fail. New technologies expand what researchers can observe, but they do not eliminate uncertainty. Understanding the field today means distinguishing established findings from promising hypotheses and popular claims.",
+  "section1Example": "A researcher finds that an intervention helps in one university sample, then tests whether the result holds in workplaces and different age groups before recommending broad adoption.",
+
+  "section2Title": "The Replication Challenge",
+  "section2Content": "Replication asks whether a finding can be obtained again under sufficiently similar conditions. Some influential psychological results have not replicated reliably, prompting closer attention to statistical power, publication bias, flexible analyses, and contextual variation. Failure to replicate does not always mean fraud or that an entire field is invalid. Researchers investigate whether effects are smaller than reported, dependent on circumstances, or absent. Repeated independent evidence is more persuasive than one striking experiment.",
+  "section2Example": "A laboratory reports that a brief cue changes generosity; independent teams repeat the protocol with larger samples to estimate whether the effect is dependable.",
+
+  "section3Title": "Open Science and Preregistration",
+  "section3Content": "Open science practices aim to make research easier to scrutinize and reproduce. Preregistration records key hypotheses and analysis plans before results are known, reducing the temptation to present exploratory discoveries as predictions. Sharing data, materials, and code can support verification when privacy and consent permit. These tools improve transparency but do not automatically make a weak design strong. Exploratory research remains valuable when clearly labeled.",
+  "section3Example": "Before collecting responses, a team records its planned outcome measure and exclusion rules, then reports unexpected patterns as exploratory findings.",
+
+  "section4Title": "Statistical Power and Effect Sizes",
+  "section4Content": "A statistically significant result does not automatically indicate a large or useful effect. Effect sizes describe the magnitude of an association or difference, while confidence intervals communicate uncertainty. Statistical power depends on sample size, measurement quality, design, and the true effect. Underpowered studies may miss meaningful effects and produce unstable estimates when they do find one. Decisions should consider practical importance as well as statistical thresholds.",
+  "section4Example": "A study of a study-skills program reports a small improvement with a narrow confidence interval; schools must decide whether the gain justifies the cost.",
+
+  "section5Title": "Big Data and Digital Behavioral Traces",
+  "section5Content": "Phones, wearable devices, and online platforms can generate large records of activity. These data reveal patterns at scales difficult to study with occasional questionnaires, but they are not direct windows into thoughts or motives. Platform algorithms, missing data, and selective participation can distort conclusions. Large samples do not fix biased measurement, and privacy risks increase when detailed records can be linked to individuals.",
+  "section5Example": "A phone-based study associates late-night screen use with poorer sleep, but researchers must consider work schedules and whether phone use is a cause or consequence.",
+
+  "section6Title": "Ecological Momentary Assessment",
+  "section6Content": "Ecological momentary assessment collects brief reports of experience in daily life, often several times a day. It reduces reliance on distant recollection and helps researchers examine how mood, context, and behavior change over time. However, repeated prompts can burden participants and may alter the behavior being measured. Researchers must balance frequency, reliability, consent, and data security.",
+  "section6Example": "Participants receive short prompts about stress during a workweek, allowing researchers to compare stressful moments with later sleep reports.",
+
+  "section7Title": "Neuroimaging and Its Interpretive Limits",
+  "section7Content": "Functional MRI, EEG, and related methods provide different measures of brain activity. They can help connect psychological tasks to neural systems, but a colored brain map is not a direct picture of a thought. Reverse inference, motion artifacts, analytic flexibility, and small samples can mislead. Brain findings become stronger when combined with behavior, theory, and replication. Neural explanations complement rather than replace social and psychological levels of analysis.",
+  "section7Example": "An fMRI study observes activity during a decision task, but cannot conclude that a participant felt a particular emotion solely because one region was active.",
+
+  "section8Title": "Computational Models of Cognition",
+  "section8Content": "Computational psychology formalizes explanations as models that generate predictions. Models may represent learning, memory, perception, or decisions using mathematical rules. Their value lies in whether they explain data and predict new observations, not in sounding similar to computer software. Different models can fit the same dataset, so researchers compare alternatives and test them on new tasks.",
+  "section8Example": "A reinforcement-learning model predicts how quickly people change choices after rewards; a second experiment tests its predictions under different probabilities.",
+
+  "section9Title": "Artificial Intelligence and Psychological Research",
+  "section9Content": "AI systems can assist with coding text, modeling behavior, and designing research tools, but their outputs can contain bias, errors, and fabricated details. Language models that imitate human responses are not interchangeable with representative human participants. Researchers must validate AI-assisted measurements against human judgments and document how tools were used. Questions about human cognition and machine behavior overlap, yet similarities in output do not prove identical internal processes.",
+  "section9Example": "A team uses an AI tool to classify interview themes, then compares its labels with trained human coders and checks disagreements rather than accepting the labels automatically.",
+
+  "section10Title": "Cross-Cultural and Global Psychology",
+  "section10Content": "Psychological evidence has often relied on narrow populations. Contemporary global research asks which findings generalize and which depend on language, institutions, history, or local practices. Strong partnerships involve researchers and communities in framing questions, adapting measures, and interpreting results. Simply adding more countries to a survey does not ensure that a concept means the same thing everywhere.",
+  "section10Example": "A study of trust works with local researchers to adapt scenarios and test whether its questionnaire measures comparable ideas across settings.",
+
+  "section11Title": "Development Across the Entire Lifespan",
+  "section11Content": "Modern developmental research follows change beyond childhood, examining adolescence, adulthood, and aging as periods of adaptation. Longitudinal data can distinguish within-person change from differences between generations, although attrition and historical events complicate interpretation. Development is shaped by opportunity, relationships, health, and environment as well as maturation. Researchers avoid treating average age trends as inevitable paths for individuals.",
+  "section11Example": "A cohort study tracks problem-solving over decades and considers education and health when interpreting changes rather than attributing every difference to age alone.",
+
+  "section12Title": "Precision and Personalized Interventions",
+  "section12Content": "Personalized psychology aims to match support to individual needs using symptoms, preferences, context, and sometimes repeated measurements. Prediction models may identify who is more likely to benefit from a particular intervention, but reliable matching requires rigorous validation. Small subgroups can produce unstable results, and sensitive data create ethical risks. Personalization should support shared decisions, not replace them with opaque scores.",
+  "section12Example": "A clinic tests whether initial symptom patterns predict response to two therapies, then checks the model in an independent patient group before using it.",
+
+  "section13Title": "Prevention and Population-Level Interventions",
+  "section13Content": "Psychology increasingly examines how institutions and public policies shape mental health, learning, and behavior. Prevention can target environments such as schools, workplaces, and neighborhoods rather than only individuals already in difficulty. Evaluations should measure benefits, costs, unintended harms, and distribution across groups. A promising pilot is not proof that an intervention will work at scale.",
+  "section13Example": "A city evaluates whether safer public spaces improve community participation and wellbeing, comparing neighborhoods while accounting for other changes.",
+
+  "section14Title": "Ethics, Privacy, and Responsible Innovation",
+  "section14Content": "Contemporary research faces challenges involving consent, surveillance, automated decisions, vulnerable populations, and commercial use of behavioral data. Ethical review should consider whether participants understand collection practices and can withdraw when feasible. Anonymization can fail when detailed datasets are linked, so security and data minimization matter. Researchers also need to communicate uncertainty without exaggerating findings for publicity.",
+  "section14Example": "A wearable study collects only the signals needed for its question, limits access, explains retention periods, and avoids publishing identifiable movement histories.",
+
+  "section15Title": "Evaluating Claims and the Future of Psychology",
+  "section15Content": "A scientifically literate reader asks whether a claim rests on a plausible design, valid measurement, adequate comparison, replication, and transparent reporting. Popular terms such as brain-based, evidence-backed, or AI-powered do not establish quality by themselves. Future progress will likely depend on stronger collaboration across disciplines, more diverse samples, and better integration of behavior with biological and social evidence. The central skill is disciplined curiosity rather than certainty.",
+  "section15Example": "When an app promises to improve memory by 40 percent, a careful reader checks what outcome was measured, against which comparison, for how long, and in whom.",
+
+  "quiz": [
+    {
+      "question": "What best characterizes contemporary psychology?",
+      "optionA": "One theory explains everything",
+      "optionB": "Multiple research approaches revised through evidence",
+      "optionC": "Only brain scanning",
+      "optionD": "A collection of untestable opinions",
+      "correctAnswer": "B",
+      "explanation": "The field advances through diverse methods and critical testing."
+    },
+
+    {
+      "question": "What does replication primarily test?",
+      "optionA": "Whether a result can be reproduced under comparable conditions",
+      "optionB": "Whether a result is popular",
+      "optionC": "Whether a study is expensive",
+      "optionD": "Whether an author is famous",
+      "correctAnswer": "A",
+      "explanation": "Replication assesses the dependability of findings."
+    },
+
+    {
+      "question": "What is preregistration intended to improve?",
+      "optionA": "Participant intelligence",
+      "optionB": "The speed of every experiment",
+      "optionC": "Transparency about planned hypotheses and analyses",
+      "optionD": "The size of all effects",
+      "correctAnswer": "C",
+      "explanation": "Plans recorded in advance help distinguish prediction from exploration."
+    },
+
+    {
+      "question": "Why report effect sizes alongside p-values?",
+      "optionA": "They eliminate all bias",
+      "optionB": "They prove causation",
+      "optionC": "They replace study design",
+      "optionD": "They show the magnitude of a finding",
+      "correctAnswer": "D",
+      "explanation": "Magnitude matters for practical interpretation."
+    },
+
+    {
+      "question": "What is a major limitation of large digital datasets?",
+      "optionA": "They never include behavior",
+      "optionB": "Large size cannot correct biased measurement",
+      "optionC": "They are always anonymous",
+      "optionD": "They automatically reveal motives",
+      "correctAnswer": "B",
+      "explanation": "More observations do not remove systematic bias."
+    },
+
+    {
+      "question": "What is a benefit of ecological momentary assessment?",
+      "optionA": "Capturing experiences close to when they occur",
+      "optionB": "Eliminating participant burden",
+      "optionC": "Guaranteeing causal inference",
+      "optionD": "Avoiding all privacy issues",
+      "correctAnswer": "A",
+      "explanation": "Frequent in-context reports can reduce long recall periods."
+    },
+
+    {
+      "question": "Why is reverse inference in neuroimaging risky?",
+      "optionA": "Brain activity cannot be measured",
+      "optionB": "EEG and fMRI are identical",
+      "optionC": "A brain region may participate in multiple processes",
+      "optionD": "Every scan proves a diagnosis",
+      "correctAnswer": "C",
+      "explanation": "Activation alone rarely identifies a unique mental state."
+    },
+
+    {
+      "question": "What makes a computational model scientifically useful?",
+      "optionA": "Its complexity alone",
+      "optionB": "Its similarity to a video game",
+      "optionC": "Its use of advanced terminology",
+      "optionD": "Its ability to generate testable predictions",
+      "correctAnswer": "D",
+      "explanation": "Models are evaluated through explanatory and predictive performance."
+    },
+
+    {
+      "question": "Why should AI-generated research labels be validated?",
+      "optionA": "AI cannot process text",
+      "optionB": "AI outputs can be biased or inaccurate",
+      "optionC": "Human judgment is always perfect",
+      "optionD": "Validation is only needed for images",
+      "correctAnswer": "B",
+      "explanation": "Independent checks are needed before relying on automated coding."
+    },
+
+    {
+      "question": "What is essential in cross-cultural comparison?",
+      "optionA": "Testing whether measures carry comparable meanings",
+      "optionB": "Assuming all translations are equivalent",
+      "optionC": "Treating countries as uniform",
+      "optionD": "Ignoring local researchers",
+      "correctAnswer": "A",
+      "explanation": "Measurement equivalence and contextual understanding matter."
+    },
+
+    {
+      "question": "What complicates interpretation of longitudinal studies?",
+      "optionA": "They never measure change",
+      "optionB": "They contain no historical context",
+      "optionC": "Participant dropout and cohort effects",
+      "optionD": "They cannot involve adults",
+      "correctAnswer": "C",
+      "explanation": "Attrition and historical differences can distort trajectories."
+    },
+
+    {
+      "question": "What must happen before using a personalized treatment prediction model broadly?",
+      "optionA": "It must have many variables",
+      "optionB": "It must be proprietary",
+      "optionC": "It must replace clinicians",
+      "optionD": "It must be validated on independent populations",
+      "correctAnswer": "D",
+      "explanation": "Out-of-sample testing is crucial for reliable predictions."
+    },
+
+    {
+      "question": "What is a population-level psychological intervention?",
+      "optionA": "Only individual counseling",
+      "optionB": "Changing environments or policies that affect many people",
+      "optionC": "Only a laboratory questionnaire",
+      "optionD": "A personal diary",
+      "correctAnswer": "B",
+      "explanation": "Population approaches target shared conditions."
+    },
+
+    {
+      "question": "Which practice strengthens research privacy?",
+      "optionA": "Collecting only necessary data and restricting access",
+      "optionB": "Publishing detailed individual traces",
+      "optionC": "Keeping all data indefinitely",
+      "optionD": "Assuming names removed means no reidentification risk",
+      "correctAnswer": "A",
+      "explanation": "Data minimization and security reduce exposure."
+    },
+
+    {
+      "question": "How should a reader evaluate a dramatic psychology claim?",
+      "optionA": "Trust the headline",
+      "optionB": "Look only at the author’s title",
+      "optionC": "Examine measures, comparisons, uncertainty, and replication",
+      "optionD": "Assume newer is always better",
+      "correctAnswer": "C",
+      "explanation": "Quality depends on evidence and design rather than marketing language."
+    }
+  ]
+}
