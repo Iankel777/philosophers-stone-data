@@ -1,0 +1,222 @@
+{
+  "lessonId": "psych_011",
+  "lessonNumber": 11,
+  "lessonTitle": "Developmental Psychology",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Examine how physical, cognitive, emotional, and social capacities develop from prenatal life through older adulthood, and how researchers study individual and contextual differences.",
+
+  "lessonImage": "",
+
+  "section1Title": "Development as Change and Continuity",
+  "section1Content": "Developmental psychology studies how people change and remain similar across the lifespan. Development includes biological growth, thinking, language, emotional regulation, identity, and social relationships. Researchers distinguish age-related trends from individual trajectories because two people of the same age may have different experiences and capacities. Change can be gradual, as with vocabulary growth, or appear more reorganized, as when a child begins to coordinate several ideas in a new way. Development is not always improvement: some capacities decline, while others become more specialized. Explanations must consider maturation, experience, historical conditions, and the opportunities available to the person.",
+  "section1Example": "Two children may begin speaking in sentences at different ages while both follow healthy developmental pathways.",
+
+  "section2Title": "Studying Development Over Time",
+  "section2Content": "Longitudinal studies repeatedly assess the same people, revealing within-person trajectories but risking attrition and practice effects. Cross-sectional studies compare age groups at one time and are efficient, yet age differences may reflect different historical experiences rather than aging itself. Sequential designs combine cohorts and repeated measurements to help separate these influences. Researchers also use naturalistic observation, experiments, interviews, and developmental assessments. Ethical constraints are especially important with children and dependent participants. Reliable developmental conclusions require appropriate measures for each age and careful interpretation of missing data.",
+  "section2Example": "Comparing people aged 20 and 70 today cannot by itself establish how a particular 20-year-old will perform at 70, because the groups grew up in different conditions.",
+
+  "section3Title": "Genes, Environments, and Developmental Pathways",
+  "section3Content": "Genes influence the construction and functioning of the body and nervous system, but developmental outcomes emerge through interactions with environments. Nutrition, family relationships, schooling, illness, stress, and social institutions can alter opportunities and trajectories. Gene-environment correlation occurs when inherited tendencies influence the experiences a person encounters. Sensitive periods describe intervals when particular experiences have especially strong effects; they do not imply that later learning is impossible. Development is probabilistic rather than a fixed genetic script. Researchers must distinguish biological influences from social inequalities when explaining group differences.",
+  "section3Example": "Early hearing access is important for spoken-language development, while later intervention and learning can still produce meaningful gains.",
+
+  "section4Title": "Prenatal Development and Early Risk",
+  "section4Content": "Prenatal development proceeds through coordinated processes of cell division, differentiation, organ formation, and growth. Maternal health, nutrition, infections, and exposure to harmful substances can influence outcomes, with effects depending on dose and developmental timing. The placenta supports exchange between maternal and fetal systems but does not block every harmful exposure. Many prenatal differences have multiple causes, and a risk factor does not guarantee a particular outcome. Researchers often rely on observational evidence because deliberately exposing pregnancies to suspected hazards would be unethical. Scientific communication should avoid blaming families for outcomes shaped by complex conditions.",
+  "section4Example": "Exposure to a harmful substance during organ formation may have different consequences from exposure much later in pregnancy.",
+
+  "section5Title": "Infancy: Perception and Early Learning",
+  "section5Content": "Infants enter the world with developing sensory capacities and learn rapidly from regularities in their surroundings. Researchers use looking-time, habituation, eye-tracking, and physiological measures because infants cannot explain their thoughts verbally. Early perception supports recognition of caregivers, speech sounds, and meaningful patterns. Motor development changes what infants can explore, which in turn creates new learning opportunities. Infants vary in temperament and responsiveness, and laboratory findings should not be treated as exact milestones for every child. A longer look at an event may indicate surprise or interest, but it is not a direct verbal report of understanding.",
+  "section5Example": "An infant may look longer at an unexpected object movement, giving researchers evidence about expectations while leaving the precise mental explanation open.",
+
+  "section6Title": "Attachment and Early Relationships",
+  "section6Content": "Attachment concerns the organization of close relationships that help children seek comfort and security. Sensitive, consistent caregiving can support secure expectations, but attachment patterns are not simple labels for a parent’s love or a child’s destiny. The Strange Situation procedure examines behavior during brief separations and reunions in a controlled setting. Its interpretation depends on age, culture, and context. Children can form meaningful attachments with multiple caregivers, and later relationships remain open to change. Family stress and available support influence caregiving opportunities, so individual behavior should not be separated from social circumstances.",
+  "section6Example": "A toddler may explore a new room more confidently when a familiar caregiver is available as a source of reassurance.",
+
+  "section7Title": "Motor Growth and Exploration",
+  "section7Content": "Motor development involves changes in strength, balance, coordination, perception, and opportunities to practice. Milestones such as reaching, sitting, crawling, and walking have broad typical ranges rather than one universal timetable. Movement and cognition influence each other: reaching lets infants examine objects, while walking expands the spaces and social situations they encounter. Culture and caregiving practices can affect which skills are practiced and when. Developmental assessment considers patterns over time and the child’s broader functioning, not one isolated milestone.",
+  "section7Example": "A child learning to walk may initially choose wide, stable paths and gradually adjust to uneven surfaces as balance and experience improve.",
+
+  "section8Title": "Language Development",
+  "section8Content": "Language development includes speech perception, word learning, grammar, and the social use of communication. Infants are sensitive to speech patterns before they produce words. Joint attention and responsive interaction can support learning by linking words with shared experiences. Vocabulary and grammar expand through a combination of biological capacities, exposure, and active pattern learning. Multilingual development should not be judged by treating each language as though it were the child’s only language. Individual differences are substantial, and concerns require assessment appropriate to linguistic background and developmental history.",
+  "section8Example": "A child who hears both Greek and English may know a concept in one language before using its equivalent word in the other.",
+
+  "section9Title": "Cognitive Development and Piaget",
+  "section9Content": "Jean Piaget described development as active construction of knowledge through interaction with the environment. His account proposed broad shifts in reasoning, including sensorimotor exploration, symbolic thought, concrete operations, and formal reasoning. The theory remains historically influential, but later research shows that abilities often emerge unevenly and depend on task design, knowledge, and support. Children may succeed earlier when instructions are familiar or memory demands are reduced. Stage labels are therefore useful as a historical framework, not rigid diagnostic categories. Contemporary research emphasizes domain-specific growth and continuous as well as qualitative changes.",
+  "section9Example": "A child may solve a conservation task more accurately when the question is presented naturally rather than repeated in a way that implies the first answer was wrong.",
+
+  "section10Title": "Social Learning and Vygotsky",
+  "section10Content": "Lev Vygotsky emphasized the role of social interaction and cultural tools in cognitive development. The zone of proximal development describes tasks a learner cannot yet complete independently but can accomplish with appropriate assistance. Scaffolding provides temporary support that is gradually reduced as competence increases. Language, shared activities, and teaching practices help organize thinking. The amount and kind of support needed depend on the learner and task; more help is not always better. This perspective highlights learning as participation in meaningful social practices rather than an isolated individual process.",
+  "section10Example": "An adult may initially guide a child through each step of a puzzle, then offer only a hint once the child can plan most steps independently.",
+
+  "section11Title": "Emotional Regulation and Temperament",
+  "section11Content": "Temperament describes relatively early-emerging differences in reactivity and self-regulation. Some children approach unfamiliar situations readily, while others need more time to adjust. Temperament is not a permanent personality verdict; supportive environments and developing skills influence how tendencies are expressed. Emotional regulation grows through maturation, language, modeling, and co-regulation with caregivers. Expectations should be matched to developmental capacities rather than demanding adult control from young children. The fit between a child’s characteristics and environmental demands can be as important as either factor alone.",
+  "section11Example": "A cautious child may participate more comfortably in a new activity after being allowed to observe first and join gradually.",
+
+  "section12Title": "Peer Relationships and Moral Development",
+  "section12Content": "As children grow, peers provide opportunities to negotiate rules, cooperate, resolve disagreements, and develop belonging. Moral development involves reasoning about fairness, harm, obligations, and intentions, alongside emotional responses and social practices. Historical stage theories, including Kohlberg’s, emphasize changes in moral reasoning, but reasoning in hypothetical dilemmas does not fully predict actual behavior. Family, culture, school climate, and group norms influence how moral ideas are practiced. Development includes learning to consider multiple perspectives while recognizing that people may disagree about competing values.",
+  "section12Example": "A child who first insists on equal turns may later recognize that fairness sometimes requires extra help for someone facing a disadvantage.",
+
+  "section13Title": "Adolescence: Identity and Autonomy",
+  "section13Content": "Adolescence brings changes in puberty, social roles, abstract thinking, and increasing independence. Identity development involves exploring and committing to values, relationships, interests, and possible futures. Peer relationships become especially salient, but adolescents are not uniformly impulsive or incapable of good judgment. Risk-taking varies by situation, reward, stress, and social context. Supportive opportunities for autonomy can help young people practice decisions while maintaining access to guidance. Developmental accounts should avoid treating adolescence as one universal crisis.",
+  "section13Example": "A teenager choosing subjects for further study may experiment with different interests while balancing personal goals and family expectations.",
+
+  "section14Title": "Adulthood: Relationships, Work, and Adaptation",
+  "section14Content": "Adult development includes changing responsibilities, relationships, health, and goals rather than a period of psychological stasis. Early and middle adulthood can involve forming partnerships, raising children, developing expertise, changing careers, or choosing other meaningful paths. Life events do not follow one required sequence, and cultural and economic conditions shape opportunities. Adults may become more selective about commitments and revise priorities as circumstances change. Research distinguishes age effects from the influence of cohort and life events. Adaptation often depends on resources, social support, and flexibility rather than age alone.",
+  "section14Example": "Someone returning to education at 45 may bring strong planning skills and experience while adjusting to unfamiliar digital learning tools.",
+
+  "section15Title": "Later Life and Successful Aging",
+  "section15Content": "Later adulthood involves diverse patterns of physical, cognitive, and social change. Some abilities, such as rapid processing under time pressure, may decline on average, while knowledge and practiced expertise can remain substantial. Social networks may become more selective, and priorities can shift toward emotionally meaningful relationships. Chronic illness, accessibility, discrimination, and economic security strongly influence opportunities for participation. Normal aging should not be confused with neurodegenerative disease. Healthy development in later life is not defined by avoiding every loss but by maintaining agency, connection, and meaningful activity where possible.",
+  "section15Example": "An older adult may reduce the number of social commitments while investing more deeply in a few valued relationships and community roles.",
+
+  "quiz": [
+    {
+      "question": "What is the central concern of developmental psychology?",
+      "optionA": "Only childhood disorders",
+      "optionB": "Changes and continuities across the lifespan",
+      "optionC": "Only genetic inheritance",
+      "optionD": "Only school achievement",
+      "correctAnswer": "B",
+      "explanation": "Developmental psychology examines multiple domains of change from early life through old age."
+    },
+
+    {
+      "question": "What is a limitation of cross-sectional age comparisons?",
+      "optionA": "They require every person to be followed for decades",
+      "optionB": "They cannot measure behavior",
+      "optionC": "They always eliminate selection bias",
+      "optionD": "Age differences may be mixed with cohort differences",
+      "correctAnswer": "D",
+      "explanation": "Different age groups also differ in historical experience."
+    },
+
+    {
+      "question": "What does a sensitive period imply?",
+      "optionA": "Some experiences have especially strong effects during particular intervals",
+      "optionB": "Learning becomes impossible afterward",
+      "optionC": "Genes are irrelevant",
+      "optionD": "All children develop identically",
+      "correctAnswer": "A",
+      "explanation": "Sensitivity varies with timing, but later change remains possible."
+    },
+
+    {
+      "question": "Why are prenatal exposure effects difficult to establish experimentally?",
+      "optionA": "Development cannot be measured",
+      "optionB": "All exposures are harmless",
+      "optionC": "Deliberately assigning suspected hazards would be unethical",
+      "optionD": "No observational studies exist",
+      "correctAnswer": "C",
+      "explanation": "Ethical constraints often require observational designs."
+    },
+
+    {
+      "question": "What can longer looking time in an infant study suggest?",
+      "optionA": "A complete verbal explanation",
+      "optionB": "Differential attention or expectation",
+      "optionC": "A confirmed adult-like concept",
+      "optionD": "A fixed personality type",
+      "correctAnswer": "B",
+      "explanation": "Looking time is an indirect indicator that requires cautious interpretation."
+    },
+
+    {
+      "question": "Which statement about attachment is most accurate?",
+      "optionA": "Children can attach to only one caregiver",
+      "optionB": "Attachment classifications never change",
+      "optionC": "Attachment measures parental love directly",
+      "optionD": "Children may form significant relationships with multiple caregivers",
+      "correctAnswer": "D",
+      "explanation": "Attachment relationships are multiple and shaped by context."
+    },
+
+    {
+      "question": "Why can motor development influence cognition?",
+      "optionA": "New movement skills create opportunities to explore and learn",
+      "optionB": "Motor skills have no environmental effects",
+      "optionC": "Walking automatically causes advanced mathematics",
+      "optionD": "All milestones occur on one exact date",
+      "correctAnswer": "A",
+      "explanation": "Movement changes access to objects and experiences."
+    },
+
+    {
+      "question": "What is important when evaluating multilingual language development?",
+      "optionA": "Assess only the language used at school",
+      "optionB": "Assume every language develops at identical speed",
+      "optionC": "Consider abilities and exposure across the child’s languages",
+      "optionD": "Treat mixing languages as proof of disorder",
+      "correctAnswer": "C",
+      "explanation": "Assessment should reflect the child’s linguistic background."
+    },
+
+    {
+      "question": "What is a major limitation of rigid Piagetian stage interpretations?",
+      "optionA": "They include too much cultural information",
+      "optionB": "Performance can vary with task design and domain",
+      "optionC": "They deny that children learn",
+      "optionD": "They apply only to adults",
+      "correctAnswer": "B",
+      "explanation": "Developmental abilities often emerge unevenly and depend on context."
+    },
+
+    {
+      "question": "What does scaffolding involve?",
+      "optionA": "Doing every task permanently for the learner",
+      "optionB": "Providing unrelated rewards",
+      "optionC": "Preventing all mistakes",
+      "optionD": "Giving adjustable support and gradually withdrawing it",
+      "correctAnswer": "D",
+      "explanation": "Scaffolding supports performance until greater independence is possible."
+    },
+
+    {
+      "question": "Which approach reflects a good fit between temperament and environment?",
+      "optionA": "Allowing a cautious child time to observe a new activity",
+      "optionB": "Forcing every child to react identically",
+      "optionC": "Treating shyness as permanent failure",
+      "optionD": "Ignoring developmental differences",
+      "correctAnswer": "A",
+      "explanation": "Supportive conditions can accommodate individual differences."
+    },
+
+    {
+      "question": "Why is moral reasoning alone an incomplete measure of moral behavior?",
+      "optionA": "Moral reasoning cannot be studied",
+      "optionB": "Peer groups never matter",
+      "optionC": "Actual action also depends on emotion, norms, and context",
+      "optionD": "Children never consider fairness",
+      "correctAnswer": "C",
+      "explanation": "Knowing a moral principle does not guarantee acting on it."
+    },
+
+    {
+      "question": "Which statement about adolescence is best supported?",
+      "optionA": "All adolescents are reckless",
+      "optionB": "Decision-making varies with context and support",
+      "optionC": "Identity is fixed before puberty",
+      "optionD": "Peers have no influence",
+      "correctAnswer": "B",
+      "explanation": "Adolescent behavior is diverse and context-sensitive."
+    },
+
+    {
+      "question": "Which statement about adult development is accurate?",
+      "optionA": "All adults follow one required life sequence",
+      "optionB": "Psychological change stops after adolescence",
+      "optionC": "Career changes are impossible after 40",
+      "optionD": "Adults continue adapting as roles and circumstances change",
+      "correctAnswer": "D",
+      "explanation": "Adult development is ongoing and shaped by opportunities and events."
+    },
+
+    {
+      "question": "Which is an appropriate view of later adulthood?",
+      "optionA": "Aging trajectories vary, and meaningful adaptation remains possible",
+      "optionB": "All memory abilities disappear",
+      "optionC": "Every older adult develops dementia",
+      "optionD": "Social participation necessarily ends",
+      "correctAnswer": "A",
+      "explanation": "Later life includes diverse strengths, changes, and opportunities."
+    }
+  ]
+}
