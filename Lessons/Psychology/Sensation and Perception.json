@@ -1,0 +1,222 @@
+{
+  "lessonId": "psych_004",
+  "lessonNumber": 4,
+  "lessonTitle": "Sensation and Perception",
+  "lessonType": "Theory",
+  "lessonSubject": "Psychology",
+  "lessonDescription": "Explore how sensory systems detect physical signals and how the brain organizes them into meaningful experiences, including vision, hearing, touch, attention, illusions, and perceptual learning.",
+
+  "lessonImage": "",
+
+  "section1Title": "Sensation and Perception as Distinct Processes",
+  "section1Content": "Sensation begins when specialized receptors respond to energy or chemicals in the environment or body. Perception organizes and interprets the resulting information into experienced objects, events, and bodily states. The distinction is useful but not a strict sequence: expectations can affect early processing, and sensory signals constrain what can be perceived. The same physical input may yield different experiences depending on context, prior knowledge, and competing stimuli. Researchers study sensation through thresholds and physiological responses, while perception is examined through identification, discrimination, and judgments. A successful explanation considers both the signal reaching the observer and the processing that gives it meaning.",
+  "section1Example": "Two identical gray squares can appear different in brightness when placed against different backgrounds, even though the light reflected from each square is unchanged.",
+
+  "section2Title": "Psychophysics and Sensory Thresholds",
+  "section2Content": "Psychophysics relates measurable stimulus properties to reported experiences. An absolute threshold is commonly defined as an intensity detected on a specified proportion of trials, often 50%, rather than a magical boundary between sensing and not sensing. A difference threshold is the smallest change reliably discriminated under stated conditions. Weber’s law approximates how detectable differences scale with baseline intensity for some stimulus ranges; it does not hold universally. Experimental results depend on adaptation, fatigue, instructions, and random variation. Researchers therefore use repeated trials and defined response criteria instead of treating one report as a fixed measure of sensitivity.",
+  "section2Example": "A change of one gram may be noticeable when holding a very light object but difficult to detect when lifting a much heavier object.",
+
+  "section3Title": "Signal Detection and Decision Criteria",
+  "section3Content": "Detecting a weak signal involves uncertainty. Signal detection theory separates sensitivity to a stimulus from the decision criterion used to report its presence. A cautious observer may miss genuine signals but make few false alarms; a liberal observer may detect more signals while also reporting more false alarms. Outcomes can be classified as hits, misses, false alarms, and correct rejections. Motivation, expectations, and consequences can shift the criterion without changing sensory sensitivity. This distinction matters in settings where errors have different costs, such as medical screening or security monitoring.",
+  "section3Example": "A radiologist may adopt a more cautious reporting threshold when unnecessary follow-up tests carry substantial costs, even if image quality stays constant.",
+
+  "section4Title": "Visual Input: Light, Eye, and Retina",
+  "section4Content": "Vision starts when light enters the eye and is focused on the retina. The cornea and lens contribute to focusing; the pupil regulates the amount of incoming light. Rods are highly sensitive under dim illumination but support limited color discrimination. Cones function best in brighter conditions and support detailed color vision, with different cone types sensitive to overlapping wavelength ranges. Photoreceptors influence retinal circuits that process contrast and other features before information leaves through the optic nerve. The retina is an active processor, not merely a camera sensor. Optical limitations and retinal organization shape the information available to later visual systems.",
+  "section4Example": "At dusk, a faint star may be easier to notice slightly away from the center of gaze because rod density differs across the retina.",
+
+  "section5Title": "Color Vision and Color Constancy",
+  "section5Content": "Human color experience depends on the relative responses of cone types and subsequent neural comparisons. Trichromatic theory explains receptor-level coding, while opponent-process mechanisms help explain contrasts and afterimages. Neither theory alone describes every aspect of color experience. Perceived color also depends on illumination and surrounding surfaces. Color constancy is the tendency to experience an object as having a relatively stable color despite changes in the light falling on it. This useful stability can produce disagreements when an image offers ambiguous clues about illumination. Color-vision differences can arise from variation in photopigments or neural processing and should not be confused with seeing only black and white.",
+  "section5Example": "A white sheet of paper can still look white under warm indoor lighting, even though the wavelengths reaching the eye differ from those in daylight.",
+
+  "section6Title": "Depth, Distance, and Three-Dimensional Space",
+  "section6Content": "The retinal image is two-dimensional, yet perception usually provides an organized sense of distance and depth. Binocular disparity supplies a cue because the eyes receive slightly different views. Monocular cues include occlusion, linear perspective, relative size, texture gradients, and motion parallax. The usefulness of each cue depends on viewing conditions and assumptions about the scene. Familiar objects also provide learned size information. Depth judgments can be fooled when images deliberately combine inconsistent cues. No single cue determines distance in every circumstance; the visual system integrates several imperfect sources of information.",
+  "section6Example": "Parallel railway tracks appear to converge in the distance, providing a perspective cue even when the scene is viewed with one eye.",
+
+  "section7Title": "Gestalt Organization and Figure–Ground",
+  "section7Content": "Perception groups local elements into coherent patterns. Gestalt principles describe tendencies such as proximity, similarity, continuity, closure, and common movement. Nearby elements are often perceived together; incomplete contours may be experienced as complete shapes. Figure–ground organization separates a focal object from its surrounding field, but ambiguous images can reverse which region is perceived as foreground. These principles describe regularities rather than inviolable rules, and attention or prior experience can change the grouping. Understanding perceptual organization helps explain why a complex scene often appears structured rather than as disconnected patches of color.",
+  "section7Example": "In a dotted display, dots close together tend to form apparent rows or columns even when no lines connect them.",
+
+  "section8Title": "Object Recognition and Perceptual Constancy",
+  "section8Content": "Recognizing an object requires tolerating changes in viewpoint, lighting, distance, and partial obstruction. Size constancy helps objects appear relatively stable in size despite changes in their retinal image. Shape constancy supports recognition when an object rotates. Object recognition draws on edges, textures, parts, learned categories, and contextual information. Expectations can accelerate recognition but also produce mistakes when a familiar interpretation is wrong. Perceptual constancy is approximate: unusual conditions and illusions reveal its limits. Studying recognition clarifies how perception balances stability with responsiveness to new evidence.",
+  "section8Example": "An open door projects a different shape onto the retina than a closed one, yet people usually recognize the same rectangular door.",
+
+  "section9Title": "Hearing: From Vibration to Sound",
+  "section9Content": "Sound consists of pressure variations traveling through a medium. Frequency contributes strongly to perceived pitch, while amplitude contributes to loudness, though the relationship is not one-to-one. The outer and middle ear transmit vibration to the cochlea, where movement of the basilar membrane stimulates hair cells. Different cochlear locations respond preferentially to different frequencies, supporting tonotopic organization. Auditory pathways also process timing, intensity, and complex patterns. Hearing is affected by age, noise exposure, and the acoustic environment. The perceived loudness of a sound depends partly on its frequency and context, not just physical intensity.",
+  "section9Example": "A low bass note and a high whistle can have similar measured sound-pressure levels yet differ substantially in perceived loudness.",
+
+  "section10Title": "Auditory Localization and Speech in Noise",
+  "section10Content": "To locate sounds, the auditory system compares timing and intensity differences between the ears and uses frequency-dependent cues shaped by the outer ear. Reflections and reverberation complicate these estimates. Speech understanding requires separating a voice from competing sound sources, using acoustic detail together with linguistic expectations. The ability to follow one conversation in a noisy room is often called the cocktail-party effect, but attention does not eliminate all interference. Hearing loss or competing speech can make comprehension difficult even when a person can detect that a sound is present.",
+  "section10Example": "At a crowded café, turning toward a speaker can improve the available acoustic cues, while familiar words help resolve parts of speech masked by background noise.",
+
+  "section11Title": "Touch, Temperature, and Pain",
+  "section11Content": "Somatosensation includes touch, vibration, pressure, temperature, body position, and signals related to potential tissue damage. Different receptors and pathways are sensitive to different features. Pain is an experience shaped by nociceptive input, attention, expectations, and context; nociception and pain are not identical. The brain can modulate incoming signals, helping explain why pain intensity does not map perfectly onto injury severity. Proprioceptive information from muscles and joints supports movement without continuous visual monitoring. Sensory systems work together to maintain a useful sense of the body.",
+  "section11Example": "A person can touch the tip of their nose with eyes closed because proprioceptive information helps estimate limb position.",
+
+  "section12Title": "Smell, Taste, and Flavor",
+  "section12Content": "Olfaction detects airborne molecules through receptors in the nasal cavity, while taste receptors respond to substances dissolved in saliva. Common basic taste qualities include sweet, sour, salty, bitter, and umami. Flavor is a broader percept combining taste, retronasal smell, texture, temperature, and sometimes irritation. This integration explains why a blocked nose can make food seem bland without eliminating basic taste sensations. Odors can also evoke vivid associations because olfactory processing interacts with systems involved in emotion and memory. Individual differences and experience affect preferences and detection.",
+  "section12Example": "Pinching the nose while eating a flavored jellybean reduces many of the aroma cues that normally help identify its flavor.",
+
+  "section13Title": "Selective Attention and Inattentional Blindness",
+  "section13Content": "Sensory input exceeds what can be processed in detail at once. Selective attention prioritizes some information based on goals, salience, and expectations. When people concentrate on one demanding task, they may fail to notice an unexpected visible event, a phenomenon called inattentional blindness. Change blindness occurs when substantial scene changes go unnoticed, especially when motion or visual disruption masks the transition. These effects do not imply that observers are careless; they reveal limits in the allocation and comparison of perceptual information. Attention also changes detection and recognition performance, making it essential to distinguish sensory availability from what receives focused processing.",
+  "section13Example": "Someone carefully counting passes in a video may miss an unusual figure crossing the scene because the counting task directs attention elsewhere.",
+
+  "section14Title": "Multisensory Integration and Illusions",
+  "section14Content": "The brain combines vision, hearing, touch, and other signals to estimate what is happening. Signals that occur close together in space and time are more likely to be treated as originating from one event. Integration can improve reliability when individual senses are noisy, but conflicting cues can produce striking illusions. In the McGurk effect, visual information about a speaker’s mouth can alter the syllable a listener reports hearing. Illusions are valuable research tools because they reveal the assumptions and computations behind ordinary perception. They should not be treated as evidence that all perception is unreliable; most of the time these processes support effective interaction with the world.",
+  "section14Example": "A dubbed video with mismatched lip movements may change what syllable a viewer thinks they hear, even though the audio track is identical.",
+
+  "section15Title": "Perceptual Learning and Practical Applications",
+  "section15Content": "Perception improves with experience when people learn which features distinguish relevant patterns. Perceptual learning can sharpen discrimination in music, radiology, sports, and other domains, although gains may be specific to trained stimuli and tasks. Designers can use knowledge of contrast, grouping, attention, and sensory limitations to make interfaces and environments more usable. Accessible design avoids relying on color alone, provides readable contrast, and offers alternatives to sound-only alerts. Claims about training should be evaluated through controlled tests and meaningful transfer outcomes rather than improved scores on the practiced task alone. Perceptual science is useful when it predicts real performance under realistic conditions.",
+  "section15Example": "A dashboard should pair red and green status colors with text or symbols so that users with different color vision can interpret the same alert.",
+
+  "quiz": [
+    {
+      "question": "Which statement distinguishes perception from sensation?",
+      "optionA": "Perception only occurs during sleep",
+      "optionB": "Sensation is always conscious",
+      "optionC": "Perception organizes and interprets sensory information",
+      "optionD": "Sensation depends entirely on language",
+      "correctAnswer": "C",
+      "explanation": "Perception gives structure and meaning to incoming sensory signals."
+    },
+
+    {
+      "question": "In psychophysics, an absolute threshold is typically defined using what?",
+      "optionA": "A specified detection rate across trials",
+      "optionB": "The maximum stimulus a person can tolerate",
+      "optionC": "A single guaranteed detection",
+      "optionD": "The average age of participants",
+      "correctAnswer": "A",
+      "explanation": "Thresholds are operationally defined by performance at a chosen detection probability."
+    },
+
+    {
+      "question": "Which signal detection outcome is a false alarm?",
+      "optionA": "Reporting no signal when one exists",
+      "optionB": "Reporting a signal when none is present",
+      "optionC": "Correctly detecting a signal",
+      "optionD": "Correctly rejecting an absent signal",
+      "correctAnswer": "B",
+      "explanation": "A false alarm is a positive report on a signal-absent trial."
+    },
+
+    {
+      "question": "Which retinal receptors are particularly important in dim light?",
+      "optionA": "Cones only",
+      "optionB": "Ganglion cells only",
+      "optionC": "Optic nerve fibers",
+      "optionD": "Rods",
+      "correctAnswer": "D",
+      "explanation": "Rods are more sensitive under low illumination."
+    },
+
+    {
+      "question": "What helps explain seeing a white object as white under different lighting?",
+      "optionA": "Absolute threshold",
+      "optionB": "Motion parallax",
+      "optionC": "Color constancy",
+      "optionD": "Auditory masking",
+      "correctAnswer": "C",
+      "explanation": "Color constancy stabilizes perceived surface color across illuminants."
+    },
+
+    {
+      "question": "Which is a binocular depth cue?",
+      "optionA": "Retinal disparity",
+      "optionB": "Linear perspective",
+      "optionC": "Occlusion",
+      "optionD": "Texture gradient",
+      "correctAnswer": "A",
+      "explanation": "Retinal disparity uses the difference between the two eyes’ views."
+    },
+
+    {
+      "question": "Which Gestalt principle groups elements that are near each other?",
+      "optionA": "Closure",
+      "optionB": "Proximity",
+      "optionC": "Color constancy",
+      "optionD": "Habituation",
+      "correctAnswer": "B",
+      "explanation": "Proximity describes the tendency to group nearby elements."
+    },
+
+    {
+      "question": "What does size constancy allow?",
+      "optionA": "Objects to change physical size instantly",
+      "optionB": "Perfect distance judgments in darkness",
+      "optionC": "The retina to remain unchanged",
+      "optionD": "Relatively stable perceived size across viewing distances",
+      "correctAnswer": "D",
+      "explanation": "Perceived size can remain stable even as retinal image size changes."
+    },
+
+    {
+      "question": "Where are sound vibrations converted into neural signals by hair cells?",
+      "optionA": "Retina",
+      "optionB": "Thalamus only",
+      "optionC": "Cochlea",
+      "optionD": "Optic chiasm",
+      "correctAnswer": "C",
+      "explanation": "Cochlear hair cells transduce mechanical movement into neural signaling."
+    },
+
+    {
+      "question": "Which cue helps locate a sound source horizontally?",
+      "optionA": "Differences in arrival time between the ears",
+      "optionB": "The color of nearby objects",
+      "optionC": "Retinal disparity",
+      "optionD": "Taste intensity",
+      "correctAnswer": "A",
+      "explanation": "Interaural timing differences provide information about sound direction."
+    },
+
+    {
+      "question": "Which statement about pain is most accurate?",
+      "optionA": "Pain is identical to tissue damage",
+      "optionB": "Pain is shaped by sensory input and context",
+      "optionC": "Pain requires vision",
+      "optionD": "Pain cannot be modulated by the brain",
+      "correctAnswer": "B",
+      "explanation": "Pain is an experience influenced by nociceptive signals and central processing."
+    },
+
+    {
+      "question": "Why does food often taste bland with a blocked nose?",
+      "optionA": "The tongue stops working entirely",
+      "optionB": "Sound becomes less intense",
+      "optionC": "Vision suppresses taste",
+      "optionD": "Flavor normally includes retronasal smell",
+      "correctAnswer": "D",
+      "explanation": "Smell contributes substantially to flavor beyond basic taste."
+    },
+
+    {
+      "question": "What is inattentional blindness?",
+      "optionA": "Inability to see in dim light",
+      "optionB": "Loss of color vision",
+      "optionC": "Missing an unexpected event while focused on another task",
+      "optionD": "Difficulty locating a sound",
+      "correctAnswer": "C",
+      "explanation": "Attention to a task can prevent awareness of other visible events."
+    },
+
+    {
+      "question": "What does the McGurk effect demonstrate?",
+      "optionA": "Visual speech cues can alter perceived speech sounds",
+      "optionB": "Hearing is unrelated to vision",
+      "optionC": "Only taste influences speech",
+      "optionD": "All audiovisual cues are ignored",
+      "correctAnswer": "A",
+      "explanation": "Conflicting visual mouth movements can change auditory speech perception."
+    },
+
+    {
+      "question": "Which design choice supports accessibility for color-vision differences?",
+      "optionA": "Using only red and green to convey status",
+      "optionB": "Pairing colors with labels or symbols",
+      "optionC": "Removing all headings",
+      "optionD": "Using sound as the only warning",
+      "correctAnswer": "B",
+      "explanation": "Redundant labels and symbols reduce reliance on color discrimination."
+    }
+  ]
+}
