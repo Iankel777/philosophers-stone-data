@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_014",
+  "lessonNumber": 14,
+  "lessonTitle": "Thermodynamics",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Learn the first and second laws, thermodynamic processes, entropy, cycles, heat engines, refrigerators, and the limits on useful energy conversion.",
+  "lessonImage": "",
+
+  "section1Title": "Systems, Surroundings, and Boundaries",
+  "section1Content": "Thermodynamics examines energy transformations in macroscopic systems. A system is the selected matter or region; everything else is its surroundings. Closed systems exchange energy but not matter, open systems exchange both, and isolated systems exchange neither. Boundaries can move, and the choice of boundary determines which transfers count as heat, work, or matter flow. A gas in a sealed piston is approximately closed even while its moving piston transfers work.",
+  "section1Example": "A sealed pressure cooker can exchange heat with the stove but, while fully sealed, exchanges essentially no matter. A running turbine is an open system because steam enters and exits.",
+
+  "section2Title": "State Variables and Equations of State",
+  "section2Content": "Equilibrium states can be specified using properties such as pressure P, volume V, temperature T, and amount n. An equation of state relates these variables; for a dilute ideal gas, PV = nRT. Pressure and temperature are intensive, whereas volume and amount of gas are extensive. A state function depends only on the state, not on how it was reached. The ideal-gas equation becomes less accurate near condensation and at high pressures, where molecular size and attractions matter.",
+  "section2Example": "For 1.0 mol ideal gas at 300 K in 0.0249 m³, P = nRT/V ≈ (1 × 8.314 × 300)/0.0249 ≈ 100,000 Pa.",
+
+  "section3Title": "Thermodynamic Processes and Paths",
+  "section3Content": "A process changes a system from one state to another. Isothermal processes hold temperature constant; isobaric processes hold pressure constant; isochoric processes hold volume constant; and adiabatic processes have no heat transfer across the boundary. These labels describe constraints, not necessarily how quickly a process occurs. Quasistatic paths pass through states close enough to equilibrium to define pressure at each step. Rapid compression may not be quasistatic even when approximately adiabatic.",
+  "section3Example": "A rigid sealed tank heated by an electric element undergoes an approximately isochoric process: V stays fixed while P and T rise.",
+
+  "section4Title": "Pressure-Volume Work",
+  "section4Content": "When a gas expands against a movable boundary, it transfers energy by mechanical work. With work done by the gas defined positive, W = ∫P_ext dV; for quasistatic expansion, external pressure matches gas pressure and the work is the area under the P–V curve. Compression gives negative work by the gas. Work is path dependent: different pressure histories between the same endpoints can produce different values. This convention must be stated before applying the first law.",
+  "section4Example": "A piston expands by 0.020 m³ against constant external pressure 100 kPa: W = PΔV = 100,000 × 0.020 = 2,000 J done by the gas.",
+
+  "section5Title": "First Law of Thermodynamics",
+  "section5Content": "The first law expresses energy conservation. For a closed system with negligible bulk kinetic and potential energy changes, ΔU = Q − W when Q is heat entering the system and W is work done by the system. Heat and work are modes of transfer, while internal energy U is a state property. An object can warm because of compression even without heat entering it. Always establish the sign convention and system boundary before solving numerical problems.",
+  "section5Example": "If 500 J of heat enters a gas and it performs 200 J of work, ΔU = 500 − 200 = 300 J.",
+
+  "section6Title": "Heat Capacities at Constant Volume and Pressure",
+  "section6Content": "For gases, heating under fixed volume and fixed pressure generally requires different energy inputs. Molar heat capacities C_V and C_P satisfy ΔU = nC_VΔT for an ideal gas with approximately constant C_V; at constant pressure Q = nC_PΔT. Some energy supplied at constant pressure performs expansion work, so C_P exceeds C_V. For an ideal gas, C_P − C_V = R, known as Mayer’s relation. These capacities depend on molecular degrees of freedom and can vary with temperature.",
+  "section6Example": "For 2 mol of a monatomic ideal gas, C_V ≈ 3R/2. A 10 K temperature rise changes internal energy by approximately 2 × 1.5 × 8.314 × 10 = 249 J.",
+
+  "section7Title": "Isothermal Ideal-Gas Expansion",
+  "section7Content": "In an ideal gas, internal energy depends only on temperature. During an isothermal process ΔU = 0, so the first law gives Q = W. For a reversible isothermal expansion, W = nRT ln(V_f/V_i). The logarithm arises because pressure decreases inversely with volume. A reversible isothermal expansion requires sufficiently slow exchange with a heat reservoir; a fast expansion may not remain at constant temperature. The formula is not valid for arbitrary irreversible paths.",
+  "section7Example": "One mole of ideal gas expands reversibly at 300 K to twice its volume: W = 8.314 × 300 × ln 2 ≈ 1,729 J, with equal heat entering the gas.",
+
+  "section8Title": "Adiabatic Compression and Expansion",
+  "section8Content": "An adiabatic boundary transfers no heat, so Q = 0 and ΔU = −W for a closed system. Expansion can cool a gas as it performs work; compression can heat it as work is done on it. For a reversible adiabatic ideal-gas process with constant heat capacities, PV^γ = constant and TV^(γ−1) = constant, where γ = C_P/C_V. These relations require reversibility and appropriate ideal-gas assumptions, not merely absence of heat transfer.",
+  "section8Example": "A bicycle pump warms during rapid compression because mechanical work raises the air’s internal energy, even when little heat enters during the short stroke.",
+
+  "section9Title": "Cycles and Net Work",
+  "section9Content": "A thermodynamic cycle returns the working substance to its initial state, so the net change in every state function, including U, is zero. Consequently Q_net = W_net under the convention ΔU = Q − W. On a P–V diagram, the signed area enclosed by a quasistatic cycle represents net work; a clockwise loop usually corresponds to positive work output. Cycles are useful for describing engines and refrigerators because the working fluid can operate repeatedly.",
+  "section9Example": "If an engine completes a cycle absorbing 900 J of net heat and rejecting 600 J, net work output is 300 J; its internal energy returns to its starting value.",
+
+  "section10Title": "Heat Engines and Thermal Efficiency",
+  "section10Content": "A heat engine operates cyclically between a hot reservoir and a colder environment. It absorbs Q_H, rejects Q_C, and delivers W = Q_H − Q_C, where Q_C denotes the positive magnitude of rejected heat. Thermal efficiency is η = W/Q_H = 1 − Q_C/Q_H. An engine cannot turn all absorbed heat into work while operating cyclically with a single reservoir. Real engines lose useful output to friction, finite-temperature heat transfer, and other irreversibilities.",
+  "section10Example": "An engine absorbs 2,000 J and rejects 1,300 J each cycle. Its work output is 700 J and efficiency is 700/2,000 = 35%.",
+
+  "section11Title": "Second Law and Direction of Processes",
+  "section11Content": "Energy conservation alone cannot tell which processes occur spontaneously. The second law adds a directional constraint: heat does not spontaneously flow from a colder object to a hotter one without another change, and no cyclic engine can convert heat from a single reservoir completely into work. Frictional dissipation and spontaneous mixing are familiar irreversible processes. Microscopic dynamics may be reversible in idealized models, but macroscopic systems overwhelmingly evolve toward more probable arrangements.",
+  "section11Example": "A refrigerator can move energy from a cold compartment to a warmer room only when electrical work drives the compressor; it does not violate the second law.",
+
+  "section12Title": "Entropy and the Clausius Relation",
+  "section12Content": "Entropy S is a state function that quantifies energy dispersal and the number of accessible microscopic arrangements. For reversible heat transfer at temperature T, dS = δQ_rev/T. The entropy of an isolated system cannot decrease: ΔS_total ≥ 0, with equality for an ideal reversible process. A system’s entropy may decrease if it transfers enough entropy to its surroundings. Entropy is not simply disorder, and the relation δQ/T cannot be applied to arbitrary irreversible paths without care.",
+  "section12Example": "Reversibly supplying 600 J at 300 K increases a system’s entropy by ΔS = Q_rev/T = 2.0 J/K.",
+
+  "section13Title": "Carnot Cycle and Maximum Efficiency",
+  "section13Content": "A reversible Carnot engine operating between reservoirs at absolute temperatures T_H and T_C sets the upper efficiency limit η_C = 1 − T_C/T_H. No engine operating between the same reservoirs can exceed this bound. Its four idealized stages comprise two isothermal and two adiabatic reversible processes. The limit depends on reservoir temperatures, not on the engine material. Reaching Carnot efficiency would require ideal reversibility and is impractical at finite power because real heat transfer requires temperature differences.",
+  "section13Example": "For reservoirs at 600 K and 300 K, η_C = 1 − 300/600 = 0.50, so even an ideal reversible engine cannot exceed 50% efficiency.",
+
+  "section14Title": "Refrigerators and Heat Pumps",
+  "section14Content": "Refrigerators use work to remove heat Q_C from a cold space and release Q_H = Q_C + W to a warmer environment. Their coefficient of performance is COP_R = Q_C/W, which can exceed one because it measures moved heat rather than converted energy. Heat pumps are rated COP_HP = Q_H/W. For ideal reversible devices, COP_R = T_C/(T_H − T_C) and COP_HP = T_H/(T_H − T_C), using kelvin. Larger temperature lifts generally reduce performance.",
+  "section14Example": "A refrigerator removes 900 J from its compartment while consuming 300 J of work: COP_R = 900/300 = 3, and 1,200 J is rejected into the room.",
+
+  "section15Title": "Real Processes, Irreversibility, and Exergy",
+  "section15Content": "Practical thermodynamic devices operate with friction, finite temperature gradients, pressure drops, leakage, and mixing. These effects generate entropy and reduce the ability of energy to perform useful work. Exergy describes the maximum useful work obtainable as a system comes into equilibrium with a specified environment; unlike energy, exergy can be destroyed by irreversibility. Engineers use energy and entropy balances together to identify where performance is lost, from steam turbines to power plants and building systems.",
+  "section15Example": "Two engines may conserve energy equally well, but one can waste more potential work through exhaust heat and friction. An exergy analysis exposes this difference rather than treating all joules as equally useful.",
+
+  "quiz": [
+    {
+      "question": "Which system can exchange energy but not matter?",
+      "optionA": "Open",
+      "optionB": "Closed",
+      "optionC": "Isolated",
+      "optionD": "Vacuum only",
+      "correctAnswer": "B",
+      "explanation": "A closed system allows energy transfer while preventing matter transfer."
+    },
+    {
+      "question": "Which variable is extensive?",
+      "optionA": "Temperature",
+      "optionB": "Pressure",
+      "optionC": "Volume",
+      "optionD": "Density",
+      "correctAnswer": "C",
+      "explanation": "Volume scales with system size, unlike pressure and temperature."
+    },
+    {
+      "question": "What remains fixed in an isochoric process?",
+      "optionA": "Pressure",
+      "optionB": "Volume",
+      "optionC": "Temperature",
+      "optionD": "Internal energy",
+      "correctAnswer": "B",
+      "explanation": "Isochoric means constant volume."
+    },
+    {
+      "question": "A gas expands against constant positive external pressure. Work done by the gas is:",
+      "optionA": "Positive",
+      "optionB": "Negative",
+      "optionC": "Always zero",
+      "optionD": "A state function",
+      "correctAnswer": "A",
+      "explanation": "Expansion has positive ΔV, so P_extΔV is positive under the chosen convention."
+    },
+    {
+      "question": "A gas absorbs 700 J and does 250 J of work. What is ΔU?",
+      "optionA": "950 J",
+      "optionB": "450 J",
+      "optionC": "−450 J",
+      "optionD": "−950 J",
+      "correctAnswer": "B",
+      "explanation": "Apply ΔU = Q − W = 700 − 250 = 450 J."
+    },
+    {
+      "question": "For an ideal gas, which relation holds?",
+      "optionA": "C_P = C_V",
+      "optionB": "C_P − C_V = R",
+      "optionC": "C_V − C_P = R",
+      "optionD": "C_P C_V = R",
+      "correctAnswer": "B",
+      "explanation": "Constant-pressure heating must also supply expansion work."
+    },
+    {
+      "question": "What is ΔU for an ideal gas undergoing an isothermal process?",
+      "optionA": "Positive",
+      "optionB": "Negative",
+      "optionC": "Zero",
+      "optionD": "Equal to pressure",
+      "correctAnswer": "C",
+      "explanation": "Ideal-gas internal energy depends only on temperature."
+    },
+    {
+      "question": "What occurs to ideal-gas temperature during reversible adiabatic compression?",
+      "optionA": "It generally rises",
+      "optionB": "It always falls",
+      "optionC": "It stays fixed",
+      "optionD": "It becomes zero",
+      "correctAnswer": "A",
+      "explanation": "Work done on the gas increases internal energy when Q = 0."
+    },
+    {
+      "question": "What is ΔU over a complete cycle?",
+      "optionA": "Equal to heat input",
+      "optionB": "Equal to net work",
+      "optionC": "Zero",
+      "optionD": "Always negative",
+      "correctAnswer": "C",
+      "explanation": "Internal energy is a state function and the final state equals the initial state."
+    },
+    {
+      "question": "An engine absorbs 1000 J and rejects 650 J. Efficiency is:",
+      "optionA": "35%",
+      "optionB": "65%",
+      "optionC": "100%",
+      "optionD": "150%",
+      "correctAnswer": "A",
+      "explanation": "Useful work is 350 J, so η = 350/1000."
+    },
+    {
+      "question": "Which process requires external work in ordinary circumstances?",
+      "optionA": "Heat flowing hot to cold",
+      "optionB": "Heat flowing cold to hot in a refrigerator",
+      "optionC": "A warm cup cooling",
+      "optionD": "Gas spreading into an evacuated chamber",
+      "correctAnswer": "B",
+      "explanation": "Moving heat against the natural temperature gradient requires work or another compensating process."
+    },
+    {
+      "question": "What does the second law require for an isolated system?",
+      "optionA": "Entropy always decreases",
+      "optionB": "Entropy cannot decrease",
+      "optionC": "Entropy equals heat",
+      "optionD": "Entropy is always zero",
+      "correctAnswer": "B",
+      "explanation": "Total entropy of an isolated system is nondecreasing."
+    },
+    {
+      "question": "A Carnot engine between 500 K and 300 K has maximum efficiency:",
+      "optionA": "20%",
+      "optionB": "40%",
+      "optionC": "60%",
+      "optionD": "80%",
+      "correctAnswer": "B",
+      "explanation": "η_C = 1 − 300/500 = 0.40."
+    },
+    {
+      "question": "A heat pump delivers 2400 J of heat using 600 J of work. Its COP is:",
+      "optionA": "0.25",
+      "optionB": "1",
+      "optionC": "3",
+      "optionD": "4",
+      "correctAnswer": "D",
+      "explanation": "COP_HP = Q_H/W = 2400/600 = 4."
+    },
+    {
+      "question": "What does irreversibility destroy in an engineering process?",
+      "optionA": "Total energy",
+      "optionB": "Mass",
+      "optionC": "Exergy or work potential",
+      "optionD": "All entropy",
+      "correctAnswer": "C",
+      "explanation": "Energy is conserved, but irreversible processes degrade its potential to do useful work."
+    }
+  ]
+}
