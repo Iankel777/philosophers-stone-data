@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_002",
+  "lessonNumber": 2,
+  "lessonTitle": "Physical Quantities and Measurement",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Learn SI units, conversions, dimensional analysis, instruments, precision, uncertainty, significant figures, calibration, and reliable measurement practice.",
+  "lessonImage": "",
+
+  "section1Title": "Physical Quantities and Numerical Values",
+  "section1Content": "A physical quantity is a property that can be measured or calculated, such as length, mass, time, or temperature. A complete numerical measurement includes both a value and a unit: 5 meters is meaningful, while 5 alone is ambiguous. Some quantities are directly read from instruments; others are derived from several measurements. Distinguishing the quantity from its numerical representation helps prevent errors when switching units. A measured value also refers to a particular object, event, or defined system.",
+  "section1Example": "A desk may be 1.50 m long. The number 1.50 is the numerical value, the meter is its unit, and length is the physical quantity being measured.",
+
+  "section2Title": "The Seven SI Base Quantities",
+  "section2Content": "The International System of Units, or SI, identifies seven base quantities: time, length, mass, electric current, thermodynamic temperature, amount of substance, and luminous intensity. Their base units are the second (s), meter (m), kilogram (kg), ampere (A), kelvin (K), mole (mol), and candela (cd). These form a coherent foundation for expressing many other quantities. Base does not mean more important in nature; it describes how the unit system is organized.",
+  "section2Example": "A laboratory records the duration of an experiment in seconds, the mass of a sample in kilograms, and its temperature in kelvins when SI base units are required.",
+
+  "section3Title": "Derived Units and Coherent Equations",
+  "section3Content": "Derived quantities combine base quantities through multiplication or division. Speed uses meters per second (m/s), acceleration uses meters per second squared (m/s²), and force uses the newton (N), equivalent to kg·m/s². Named units make expressions easier to read while retaining dimensional meaning. Using coherent SI units often avoids hidden conversion factors in formulas.",
+  "section3Example": "For a mass of 2 kg accelerating at 3 m/s², the net force is F = ma = 6 kg·m/s² = 6 N.",
+
+  "section4Title": "Prefixes and Orders of Magnitude",
+  "section4Content": "SI prefixes represent powers of ten. Kilo means 10³, centi means 10⁻², milli means 10⁻³, micro means 10⁻⁶, and nano means 10⁻⁹. Scientific notation makes extremely large or small measurements manageable and supports quick comparisons. Prefix symbols are case-sensitive: M means mega, whereas m means milli. Estimating an order of magnitude is often useful before performing detailed arithmetic.",
+  "section4Example": "A hair about 70 micrometers wide has a width of roughly 70 × 10⁻⁶ m, or 7 × 10⁻⁵ m.",
+
+  "section5Title": "Unit Conversion by Dimensional Factors",
+  "section5Content": "Unit conversion changes the numerical value while preserving the underlying quantity. A conversion factor is a ratio equal to one, such as 100 cm / 1 m. Multiplying by the appropriate factor cancels unwanted units and leaves the target unit. For compound units, every dimension must be converted, including squared or cubed factors. This method is safer than memorizing unrelated shortcuts.",
+  "section5Example": "To convert 72 km/h to m/s, calculate 72 × (1000 m / 1 km) × (1 h / 3600 s) = 20 m/s.",
+
+  "section6Title": "Dimensions and Dimensional Analysis",
+  "section6Content": "Dimensions describe the physical character of a quantity independently of the chosen unit system. Length is represented by L, mass by M, and time by T. Velocity has dimension L/T, acceleration L/T², and force ML/T². An equation must have matching dimensions on both sides, and quantities being added must share dimensions. Dimensional agreement is necessary but cannot determine every numerical coefficient or prove a law correct.",
+  "section6Example": "The expression v = at is dimensionally consistent because (L/T²) × T = L/T, matching the dimension of velocity.",
+
+  "section7Title": "Measurement Instruments and Resolution",
+  "section7Content": "Every instrument has a finite resolution, meaning the smallest change it can display or distinguish. A ruler marked in millimeters, a digital scale displaying 0.01 g, and a stopwatch displaying hundredths of a second have different practical capabilities. Display resolution is not the same as accuracy: a finely divided instrument may still be miscalibrated. Measurement procedures should specify how an instrument was used and read.",
+  "section7Example": "A digital balance showing 12.34 g cannot justify reporting 12.340000 g merely because a calculator can append zeros.",
+
+  "section8Title": "Accuracy, Precision, and Repeatability",
+  "section8Content": "Accuracy concerns closeness to an accepted reference value, while precision concerns the spread of repeated measurements. Measurements can be precise but inaccurate if an instrument has a systematic offset. Repeatability describes agreement under closely matched conditions; reproducibility considers changes in conditions such as operator or equipment. These ideas should not be confused with the number of decimal places displayed.",
+  "section8Example": "Five readings clustered around 10.8 cm are precise, but if the true length is near 10.0 cm, they are not accurate.",
+
+  "section9Title": "Random and Systematic Error",
+  "section9Content": "Random error produces variation among repeated observations, often due to small fluctuations in conditions or reading. Systematic error shifts results consistently because of calibration, procedure, or assumptions. Averaging repeated readings can reduce some random effects, but cannot remove a fixed systematic bias. Error in measurement science does not necessarily mean a mistake; it describes deviation from a reference or the effects influencing a result.",
+  "section9Example": "A stopwatch operator reacts slightly differently on each trial, causing scatter. A clock running consistently fast introduces a systematic timing error.",
+
+  "section10Title": "Measurement Uncertainty and Reporting",
+  "section10Content": "A measured result should communicate the range of values reasonably compatible with the measurement process. A simple statement such as 12.4 ± 0.2 cm identifies an estimate and an uncertainty, provided the meaning of ± is explained. Uncertainty can arise from instrument resolution, calibration, sampling, and environmental conditions. It is not the same as ignorance, and reporting it makes comparisons more honest. More advanced uncertainty methods distinguish standard and expanded uncertainty.",
+  "section10Example": "Two rods reported as 10.0 ± 0.1 cm and 10.1 ± 0.1 cm may not be meaningfully different without considering the measurement method and uncertainty interpretation.",
+
+  "section11Title": "Significant Figures and Rounding",
+  "section11Content": "Significant figures communicate the meaningful precision of a numerical result. Leading zeros are not significant, while zeros between nonzero digits are. Trailing zeros can be ambiguous unless a decimal point or scientific notation clarifies them. In basic multiplication and division, answers are commonly rounded to the least number of significant figures among measured inputs; addition and subtraction commonly follow decimal-place precision. These are classroom rules of thumb, not substitutes for formal uncertainty propagation.",
+  "section11Example": "Multiplying 2.4 m by 3.15 m gives 7.56 m² on a calculator, commonly reported as 7.6 m² under the two-significant-figure classroom rule.",
+
+  "section12Title": "Propagation of Uncertainty",
+  "section12Content": "When calculated quantities depend on measurements, their uncertainties affect the result. For sums and differences, absolute uncertainties often matter; for products and quotients, relative uncertainties are useful. A conservative introductory estimate can add absolute uncertainty bounds for a sum, while rigorous statistical propagation requires assumptions about correlations and distributions. Squaring a measured length also changes how its relative uncertainty contributes.",
+  "section12Example": "If two independent lengths are approximately 5.0 ± 0.1 cm and 3.0 ± 0.1 cm, a conservative bound for their sum is 8.0 ± 0.2 cm.",
+
+  "section13Title": "Graphs, Slopes, and Measured Relationships",
+  "section13Content": "Graphs reveal patterns and allow physical quantities to be compared. Axes should be labeled with quantity and unit, and scales should represent the data honestly. For a straight-line relationship, the slope is change in vertical quantity divided by change in horizontal quantity; its units follow from the axis units. An intercept may have physical meaning or may reflect an offset. A fitted line summarizes noisy measurements without passing through every point.",
+  "section13Example": "On a distance-versus-time graph, a slope of 4 meters per second indicates constant speed of 4 m/s when the plotted relationship is linear.",
+
+  "section14Title": "Calibration, Standards, and Traceability",
+  "section14Content": "Calibration compares an instrument with a reference and documents how its readings relate to known values. Traceability connects measurements through an unbroken, documented chain of calibrations to recognized standards, with uncertainties at each stage. This supports agreement between laboratories and industries. Modern SI definitions are tied to specified physical constants, not ordinary objects kept as permanent prototypes. Calibration does not automatically eliminate all future drift.",
+  "section14Example": "A laboratory thermometer is checked against a calibrated reference over its working range, and the comparison results are recorded before critical experiments.",
+
+  "section15Title": "Planning and Communicating Reliable Measurements",
+  "section15Content": "Good measurement begins by defining the quantity, choosing a suitable instrument, controlling relevant conditions, and deciding how many observations are needed. Results should include units, appropriate rounding, uncertainty information, and enough procedural detail for another person to evaluate them. Unexpected values deserve investigation, not silent deletion. A credible report distinguishes raw observations from calculated results and interpretations.",
+  "section15Example": "To estimate a pendulum period, a student times ten oscillations repeatedly, divides each total by ten, records variation, and describes the release procedure.",
+
+  "quiz": [
+    {
+      "question": "What is missing from the statement “the length is 8”?",
+      "optionA": "A theory",
+      "optionB": "A unit",
+      "optionC": "A graph",
+      "optionD": "An experiment",
+      "correctAnswer": "B",
+      "explanation": "A physical measurement needs a unit to communicate its scale."
+    },
+
+    {
+      "question": "Which is an SI base unit?",
+      "optionA": "Newton",
+      "optionB": "Joule",
+      "optionC": "Kelvin",
+      "optionD": "Meter per second",
+      "correctAnswer": "C",
+      "explanation": "Kelvin is the SI base unit of thermodynamic temperature."
+    },
+
+    {
+      "question": "What is one newton in base SI units?",
+      "optionA": "kg·m/s²",
+      "optionB": "kg/s",
+      "optionC": "m²/s",
+      "optionD": "kg·m²",
+      "correctAnswer": "A",
+      "explanation": "Force has units of mass times acceleration."
+    },
+
+    {
+      "question": "What does the prefix micro represent?",
+      "optionA": "10³",
+      "optionB": "10⁻³",
+      "optionC": "10⁶",
+      "optionD": "10⁻⁶",
+      "correctAnswer": "D",
+      "explanation": "Micro is a factor of one millionth."
+    },
+
+    {
+      "question": "What is 36 km/h in meters per second?",
+      "optionA": "1 m/s",
+      "optionB": "10 m/s",
+      "optionC": "36 m/s",
+      "optionD": "100 m/s",
+      "correctAnswer": "B",
+      "explanation": "36 × 1000 / 3600 = 10 m/s."
+    },
+
+    {
+      "question": "Which dimension corresponds to acceleration?",
+      "optionA": "L/T²",
+      "optionB": "L/T",
+      "optionC": "ML/T²",
+      "optionD": "T/L",
+      "correctAnswer": "A",
+      "explanation": "Acceleration is the rate of change of velocity per unit time."
+    },
+
+    {
+      "question": "What does instrument resolution describe?",
+      "optionA": "Its cost",
+      "optionB": "Its physical size",
+      "optionC": "The smallest distinguishable change",
+      "optionD": "Its calibration date",
+      "correctAnswer": "C",
+      "explanation": "Resolution describes the fineness of readable changes."
+    },
+
+    {
+      "question": "A group of tightly clustered measurements far from the reference is...",
+      "optionA": "Accurate and imprecise",
+      "optionB": "Neither precise nor inaccurate",
+      "optionC": "Always correctly calibrated",
+      "optionD": "Precise but inaccurate",
+      "correctAnswer": "D",
+      "explanation": "Small spread indicates precision; a consistent offset reduces accuracy."
+    },
+
+    {
+      "question": "Which problem is least likely to disappear through averaging?",
+      "optionA": "Random reading fluctuations",
+      "optionB": "A fixed calibration bias",
+      "optionC": "Small variations in reaction time",
+      "optionD": "Random environmental noise",
+      "correctAnswer": "B",
+      "explanation": "Systematic offsets can persist in the average."
+    },
+
+    {
+      "question": "What does 5.2 ± 0.1 cm communicate?",
+      "optionA": "An estimate together with an uncertainty",
+      "optionB": "Exactly one possible true value",
+      "optionC": "A value without units",
+      "optionD": "A guaranteed 100 percent interval",
+      "correctAnswer": "A",
+      "explanation": "The ± notation conveys a reported uncertainty whose interpretation should be specified."
+    },
+
+    {
+      "question": "Using the basic significant-figure rule, 2.4 × 3.15 should be reported as...",
+      "optionA": "7.5600",
+      "optionB": "8",
+      "optionC": "7.6",
+      "optionD": "7.56 exactly",
+      "correctAnswer": "C",
+      "explanation": "Two significant figures in 2.4 typically limit the reported product to 7.6."
+    },
+
+    {
+      "question": "For a conservative bound on the sum of two lengths, one may...",
+      "optionA": "Ignore all uncertainty",
+      "optionB": "Subtract every uncertainty",
+      "optionC": "Multiply the units",
+      "optionD": "Add their absolute uncertainty bounds",
+      "correctAnswer": "D",
+      "explanation": "Adding absolute bounds gives a conservative introductory estimate."
+    },
+
+    {
+      "question": "What are the units of the slope on a distance-time graph?",
+      "optionA": "Seconds per meter",
+      "optionB": "Meters per second",
+      "optionC": "Meters squared",
+      "optionD": "Seconds squared",
+      "correctAnswer": "B",
+      "explanation": "Slope divides change in distance by change in time."
+    },
+
+    {
+      "question": "What is calibration?",
+      "optionA": "Comparison of instrument readings with a reference",
+      "optionB": "Changing units without measuring",
+      "optionC": "Rounding every result upward",
+      "optionD": "Assuming an instrument never drifts",
+      "correctAnswer": "A",
+      "explanation": "Calibration documents the relationship between an instrument and a standard."
+    },
+
+    {
+      "question": "Which is good measurement reporting practice?",
+      "optionA": "Removing inconvenient observations silently",
+      "optionB": "Giving numbers without units",
+      "optionC": "Recording procedures, units, and uncertainty",
+      "optionD": "Reporting all calculator digits",
+      "correctAnswer": "C",
+      "explanation": "Transparent methods and appropriate precision make results interpretable."
+    }
+  ]
+}
