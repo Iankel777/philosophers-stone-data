@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_018",
+  "lessonNumber": 18,
+  "lessonTitle": "Light and Optics",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Explore electromagnetic light, ray optics, reflection, refraction, mirrors, lenses, optical instruments, interference, diffraction, and polarization through worked examples.",
+  "lessonImage": "",
+
+  "section1Title": "Light as Electromagnetic Radiation",
+  "section1Content": "Light is electromagnetic radiation that carries energy and momentum. Visible light occupies only a small portion of the electromagnetic spectrum, roughly 380 to 750 nm in vacuum. Unlike sound, light propagates through vacuum at c = 299,792,458 m/s. The wave description explains interference, diffraction, and polarization; photons are needed to describe processes such as discrete absorption and emission. Introductory optics uses different models according to the size and type of the problem.",
+  "section1Example": "Sunlight reaches Earth through space in about 8.3 minutes because light crosses approximately 150 million km at nearly 300,000 km/s.",
+
+  "section2Title": "Frequency, Wavelength, and Color",
+  "section2Content": "In vacuum, light satisfies c = fλ. Frequency determines photon energy through E = hf, while wavelength is inversely proportional to frequency. When light enters a stationary transparent medium, frequency remains fixed but speed and wavelength change. Color perception depends on the spectral distribution of light and the visual system, so a perceived color need not correspond to a single wavelength. White light contains a range of visible frequencies.",
+  "section2Example": "Light of wavelength 600 nm in vacuum has frequency f ≈ (3.00 × 10⁸)/(600 × 10⁻⁹) = 5.0 × 10¹⁴ Hz.",
+
+  "section3Title": "Ray Optics and Straight-Line Propagation",
+  "section3Content": "Geometrical optics approximates light by rays pointing in the direction of energy propagation. Rays travel in straight lines through uniform transparent media and change direction at reflecting or refracting boundaries. The approximation works when optical structures are much larger than the wavelength and diffraction is negligible. Shadows, pinhole cameras, and basic lens diagrams can be analyzed with rays. It becomes unreliable near narrow apertures and edges where wave behavior is significant.",
+  "section3Example": "A pinhole camera forms an inverted image because rays from the top of an object cross the opening and strike the lower part of the screen.",
+
+  "section4Title": "Reflection and the Law of Reflection",
+  "section4Content": "At a smooth reflecting surface, the angle of incidence equals the angle of reflection, both measured from the surface normal: θ_i = θ_r. This follows from wavefront geometry and is consistent with Fermat’s principle. A rough surface produces diffuse reflection because different microscopic surface orientations send rays in different directions. The law describes directions, not the fraction of energy reflected; that depends on material, angle, and polarization.",
+  "section4Example": "A beam strikes a flat mirror at 30° to the normal. It reflects at 30° on the opposite side of the normal, making 60° between incident and reflected rays.",
+
+  "section5Title": "Plane Mirrors and Virtual Images",
+  "section5Content": "A plane mirror forms an upright virtual image that appears the same distance behind the mirror as the object stands in front. The image has the same size as the object, with magnification +1. Rays diverge after reflection, but their backward extensions appear to meet behind the mirror; no light actually converges there. The familiar left-right reversal is more accurately described as reversal of the axis perpendicular to the mirror.",
+  "section5Example": "A candle 0.80 m in front of a plane mirror appears 0.80 m behind it, so the candle and its image are separated by 1.60 m.",
+
+  "section6Title": "Refraction and Snell’s Law",
+  "section6Content": "Light changes direction at an interface when its propagation speed changes. Refractive index n = c/v measures how much slower light travels in a medium than in vacuum. Snell’s law is n₁ sin θ₁ = n₂ sin θ₂. Entering a medium of higher refractive index bends a non-normal ray toward the normal. Frequency remains unchanged while wavelength changes. The relation assumes homogeneous isotropic media and a well-defined interface.",
+  "section6Example": "From air (n ≈ 1.00) into glass (n = 1.50) at 30°, sin θ₂ = (1/1.5) sin 30° = 1/3, giving θ₂ ≈ 19.5°.",
+
+  "section7Title": "Total Internal Reflection",
+  "section7Content": "When light travels from a higher-index medium into a lower-index one, the refracted ray bends away from the normal. Above the critical angle θ_c = arcsin(n₂/n₁), no propagating refracted ray exists and total internal reflection occurs in the ideal transparent-interface model. The phenomenon requires n₁ > n₂ and sufficiently oblique incidence. An evanescent field still exists beyond the boundary, so the process is not simply light stopping at the surface.",
+  "section7Example": "For glass n₁ = 1.50 against air n₂ = 1.00, θ_c = arcsin(1/1.5) ≈ 41.8°. Incidence at 50° produces total internal reflection.",
+
+  "section8Title": "Dispersion and Prisms",
+  "section8Content": "Refractive index generally depends on wavelength, a property called material dispersion. A prism separates white light because different wavelengths refract by different amounts. In ordinary glass, shorter visible wavelengths usually have higher refractive index and bend more strongly than longer ones. Dispersion also causes chromatic aberration in lenses, where colors focus at slightly different positions. The effect should be distinguished from diffraction, which also separates wavelengths but by interference.",
+  "section8Example": "A triangular glass prism can spread white light into a spectrum; violet light is typically deviated more than red light under ordinary conditions.",
+
+  "section9Title": "Spherical Mirrors and Focal Length",
+  "section9Content": "Concave mirrors can converge paraxial rays toward a real focus; convex mirrors spread reflected rays and have a virtual focus. For spherical mirrors under the paraxial approximation, focal length magnitude is |f| = R/2, where R is radius of curvature. The mirror equation 1/f = 1/d_o + 1/d_i relates object and image distances using a consistent sign convention. Image location and orientation depend on object position relative to the focal point.",
+  "section9Example": "A concave mirror with f = 10 cm viewing an object at d_o = 30 cm gives 1/d_i = 1/10 − 1/30 = 1/15, so d_i = 15 cm.",
+
+  "section10Title": "Thin Lenses and Image Formation",
+  "section10Content": "A converging thin lens has positive focal length and can form real or virtual images depending on object distance. A diverging lens has negative focal length and forms virtual upright images for real objects in ordinary configurations. The thin-lens equation 1/f = 1/d_o + 1/d_i follows from paraxial ray geometry. The approximation neglects lens thickness and aberrations. A real image can be projected onto a screen, whereas a virtual image cannot be captured directly on a screen at its apparent location.",
+  "section10Example": "For a converging lens with f = 20 cm and an object 60 cm away, 1/d_i = 1/20 − 1/60 = 1/30, so a real image forms 30 cm on the other side.",
+
+  "section11Title": "Magnification and Image Orientation",
+  "section11Content": "Lateral magnification is m = h_i/h_o = −d_i/d_o for the usual thin-lens and mirror sign conventions. A negative value indicates an inverted image, while a positive value indicates upright orientation. Magnification magnitude greater than one means enlargement, but image distance and object distance must be signed consistently. Magnification does not by itself determine image sharpness or brightness. These relations help design projectors, magnifiers, and imaging systems.",
+  "section11Example": "For a lens with d_o = 40 cm and d_i = 80 cm, m = −80/40 = −2: the real image is inverted and twice as tall.",
+
+  "section12Title": "The Human Eye and Corrective Optics",
+  "section12Content": "The cornea and crystalline lens focus light onto the retina, while accommodation changes lens power to focus at different distances. In myopia, distant images focus in front of the retina without correction; a diverging lens can move the focus onto the retina. In hyperopia, a converging correction may be needed for certain viewing distances. Optical power P = 1/f in meters is measured in diopters. Real prescriptions also account for astigmatism and other eye properties.",
+  "section12Example": "A corrective lens of focal length −0.50 m has power P = −2.0 diopters, a common sign for a myopia correction.",
+
+  "section13Title": "Microscopes, Telescopes, and Cameras",
+  "section13Content": "Optical instruments combine lenses or mirrors to manipulate image size, field of view, and light collection. A compound microscope uses an objective to form an intermediate image and an eyepiece to magnify its apparent angle. A telescope primarily increases angular resolution and light gathering for distant objects; magnification alone is not its defining advantage. Cameras focus a real image on a sensor, with aperture and exposure governing light collection. Every design balances field of view, aberrations, resolution, and brightness.",
+  "section13Example": "A camera lens with 50 mm focal length focuses a distant landscape near its focal plane; moving the object closer requires a larger image distance for sharp focus.",
+
+  "section14Title": "Interference and Young’s Double Slit",
+  "section14Content": "Light exhibits wave interference when coherent paths overlap. In a double-slit experiment with slit separation d and screen distance L much larger than d, bright-fringe spacing is approximately Δy = λL/d for small angles. Constructive interference occurs when path difference is an integer multiple of wavelength; destructive interference occurs at half-integer multiples. The pattern demonstrates that light cannot always be explained as independent straight rays. Fringe visibility depends on coherence and source geometry.",
+  "section14Example": "For λ = 500 nm, L = 2.0 m, and d = 0.50 mm, fringe spacing is Δy = (500 × 10⁻⁹ × 2)/(0.50 × 10⁻³) = 2.0 mm.",
+
+  "section15Title": "Diffraction, Polarization, and Optical Limits",
+  "section15Content": "Diffraction spreads light when it passes apertures or edges; a circular aperture creates an Airy pattern rather than a perfect point. The Rayleigh angular-resolution estimate is θ ≈ 1.22λ/D for a circular aperture diameter D. Polarization describes the orientation of light’s transverse electric-field oscillations, and polarizers selectively transmit components. These phenomena constrain imaging systems and enable glare reduction, microscopy, and optical communications. Real instruments also suffer aberrations and detector limitations, so diffraction is not always the dominant limit.",
+  "section15Example": "A telescope aperture of 0.10 m observing 500 nm light has diffraction-limited angular scale θ ≈ 1.22 × 500 × 10⁻⁹/0.10 = 6.1 × 10⁻⁶ rad.",
+
+  "quiz": [
+    {
+      "question": "Why can sunlight cross the vacuum of space?",
+      "optionA": "Light needs air",
+      "optionB": "Electromagnetic waves need no material medium",
+      "optionC": "It is a pressure wave",
+      "optionD": "Vacuum amplifies sound",
+      "correctAnswer": "B",
+      "explanation": "Electromagnetic radiation can propagate without matter."
+    },
+    {
+      "question": "Which property remains unchanged as light crosses a stationary interface?",
+      "optionA": "Wavelength",
+      "optionB": "Speed",
+      "optionC": "Frequency",
+      "optionD": "Refractive index",
+      "correctAnswer": "C",
+      "explanation": "The oscillation frequency is continuous across a stationary boundary."
+    },
+    {
+      "question": "When is ray optics most appropriate?",
+      "optionA": "When structures greatly exceed wavelength",
+      "optionB": "Only at atomic scales",
+      "optionC": "When diffraction dominates",
+      "optionD": "Only for radio waves",
+      "correctAnswer": "A",
+      "explanation": "Rays are a useful approximation when wavelength is small compared with optical features."
+    },
+    {
+      "question": "A ray hits a plane mirror 25° from the normal. Its reflection angle is:",
+      "optionA": "25°",
+      "optionB": "65°",
+      "optionC": "50°",
+      "optionD": "90°",
+      "correctAnswer": "A",
+      "explanation": "Incident and reflected angles are equal when measured from the normal."
+    },
+    {
+      "question": "A plane mirror image is generally:",
+      "optionA": "Real and inverted",
+      "optionB": "Virtual and upright",
+      "optionC": "Smaller and real",
+      "optionD": "Larger and inverted",
+      "correctAnswer": "B",
+      "explanation": "Reflected rays only appear to originate behind the mirror."
+    },
+    {
+      "question": "Light going obliquely from air into ordinary glass bends:",
+      "optionA": "Toward the normal",
+      "optionB": "Away from the normal",
+      "optionC": "Always through 90°",
+      "optionD": "Without changing speed",
+      "correctAnswer": "A",
+      "explanation": "The higher index reduces light speed and the refraction angle."
+    },
+    {
+      "question": "Total internal reflection requires:",
+      "optionA": "Lower to higher index",
+      "optionB": "Higher to lower index and angle above critical",
+      "optionC": "Normal incidence only",
+      "optionD": "An opaque metal",
+      "correctAnswer": "B",
+      "explanation": "It occurs above the critical angle when light approaches a lower-index medium."
+    },
+    {
+      "question": "Why does a glass prism separate colors?",
+      "optionA": "Every color has identical index",
+      "optionB": "Index varies with wavelength",
+      "optionC": "Light turns into sound",
+      "optionD": "Different colors have different masses",
+      "correctAnswer": "B",
+      "explanation": "Wavelength-dependent refraction changes each color’s path."
+    },
+    {
+      "question": "For a spherical mirror in the paraxial limit, focal length magnitude equals:",
+      "optionA": "R",
+      "optionB": "R/2",
+      "optionC": "2R",
+      "optionD": "R²",
+      "correctAnswer": "B",
+      "explanation": "Paraxial spherical mirror focal length is half its radius of curvature."
+    },
+    {
+      "question": "Which image can be projected onto a screen at its location?",
+      "optionA": "A real image",
+      "optionB": "A virtual image only",
+      "optionC": "Any mirror image",
+      "optionD": "Only a magnified image",
+      "correctAnswer": "A",
+      "explanation": "Real rays converge at a real image position."
+    },
+    {
+      "question": "If magnification is −3, the image is:",
+      "optionA": "Upright and three times taller",
+      "optionB": "Inverted and three times taller",
+      "optionC": "Upright and smaller",
+      "optionD": "Virtual by necessity",
+      "correctAnswer": "B",
+      "explanation": "Negative magnification means inverted; magnitude three means triple size."
+    },
+    {
+      "question": "A lens with focal length +0.25 m has optical power:",
+      "optionA": "−4 D",
+      "optionB": "+0.25 D",
+      "optionC": "+4 D",
+      "optionD": "+40 D",
+      "correctAnswer": "C",
+      "explanation": "Power is reciprocal focal length in meters: 1/0.25 = +4 D."
+    },
+    {
+      "question": "What receives the real image in a digital camera?",
+      "optionA": "An electronic sensor",
+      "optionB": "The observer’s pupil only",
+      "optionC": "A virtual screen behind the lens",
+      "optionD": "The shutter button",
+      "correctAnswer": "A",
+      "explanation": "A lens focuses light onto a photosensitive sensor."
+    },
+    {
+      "question": "If slit separation doubles, fringe spacing approximately:",
+      "optionA": "Doubles",
+      "optionB": "Halves",
+      "optionC": "Quadruples",
+      "optionD": "Stays constant",
+      "correctAnswer": "B",
+      "explanation": "Fringe spacing is inversely proportional to slit separation."
+    },
+    {
+      "question": "Increasing telescope aperture D at fixed wavelength generally does what to diffraction-limited angular resolution?",
+      "optionA": "Makes minimum resolvable angle smaller",
+      "optionB": "Makes it larger",
+      "optionC": "Has no effect",
+      "optionD": "Eliminates polarization",
+      "correctAnswer": "A",
+      "explanation": "Rayleigh angle scales inversely with aperture diameter."
+    }
+  ]
+}
