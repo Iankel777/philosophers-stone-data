@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_012",
+  "lessonNumber": 12,
+  "lessonTitle": "Fluid Mechanics",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Learn pressure, hydrostatics, buoyancy, continuity, Bernoulli flow, viscosity, Reynolds number, drag, and practical fluid-system analysis.",
+  "lessonImage": "",
+
+  "section1Title": "Fluids and the Continuum Model",
+  "section1Content": "A fluid is a substance that deforms continuously under sustained shear stress, including liquids and gases. Fluid mechanics studies fluids at rest and in motion, often treating them as continuous materials with density, pressure, and velocity defined at each point. This continuum approximation works when the scale of interest is much larger than molecular spacing and mean free paths. It does not mean molecules stop moving; it replaces microscopic detail with averaged fields. A liquid is often approximated as incompressible, whereas gas density can change substantially with pressure and temperature. Choosing the appropriate approximation is the first step in solving a fluid problem.",
+  "section1Example": "Water flowing through a household pipe can usually be described by a continuous velocity field. Air at very high altitude may require a more microscopic treatment because molecules collide less frequently.",
+
+  "section2Title": "Pressure and Its Direction",
+  "section2Content": "Pressure is normal force per unit area: p = F/A, measured in pascals (Pa), with 1 Pa = 1 N/m². In a fluid at rest, pressure at a point acts equally in all directions; forces on a surface act perpendicular to it. Pressure is a scalar, even though the force it produces has direction. Fluid pressure is not the same as the total force on a wall, because force also depends on area and pressure distribution. Atmospheric pressure is commonly about 101.3 kPa near sea level, but varies with weather and altitude.",
+  "section2Example": "A uniform pressure of 200 kPa acting on a flat area of 0.02 m² produces a normal force of 4,000 N, assuming pressure is uniform over that area.",
+
+  "section3Title": "Hydrostatic Pressure with Depth",
+  "section3Content": "For a stationary incompressible fluid of uniform density ρ in a uniform gravitational field, pressure increases with depth h according to p = p0 + ρgh. The relation follows from vertical force balance on a small fluid element. At the same depth in a connected fluid at rest, pressure is equal when other effects are negligible. Container shape does not directly determine pressure at a given depth, although it affects total forces and fluid volume. The formula requires care if density changes appreciably with depth.",
+  "section3Example": "At 3 m below the surface of freshwater, gauge pressure is approximately 1000 × 9.81 × 3 = 29.4 kPa, in addition to surface atmospheric pressure.",
+
+  "section4Title": "Absolute Pressure, Gauge Pressure, and Manometers",
+  "section4Content": "Absolute pressure is measured relative to a perfect vacuum, while gauge pressure is measured relative to local atmospheric pressure: pgauge = pabsolute − patm. A negative gauge reading does not imply negative absolute pressure. Manometers compare pressures using height differences in a fluid column; their interpretation depends on density and geometry. Pressure sensors may report either convention, so labeling is essential in engineering and medical contexts. The familiar expression p = ρgh often gives a pressure difference, not necessarily the full absolute pressure.",
+  "section4Example": "A tire gauge reads 220 kPa while atmospheric pressure is 101 kPa. Its approximate absolute internal pressure is 321 kPa.",
+
+  "section5Title": "Pascal’s Principle and Hydraulic Machines",
+  "section5Content": "In a confined fluid at rest, an externally applied pressure change is transmitted throughout the fluid, assuming suitable conditions. A hydraulic press uses this principle: F1/A1 = F2/A2 for ideal pistons at comparable heights. A larger output force is obtained by using a larger piston area, but the output piston moves a proportionally shorter distance. Hydraulic systems trade force for displacement rather than creating energy. Real devices have friction, fluid compressibility, and leakage that reduce performance.",
+  "section5Example": "A 100 N force applied to a 0.01 m² piston produces 10 kPa pressure increase. On a 0.10 m² piston, the ideal output force is 1,000 N.",
+
+  "section6Title": "Buoyant Force and Archimedes’ Principle",
+  "section6Content": "A submerged object experiences greater pressure on its lower surfaces than on its upper surfaces, producing a net upward buoyant force. Archimedes’ principle states that buoyancy equals the weight of fluid displaced: Fb = ρfluid g Vdisplaced. The force depends on displaced volume and fluid density, not directly on the object’s material density. An object can float, sink, or remain neutrally buoyant depending on the balance between weight and buoyancy. A floating object displaces enough fluid for the buoyant force to equal its weight.",
+  "section6Example": "A fully submerged 0.002 m³ object in freshwater experiences buoyant force approximately 1000 × 9.81 × 0.002 = 19.6 N.",
+
+  "section7Title": "Floating Stability and Displaced Volume",
+  "section7Content": "For an object floating at rest, weight equals buoyant force. The fraction of volume submerged is approximately ρobject/ρfluid for a uniform object floating in a uniform fluid. Floating stability also depends on how the center of buoyancy shifts when the object tilts, not just on average density. Ships can be made from dense metals because their overall hull encloses air and displaces a large volume of water. Loading changes draft and can affect stability; floating is not a guarantee against capsizing.",
+  "section7Example": "A uniform wooden block of density 600 kg/m³ floating in freshwater has roughly 60% of its volume submerged, neglecting surface effects.",
+
+  "section8Title": "Flow Rate and Conservation of Mass",
+  "section8Content": "Volume flow rate Q is volume passing through a cross-section per unit time, Q = dV/dt, measured in m³/s. For steady incompressible flow through a pipe, Q = Av, where A is cross-sectional area and v is average speed. More generally, conservation of mass gives ρAv constant between sections when flow is steady and no mass enters or leaves. This explains why a fluid can speed up through a narrowing passage. The average speed formula does not imply that velocity is uniform across the cross-section.",
+  "section8Example": "Water flows at 2 m/s through a pipe of area 0.01 m², giving Q = 0.02 m³/s. If area halves in steady incompressible flow, average speed doubles to 4 m/s.",
+
+  "section9Title": "Streamlines and Types of Flow",
+  "section9Content": "A streamline is a curve tangent to the instantaneous velocity field, showing local flow direction. In steady flow, streamlines do not change with time and coincide with particle paths, but in unsteady flow these descriptions differ. Laminar flow is orderly, with relatively smooth motion; turbulent flow contains irregular fluctuations and mixing across many scales. Whether flow is laminar or turbulent depends on speed, length scale, density, viscosity, and geometry. Turbulence is not simply fluid moving fast: a small fast channel may remain laminar under suitable conditions.",
+  "section9Example": "A slow stream of dye in a narrow tube can remain in a thin streak during laminar flow, while increased flow rate may cause rapid mixing as turbulence develops.",
+
+  "section10Title": "Bernoulli’s Equation and Energy Along Flow",
+  "section10Content": "For steady, incompressible, inviscid flow along a streamline, Bernoulli’s equation is p + (1/2)ρv² + ρgh = constant. It relates pressure energy, kinetic energy, and gravitational potential energy per unit volume. In a horizontal narrowing pipe, higher speed may accompany lower static pressure under these assumptions. Bernoulli’s equation is not a universal rule that faster flow always means lower pressure in every situation. Pumps, friction, turbulence, and changing flow conditions require additional terms or different models.",
+  "section10Example": "In a horizontal ideal flow, water speeds from 2 to 4 m/s. The static pressure decreases by (1/2)ρ(4² − 2²) ≈ 6,000 Pa.",
+
+  "section11Title": "Torricelli’s Law and Fluid Outflow",
+  "section11Content": "Fluid leaving a small opening in a large tank can be modeled by applying Bernoulli’s equation between the free surface and the outlet. When both points are at atmospheric pressure, the surface speed is negligible, and losses are ignored, outflow speed is v = √(2gh), where h is vertical depth below the surface. The equation resembles free-fall speed because gravitational potential energy becomes kinetic energy. Real outlets have contraction and viscous losses, so measured flow is often lower than the ideal prediction.",
+  "section11Example": "For a small hole 1.25 m below a tank’s water surface, ideal outflow speed is √(2 × 9.81 × 1.25) ≈ 4.95 m/s.",
+
+  "section12Title": "Viscous Flow and Poiseuille’s Law",
+  "section12Content": "Viscosity creates internal shear forces that dissipate mechanical energy during flow. For steady laminar flow of a Newtonian fluid through a long straight circular pipe, Poiseuille’s law gives Q = πr⁴Δp/(8μL), where r is radius, μ viscosity, L pipe length, and Δp pressure difference. The fourth-power dependence on radius is striking: a small reduction in radius can greatly reduce flow for the same pressure difference. The law does not apply unchanged to turbulent flow, strongly non-Newtonian fluids, or complex vessel geometries.",
+  "section12Example": "If pipe radius is halved while other Poiseuille conditions remain fixed, volume flow rate falls to one sixteenth of its previous value.",
+
+  "section13Title": "Reynolds Number and Flow Regimes",
+  "section13Content": "The Reynolds number Re = ρvD/μ compares inertial effects with viscous effects in a flow, where D is a characteristic length such as pipe diameter. It is dimensionless. For flow in a smooth circular pipe, laminar behavior is commonly found below Re about 2300, while transition and turbulence depend on disturbances and conditions. These are practical guides, not sharp universal boundaries. Reynolds number helps engineers select models and assess whether flow patterns from a small-scale experiment may apply to a larger system.",
+  "section13Example": "For water with ρ = 1000 kg/m³, v = 0.1 m/s, D = 0.01 m, and μ = 0.001 Pa·s, Re ≈ 1000, consistent with laminar pipe flow.",
+
+  "section14Title": "Drag, Lift, and Fluid Forces on Objects",
+  "section14Content": "Moving fluids exert forces on immersed objects. Drag generally opposes relative motion and can depend on speed, shape, surface roughness, and Reynolds number. At sufficiently high Reynolds number, a common model is Fd = (1/2)ρCdAv², where Cd is a drag coefficient and A a reference area. Lift acts perpendicular to the relative flow and arises from the pressure and momentum changes around an object. Neither drag nor lift can be explained by a single universal pressure shortcut; geometry and flow separation matter.",
+  "section14Example": "A cyclist crouches to reduce frontal area and often drag force. At the same speed and flow regime, halving effective CdA approximately halves aerodynamic drag.",
+
+  "section15Title": "Real Fluid Systems and Problem-Solving",
+  "section15Content": "Practical fluid systems combine pressure, buoyancy, flow rate, energy, and viscous losses. A sound solution first identifies whether the fluid is at rest or moving, whether density changes significantly, and whether flow is steady. Choose a system boundary, label elevations and pressure conventions, then select hydrostatic balance, continuity, Bernoulli, or a viscous-flow model as appropriate. Check units and whether neglected losses could dominate. Engineering applications also require safe pressure limits, cavitation assessment, and maintenance considerations.",
+  "section15Example": "When sizing a pump for a water line, an engineer estimates elevation rise and desired flow, then adds friction losses rather than relying on ideal Bernoulli pressure alone.",
+
+  "quiz": [
+    {
+      "question": "What is the continuum approximation in fluid mechanics?",
+      "optionA": "Every molecule is stationary",
+      "optionB": "Treating fluid properties as smooth fields at useful scales",
+      "optionC": "Ignoring all pressure",
+      "optionD": "Assuming every gas is incompressible",
+      "correctAnswer": "B",
+      "explanation": "The continuum model averages microscopic behavior into fields."
+    },
+
+    {
+      "question": "What force does uniform pressure 50 kPa exert on 0.02 m²?",
+      "optionA": "1000 N",
+      "optionB": "2500 N",
+      "optionC": "100 N",
+      "optionD": "0.001 N",
+      "correctAnswer": "A",
+      "explanation": "F = pA = 50,000 × 0.02 = 1,000 N."
+    },
+
+    {
+      "question": "Gauge pressure 2 m below a freshwater surface is approximately...",
+      "optionA": "2 kPa",
+      "optionB": "200 kPa",
+      "optionC": "19.6 kPa",
+      "optionD": "101 kPa",
+      "correctAnswer": "C",
+      "explanation": "ρgh ≈ 1000 × 9.81 × 2 = 19.6 kPa."
+    },
+
+    {
+      "question": "A gauge reads 150 kPa with atmospheric pressure 100 kPa. Absolute pressure is...",
+      "optionA": "50 kPa",
+      "optionB": "150 kPa",
+      "optionC": "100 kPa",
+      "optionD": "250 kPa",
+      "correctAnswer": "D",
+      "explanation": "Absolute pressure equals gauge plus atmospheric pressure."
+    },
+
+    {
+      "question": "What is the ideal force advantage when hydraulic output piston area is five times input area?",
+      "optionA": "One fifth",
+      "optionB": "Five times",
+      "optionC": "No change",
+      "optionD": "Twenty-five times",
+      "correctAnswer": "B",
+      "explanation": "Equal pressure change gives force proportional to piston area."
+    },
+
+    {
+      "question": "A fully submerged 0.01 m³ object in water experiences buoyancy of approximately...",
+      "optionA": "98.1 N",
+      "optionB": "9.81 N",
+      "optionC": "1000 N",
+      "optionD": "0.01 N",
+      "correctAnswer": "A",
+      "explanation": "Fb = 1000 × 9.81 × 0.01 = 98.1 N."
+    },
+
+    {
+      "question": "A uniform object with density 800 kg/m³ floats in water. Fraction submerged is about...",
+      "optionA": "20%",
+      "optionB": "100%",
+      "optionC": "80%",
+      "optionD": "125%",
+      "correctAnswer": "C",
+      "explanation": "Fraction submerged ≈ ρobject/ρwater = 0.8."
+    },
+
+    {
+      "question": "For steady incompressible flow, if pipe area halves, average speed...",
+      "optionA": "Halves",
+      "optionB": "Stays fixed",
+      "optionC": "Becomes zero",
+      "optionD": "Doubles",
+      "correctAnswer": "D",
+      "explanation": "Continuity requires Av constant."
+    },
+
+    {
+      "question": "Which statement describes laminar flow?",
+      "optionA": "Always faster than turbulent flow",
+      "optionB": "Relatively orderly motion with smooth layers",
+      "optionC": "Flow with no viscosity",
+      "optionD": "Only flow in gases",
+      "correctAnswer": "B",
+      "explanation": "Laminar motion is relatively orderly compared with turbulence."
+    },
+
+    {
+      "question": "Under ideal horizontal Bernoulli conditions, an increase in speed is accompanied by...",
+      "optionA": "A decrease in static pressure",
+      "optionB": "A guaranteed increase in static pressure",
+      "optionC": "No possible pressure change",
+      "optionD": "A change in fluid mass",
+      "correctAnswer": "A",
+      "explanation": "The pressure term decreases as kinetic energy per volume increases."
+    },
+
+    {
+      "question": "What is ideal outflow speed from a hole 5 m below a large tank surface?",
+      "optionA": "5 m/s",
+      "optionB": "49 m/s",
+      "optionC": "About 9.9 m/s",
+      "optionD": "About 0.5 m/s",
+      "correctAnswer": "C",
+      "explanation": "v = √(2gh) = √(98.1) ≈ 9.9 m/s."
+    },
+
+    {
+      "question": "In Poiseuille flow, doubling pipe radius at fixed pressure difference changes Q by...",
+      "optionA": "A factor of 2",
+      "optionB": "A factor of 4",
+      "optionC": "A factor of 8",
+      "optionD": "A factor of 16",
+      "correctAnswer": "D",
+      "explanation": "Flow scales with r⁴ in the stated laminar model."
+    },
+
+    {
+      "question": "What does Reynolds number compare?",
+      "optionA": "Pressure with temperature",
+      "optionB": "Inertial with viscous effects",
+      "optionC": "Mass with volume only",
+      "optionD": "Lift with weight only",
+      "correctAnswer": "B",
+      "explanation": "Re is a dimensionless ratio of inertia to viscosity."
+    },
+
+    {
+      "question": "In a quadratic drag model, doubling speed changes drag force by...",
+      "optionA": "A factor of 4",
+      "optionB": "A factor of 2",
+      "optionC": "No change",
+      "optionD": "A factor of 8",
+      "correctAnswer": "A",
+      "explanation": "Fd is proportional to v² under fixed coefficients."
+    },
+
+    {
+      "question": "Why should real pipe design include friction losses?",
+      "optionA": "Fluids have no mass",
+      "optionB": "Bernoulli always predicts zero flow",
+      "optionC": "Viscosity dissipates mechanical energy",
+      "optionD": "Hydrostatic pressure never changes",
+      "correctAnswer": "C",
+      "explanation": "Real flows experience viscous dissipation and pressure losses."
+    }
+  ]
+}
