@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_004",
+  "lessonNumber": 4,
+  "lessonTitle": "Motion and Kinematics",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Learn to describe one- and two-dimensional motion using position, displacement, velocity, acceleration, graphs, constant-acceleration equations, and projectile trajectories.",
+  "lessonImage": "",
+
+  "section1Title": "Kinematics: Describing Motion",
+  "section1Content": "Kinematics describes how objects move without first asking which forces cause the motion. It uses position, displacement, velocity, acceleration, and time to describe trajectories. A motion model begins by identifying the object, reference frame, and interval of interest. Treating a car as a point object may work for a long journey, but not when studying how it rotates while parking. The aim is to turn an observed movement into quantities that can be compared and predicted.",
+  "section1Example": "A cyclist passes three roadside markers at recorded times. Those observations can describe the journey even before considering pedaling forces or friction.",
+
+  "section2Title": "Position, Origin, and Reference Frame",
+  "section2Content": "Position specifies an object’s location relative to a chosen origin and axes. In one dimension it can be represented by x; in two or three dimensions it is a position vector. Changing the origin changes coordinate values but not the physical separation of two objects. A consistent frame is essential when comparing measurements. Time coordinates must also refer to a common clock convention.",
+  "section2Example": "If a runner stands 12 m east of a starting line, x = +12 m when the line is the origin and east is positive; choosing another origin changes x.",
+
+  "section3Title": "Distance and Displacement",
+  "section3Content": "Distance is the total length of a path and is a nonnegative scalar. Displacement is the vector from initial to final position, independent of the route taken. In one dimension, Δx = xfinal − xinitial; its sign indicates direction. Distance can exceed displacement magnitude, but cannot be smaller than it. Confusing the two leads to errors when a journey includes a return trip.",
+  "section3Example": "A student walks 30 m east and then 10 m west. The distance is 40 m, while displacement is 20 m east.",
+
+  "section4Title": "Average Speed and Average Velocity",
+  "section4Content": "Average speed equals total distance divided by elapsed time. Average velocity equals displacement divided by elapsed time, so it has direction. Both use SI units of m/s, but they answer different questions. Average speed is never negative; a velocity component may be negative depending on axes. An average cannot reveal all changes during the interval.",
+  "section4Example": "A runner completes a 400 m lap in 80 s. Average speed is 5 m/s, but average velocity is zero because the runner returns to the start.",
+
+  "section5Title": "Instantaneous Velocity and Tangent Slope",
+  "section5Content": "Instantaneous velocity describes motion at a particular moment. Mathematically, in one dimension it is the derivative v = dx/dt, the limiting slope of a position-time graph over very short intervals. A speedometer approximates instantaneous speed, which is the magnitude of velocity. The slope can be positive, negative, or zero. A horizontal position graph indicates rest during that interval.",
+  "section5Example": "If a position-time curve becomes steeper with time, the object’s velocity magnitude may be increasing even when the graph itself remains smooth.",
+
+  "section6Title": "Acceleration and Changes in Velocity",
+  "section6Content": "Acceleration measures the rate at which velocity changes: average acceleration aavg = Δv/Δt, with units m/s². Acceleration can arise from a change in speed, direction, or both. A negative acceleration component does not always mean slowing down; it means acceleration points toward the negative axis. An object moving in the negative direction can speed up with negative acceleration.",
+  "section6Example": "A car moving east changes velocity from 4 m/s to 10 m/s in 3 s. Its average acceleration is (10 − 4)/3 = 2 m/s² east.",
+
+  "section7Title": "Position-Time Graphs",
+  "section7Content": "A position-time graph places time on the horizontal axis and position on the vertical axis. Its slope represents velocity, not acceleration. A straight line indicates constant velocity; a curved line indicates changing velocity. A graph crossing the position axis origin is not necessarily an object stopping. The axes and signs must be read before interpreting motion.",
+  "section7Example": "A line rising from x = 2 m at t = 0 to x = 14 m at t = 4 s represents a constant velocity of +3 m/s.",
+
+  "section8Title": "Velocity-Time Graphs",
+  "section8Content": "On a velocity-time graph, slope gives acceleration and signed area between the curve and time axis gives displacement. Area below the axis counts negatively when positive direction is upward on the velocity axis. The graph may cross zero as an object reverses direction. The total distance instead requires adding the magnitudes of positive and negative areas.",
+  "section8Example": "A constant velocity of −3 m/s for 4 s gives displacement −12 m, although the object travels a distance of 12 m.",
+
+  "section9Title": "Acceleration-Time Graphs",
+  "section9Content": "The area under an acceleration-time graph gives the change in velocity over the interval. A constant positive acceleration appears as a horizontal line above zero, while zero acceleration means constant velocity, not necessarily rest. If acceleration varies, the signed area still determines Δv. Position cannot be read directly from an acceleration graph without additional information.",
+  "section9Example": "An acceleration of +2 m/s² maintained for 5 s changes velocity by +10 m/s regardless of the initial velocity.",
+
+  "section10Title": "Equations for Constant Acceleration",
+  "section10Content": "For motion along one axis with constant acceleration, useful relations include v = v0 + at, Δx = v0t + (1/2)at², and v² = v0² + 2aΔx. Each equation has assumptions: acceleration must remain constant over the chosen interval and all signed quantities must use one axis convention. Selecting an equation is easier after listing knowns and unknowns.",
+  "section10Example": "A cart starting from rest with a = 2 m/s² travels Δx = (1/2)(2)(3²) = 9 m in 3 s.",
+
+  "section11Title": "Free Fall Near Earth",
+  "section11Content": "Near Earth’s surface, an object in free fall accelerates downward at approximately g = 9.81 m/s² when air resistance is negligible. Choosing upward positive gives a = −g. Mass does not change ideal free-fall acceleration, although drag makes real falling objects behave differently. Free fall can include upward motion after an object is thrown: gravity continues acting downward throughout.",
+  "section11Example": "A ball released from rest falls approximately (1/2)(9.81)(2²) = 19.6 m in 2 s if air resistance is ignored.",
+
+  "section12Title": "Vertical Launches and Turning Points",
+  "section12Content": "An object thrown vertically upward slows as its upward velocity decreases under downward gravitational acceleration. At its highest point, vertical velocity is momentarily zero, but acceleration remains downward. On the way down, the velocity reverses sign if upward is positive. The same constant-acceleration equations apply before and after the turning point when drag is negligible.",
+  "section12Example": "A ball launched upward at 19.6 m/s reaches its highest point after about 2.0 s, because 0 = 19.6 − 9.81t.",
+
+  "section13Title": "Projectile Motion in Two Dimensions",
+  "section13Content": "Projectile motion combines horizontal and vertical motion. With negligible air resistance and a uniform gravitational field, horizontal acceleration is zero while vertical acceleration is −g. Initial velocity is resolved into components: vx0 = v0 cos θ and vy0 = v0 sin θ. The resulting path is parabolic under these assumptions. The two components share the same elapsed time but follow different equations.",
+  "section13Example": "A ball launched at 10 m/s at 30° has initial horizontal velocity about 8.66 m/s and vertical velocity 5.0 m/s.",
+
+  "section14Title": "Relative Motion and Moving Observers",
+  "section14Content": "Motion depends on the observer’s reference frame. In classical kinematics, positions and velocities in frames moving at constant relative velocity can be related by simple subtraction or addition. Relative velocity must be treated as a vector. A passenger can appear stationary to another passenger yet move rapidly relative to the road. These classical transformations work well at everyday speeds.",
+  "section14Example": "A person walks forward at 1.5 m/s inside a train moving at 20 m/s relative to the ground, so their ground speed is about 21.5 m/s in the same direction.",
+
+  "section15Title": "Solving Kinematics Problems and Checking Results",
+  "section15Content": "A reliable method begins with a diagram, axis choice, units, and a list of known and unknown quantities. Identify whether acceleration is constant before using standard equations. Separate horizontal and vertical components when necessary, and keep signs consistent. After solving, check units, physical plausibility, and limiting cases. A negative answer may be a meaningful direction rather than a mistake.",
+  "section15Example": "For a braking car, choosing forward positive gives negative acceleration. The calculated stopping distance should be positive and increase when the initial speed is larger.",
+
+  "quiz": [
+    {
+      "question": "What does kinematics primarily describe?",
+      "optionA": "The chemical composition of objects",
+      "optionB": "Motion without first analyzing its causes",
+      "optionC": "Only electric forces",
+      "optionD": "Only heat transfer",
+      "correctAnswer": "B",
+      "explanation": "Kinematics describes position, velocity, and acceleration over time."
+    },
+
+    {
+      "question": "What changes if the position origin is moved?",
+      "optionA": "Coordinate values",
+      "optionB": "The object’s mass",
+      "optionC": "The elapsed time",
+      "optionD": "The physical distance between two fixed points",
+      "correctAnswer": "A",
+      "explanation": "Coordinates depend on the origin, but separations do not."
+    },
+
+    {
+      "question": "A person walks 8 m east and 3 m west. What is the displacement?",
+      "optionA": "11 m east",
+      "optionB": "11 m west",
+      "optionC": "5 m east",
+      "optionD": "5 m west",
+      "correctAnswer": "C",
+      "explanation": "Net displacement is 8 − 3 = 5 m east."
+    },
+
+    {
+      "question": "A runner finishes one complete lap at the starting point. Average velocity is...",
+      "optionA": "Equal to average speed",
+      "optionB": "Always negative",
+      "optionC": "Equal to lap distance",
+      "optionD": "Zero",
+      "correctAnswer": "D",
+      "explanation": "Total displacement is zero over the lap."
+    },
+
+    {
+      "question": "What does the slope of a position-time graph represent?",
+      "optionA": "Acceleration",
+      "optionB": "Velocity",
+      "optionC": "Distance",
+      "optionD": "Force",
+      "correctAnswer": "B",
+      "explanation": "Instantaneous slope gives velocity."
+    },
+
+    {
+      "question": "Velocity changes from 2 to 14 m/s in 4 s. Average acceleration is...",
+      "optionA": "3 m/s²",
+      "optionB": "4 m/s²",
+      "optionC": "12 m/s²",
+      "optionD": "16 m/s²",
+      "correctAnswer": "A",
+      "explanation": "(14 − 2)/4 = 3 m/s²."
+    },
+
+    {
+      "question": "A straight position-time line with positive slope indicates...",
+      "optionA": "Increasing acceleration",
+      "optionB": "Negative velocity",
+      "optionC": "Constant positive velocity",
+      "optionD": "Zero displacement",
+      "correctAnswer": "C",
+      "explanation": "Constant slope corresponds to constant velocity."
+    },
+
+    {
+      "question": "What does signed area under a velocity-time graph give?",
+      "optionA": "Speed",
+      "optionB": "Acceleration",
+      "optionC": "Jerk",
+      "optionD": "Displacement",
+      "correctAnswer": "D",
+      "explanation": "The time integral of velocity is displacement."
+    },
+
+    {
+      "question": "What does area under an acceleration-time graph give?",
+      "optionA": "Distance",
+      "optionB": "Change in velocity",
+      "optionC": "Position",
+      "optionD": "Average speed",
+      "correctAnswer": "B",
+      "explanation": "Integrating acceleration over time gives velocity change."
+    },
+
+    {
+      "question": "Starting from rest with a = 4 m/s² for 2 s, displacement is...",
+      "optionA": "8 m",
+      "optionB": "4 m",
+      "optionC": "16 m",
+      "optionD": "2 m",
+      "correctAnswer": "A",
+      "explanation": "Δx = 0.5 × 4 × 2² = 8 m."
+    },
+
+    {
+      "question": "Ignoring air resistance, which statement about free fall is correct?",
+      "optionA": "Heavier objects always accelerate more",
+      "optionB": "Acceleration is upward",
+      "optionC": "Acceleration is about 9.81 m/s² downward near Earth",
+      "optionD": "Velocity must always be downward",
+      "correctAnswer": "C",
+      "explanation": "Gravity produces nearly uniform downward acceleration near Earth."
+    },
+
+    {
+      "question": "At the top of a vertical throw, what is true?",
+      "optionA": "Both velocity and acceleration are zero",
+      "optionB": "Acceleration points upward",
+      "optionC": "Speed is maximum",
+      "optionD": "Velocity is zero but acceleration remains downward",
+      "correctAnswer": "D",
+      "explanation": "The turning point has zero instantaneous velocity but nonzero gravitational acceleration."
+    },
+
+    {
+      "question": "In ideal projectile motion, horizontal acceleration is...",
+      "optionA": "Equal to g",
+      "optionB": "Zero",
+      "optionC": "Always increasing",
+      "optionD": "Opposite horizontal velocity",
+      "correctAnswer": "B",
+      "explanation": "With no air drag, gravity acts vertically only."
+    },
+
+    {
+      "question": "A passenger walks 2 m/s forward in a train moving 15 m/s forward. Ground speed is...",
+      "optionA": "17 m/s",
+      "optionB": "13 m/s",
+      "optionC": "30 m/s",
+      "optionD": "7.5 m/s",
+      "correctAnswer": "A",
+      "explanation": "Classical velocities add in the same direction."
+    },
+
+    {
+      "question": "Before applying constant-acceleration equations, what should be checked?",
+      "optionA": "The color of the object",
+      "optionB": "That displacement is always positive",
+      "optionC": "That acceleration is approximately constant",
+      "optionD": "That initial velocity is zero",
+      "correctAnswer": "C",
+      "explanation": "Those equations require constant acceleration during the interval."
+    }
+  ]
+}
