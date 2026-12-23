@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_016",
+  "lessonNumber": 16,
+  "lessonTitle": "Oscillations and Waves",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Understand periodic motion, harmonic oscillators, damping, resonance, wave propagation, interference, standing waves, and dispersion through worked examples.",
+  "lessonImage": "",
+
+  "section1Title": "Oscillatory Motion and Equilibrium",
+  "section1Content": "An oscillation is repeated motion around a stable equilibrium position. Displacement is measured relative to equilibrium, while amplitude is the maximum magnitude of displacement. A restoring influence tends to return the system toward equilibrium; inertia carries it past that point. Oscillations occur in springs, pendulums, electrical circuits, and vibrating structures. Periodic motion repeats after a fixed period, but not every oscillation is perfectly periodic because friction and disturbances can change its amplitude or timing.",
+  "section1Example": "A mass moves between x = −0.08 m and x = +0.08 m around x = 0. Its amplitude is 0.08 m and its total travel during one full cycle is 0.32 m.",
+
+  "section2Title": "Period, Frequency, and Angular Frequency",
+  "section2Content": "The period T is the time required for one cycle; frequency f is cycles per second, measured in hertz. They satisfy f = 1/T. Angular frequency ω = 2πf = 2π/T expresses how rapidly oscillation phase changes, in radians per second. Distinguish angular frequency from the angular velocity of a rotating body, even though both share units. Counting multiple cycles and dividing by their number often improves the precision of period measurements.",
+  "section2Example": "A pendulum completes 20 oscillations in 40 s. T = 40/20 = 2 s, f = 0.5 Hz, and ω ≈ 3.14 rad/s.",
+
+  "section3Title": "Simple Harmonic Motion",
+  "section3Content": "Simple harmonic motion (SHM) occurs when acceleration is proportional to displacement and directed toward equilibrium: a = −ω²x. Its displacement can be written x(t) = A cos(ωt + φ), with phase φ setting the starting point. Velocity and acceleration vary continuously rather than remaining constant. The sinusoidal model works for systems with an approximately linear restoring force and small disturbances; large deformations often introduce nonlinear behavior.",
+  "section3Example": "For x(t) = 0.05 cos(4t) in SI units, amplitude is 0.05 m, angular frequency is 4 rad/s, and acceleration at x = 0.05 m is −0.8 m/s².",
+
+  "section4Title": "Velocity, Acceleration, and Phase",
+  "section4Content": "Differentiating x = A cos(ωt + φ) gives v = −Aω sin(ωt + φ) and a = −Aω² cos(ωt + φ). Speed is greatest at equilibrium, where displacement and restoring acceleration are zero. At turning points, velocity is momentarily zero and acceleration magnitude is greatest. Displacement and velocity differ in phase by a quarter cycle. This relationship helps interpret motion sensors and distinguish a pause at a turning point from a state of rest.",
+  "section4Example": "For amplitude 0.10 m and ω = 5 rad/s, maximum speed is Aω = 0.50 m/s and maximum acceleration magnitude is Aω² = 2.5 m/s².",
+
+  "section5Title": "Mass-Spring Oscillators",
+  "section5Content": "For an ideal spring obeying Hooke’s law F = −kx, Newton’s law gives m d²x/dt² = −kx and ω = √(k/m). Therefore T = 2π√(m/k). A larger mass oscillates more slowly, while a stiffer spring oscillates more quickly. In the ideal model, period does not depend on amplitude. The model assumes negligible damping, a massless spring, and displacements within the elastic range.",
+  "section5Example": "A 0.50 kg mass on a 200 N/m spring has ω = √(200/0.50) = 20 rad/s and T ≈ 0.314 s.",
+
+  "section6Title": "Pendulums and the Small-Angle Approximation",
+  "section6Content": "A simple pendulum consists of a point mass suspended by a light string of length L. Its exact restoring torque involves sin θ; for small angles measured in radians, sin θ ≈ θ, giving approximate SHM with T = 2π√(L/g). Period depends mainly on length and local gravity, not bob mass. At larger amplitudes the period increases and the small-angle formula loses accuracy. Air resistance and pivot friction also alter real motion.",
+  "section6Example": "A pendulum of length 1.0 m near Earth has T ≈ 2π√(1/9.81) ≈ 2.01 s for small swings.",
+
+  "section7Title": "Energy Exchange in Oscillators",
+  "section7Content": "An ideal mass-spring oscillator continuously exchanges kinetic energy K = mv²/2 and elastic potential energy U = kx²/2. Their sum E = kA²/2 stays constant without damping. At maximum displacement, energy is entirely potential; at equilibrium, it is entirely kinetic. This energy perspective explains why the mass reverses direction at the endpoints without requiring a separate impulse. For real systems, some mechanical energy is dissipated into heat and sound.",
+  "section7Example": "A spring with k = 100 N/m and amplitude 0.20 m stores E = (1/2)(100)(0.20)² = 2 J. At equilibrium, kinetic energy is 2 J in the ideal model.",
+
+  "section8Title": "Damping and Energy Dissipation",
+  "section8Content": "Damping removes mechanical energy from an oscillator, commonly through friction or drag. For linear viscous damping, m x″ + b x′ + kx = 0. Weak damping produces oscillations whose amplitude decays approximately exponentially; critical damping returns a displaced system to equilibrium as quickly as possible without oscillating, while overdamping returns more slowly. Damping affects the frequency as well as amplitude. Its practical purpose may be to suppress vibrations rather than sustain motion.",
+  "section8Example": "A car suspension uses a damper to prevent repeated bouncing after a bump. A spring alone would allow much longer oscillations.",
+
+  "section9Title": "Driven Oscillations and Resonance",
+  "section9Content": "A periodic external force can drive an oscillator. In steady state, response amplitude depends on driving frequency, natural frequency, and damping. Resonance occurs near the natural frequency, where energy transfer can be especially effective; damping limits the peak amplitude. The frequency of maximum displacement is not always exactly the undamped natural frequency. Resonance is useful in instruments and sensors but can create dangerous vibration in machinery and structures.",
+  "section9Example": "Pushing a playground swing at roughly its natural rhythm increases its amplitude much more effectively than irregularly timed pushes.",
+
+  "section10Title": "Waves as Traveling Disturbances",
+  "section10Content": "A wave is a disturbance that propagates through space or a medium, transporting energy and momentum without requiring net transport of material over long distances. Mechanical waves require matter, while electromagnetic waves can propagate in vacuum. In a traveling wave, individual medium particles often oscillate around equilibrium as the disturbance advances. Wave speed depends on medium properties, not on how far an individual particle travels during a cycle.",
+  "section10Example": "A floating cork moves mostly up and down as a small water wave passes; the wave crest travels onward while the cork remains near its original location.",
+
+  "section11Title": "Wavelength, Speed, and Wave Equation",
+  "section11Content": "Wavelength λ is the spatial distance between equivalent points in successive cycles; frequency f is cycles per second. A periodic wave moving at speed v satisfies v = fλ. A sinusoidal wave can be written y(x,t) = A sin(kx − ωt + φ), where wave number k = 2π/λ and ω = 2πf. The sign between kx and ωt indicates travel direction. This model assumes a coherent periodic disturbance and constant propagation speed.",
+  "section11Example": "A wave with frequency 5 Hz and wavelength 0.80 m travels at v = 5 × 0.80 = 4.0 m/s.",
+
+  "section12Title": "Transverse and Longitudinal Waves",
+  "section12Content": "In transverse waves, medium displacement is perpendicular to propagation; in longitudinal waves, displacement is parallel to propagation. Waves on a stretched string are approximately transverse, while sound in air consists primarily of longitudinal pressure and density variations. Some systems support both types, and surface waves can combine motions. Polarization is a distinctive property of transverse waves, describing the orientation of their oscillations. Classifying a wave requires identifying what physically oscillates.",
+  "section12Example": "A slinky stretched horizontally can carry compressions along its length when pushed forward and backward, creating a longitudinal pulse.",
+
+  "section13Title": "Superposition and Interference",
+  "section13Content": "When a medium behaves linearly, overlapping wave displacements add algebraically. In-phase waves reinforce one another (constructive interference), while waves out of phase by half a cycle can cancel (destructive interference). Interference patterns require attention to phase difference, which can arise from path length and source timing. Cancellation of displacement at one point does not mean energy has vanished; energy is redistributed through the interference field. Nonlinear waves may not obey simple superposition.",
+  "section13Example": "Two equal pulses of +2 cm and −2 cm overlap momentarily on a string. The net displacement at their overlap is 0 cm, and the pulses continue afterward in an ideal linear medium.",
+
+  "section14Title": "Standing Waves and Boundary Conditions",
+  "section14Content": "A standing wave forms when waves of the same frequency traveling in opposite directions superpose. Nodes remain at zero displacement, while antinodes oscillate with maximum amplitude. For a string fixed at both ends, allowed wavelengths are λ_n = 2L/n and frequencies f_n = nv/(2L), where n = 1,2,3,... . Boundary conditions determine which patterns are possible. Standing waves underlie musical strings, resonant cavities, and vibration modes in structures.",
+  "section14Example": "A 1.2 m string with wave speed 120 m/s has fundamental frequency f₁ = 120/(2 × 1.2) = 50 Hz; its second harmonic is 100 Hz.",
+
+  "section15Title": "Wave Intensity, Dispersion, and Limits",
+  "section15Content": "Wave intensity is power transferred per unit area. For many linear waves, intensity scales with the square of amplitude, so doubling amplitude can quadruple intensity when other conditions stay fixed. Dispersion occurs when different frequencies travel at different speeds, causing wave packets to spread. In nondispersive media, the wave shape can travel without that frequency-dependent spreading. Real waves may also attenuate through absorption, geometric spreading, or scattering. Distinguishing these effects is essential when interpreting signals.",
+  "section15Example": "If wave intensity is proportional to amplitude squared, increasing amplitude from 1 mm to 3 mm multiplies intensity by 9, provided the same medium and frequency conditions apply.",
+
+  "quiz": [
+    {
+      "question": "What is the amplitude of an oscillator?",
+      "optionA": "Distance traveled in a cycle",
+      "optionB": "Maximum displacement from equilibrium",
+      "optionC": "Number of cycles per second",
+      "optionD": "Speed at equilibrium",
+      "correctAnswer": "B",
+      "explanation": "Amplitude measures the largest displacement from the equilibrium position."
+    },
+    {
+      "question": "An oscillator has period 0.25 s. Its frequency is:",
+      "optionA": "0.25 Hz",
+      "optionB": "2 Hz",
+      "optionC": "4 Hz",
+      "optionD": "8 Hz",
+      "correctAnswer": "C",
+      "explanation": "Frequency is the reciprocal of period: 1/0.25 = 4 Hz."
+    },
+    {
+      "question": "In SHM, acceleration is:",
+      "optionA": "Constant and positive",
+      "optionB": "Proportional to displacement and opposite in direction",
+      "optionC": "Always zero",
+      "optionD": "Proportional to velocity",
+      "correctAnswer": "B",
+      "explanation": "The defining relation is a = −ω²x."
+    },
+    {
+      "question": "Where is speed greatest in ideal SHM?",
+      "optionA": "At turning points",
+      "optionB": "At equilibrium",
+      "optionC": "At all positions equally",
+      "optionD": "Only when acceleration is largest",
+      "correctAnswer": "B",
+      "explanation": "The oscillator passes equilibrium with its maximum kinetic energy."
+    },
+    {
+      "question": "If spring stiffness quadruples while mass stays fixed, period becomes:",
+      "optionA": "Twice as long",
+      "optionB": "Half as long",
+      "optionC": "Four times as long",
+      "optionD": "Unchanged",
+      "correctAnswer": "B",
+      "explanation": "T is inversely proportional to the square root of k."
+    },
+    {
+      "question": "For small angles, doubling pendulum length changes period by:",
+      "optionA": "A factor of 2",
+      "optionB": "A factor of √2",
+      "optionC": "A factor of 1/2",
+      "optionD": "No change",
+      "correctAnswer": "B",
+      "explanation": "Period scales as √L."
+    },
+    {
+      "question": "At the turning point of an ideal spring oscillator, which is true?",
+      "optionA": "Kinetic energy is maximum",
+      "optionB": "Elastic potential energy is maximum",
+      "optionC": "Total energy is zero",
+      "optionD": "Acceleration is zero",
+      "correctAnswer": "B",
+      "explanation": "The oscillator is momentarily at rest with maximum spring deformation."
+    },
+    {
+      "question": "What does critical damping achieve in a linear oscillator?",
+      "optionA": "Largest sustained oscillation",
+      "optionB": "Fastest nonoscillatory return to equilibrium",
+      "optionC": "Infinite energy",
+      "optionD": "Zero restoring force",
+      "correctAnswer": "B",
+      "explanation": "Critical damping is the boundary between oscillatory and overdamped response."
+    },
+    {
+      "question": "What mainly limits the amplitude of a resonantly driven real oscillator?",
+      "optionA": "The calendar date",
+      "optionB": "Damping and energy losses",
+      "optionC": "The absence of a restoring force",
+      "optionD": "The number of units used",
+      "correctAnswer": "B",
+      "explanation": "Dissipation prevents unlimited growth under steady forcing."
+    },
+    {
+      "question": "Which statement is generally true of a traveling wave?",
+      "optionA": "It must transport all medium particles with it",
+      "optionB": "It transfers energy through a disturbance",
+      "optionC": "It can never change direction",
+      "optionD": "It has no wavelength",
+      "correctAnswer": "B",
+      "explanation": "A wave carries a propagating disturbance and energy."
+    },
+    {
+      "question": "A 10 Hz wave travels at 30 m/s. Its wavelength is:",
+      "optionA": "0.33 m",
+      "optionB": "3 m",
+      "optionC": "20 m",
+      "optionD": "300 m",
+      "correctAnswer": "B",
+      "explanation": "λ = v/f = 30/10 = 3 m."
+    },
+    {
+      "question": "In a longitudinal mechanical wave, particles oscillate:",
+      "optionA": "Perpendicular to propagation",
+      "optionB": "Parallel to propagation",
+      "optionC": "Only in circles",
+      "optionD": "Not at all",
+      "correctAnswer": "B",
+      "explanation": "Compression and rarefaction arise from motion along the direction of travel."
+    },
+    {
+      "question": "Two equal waves differing in phase by π radians interfere:",
+      "optionA": "Constructively",
+      "optionB": "Destructively",
+      "optionC": "Without overlapping",
+      "optionD": "Only in vacuum",
+      "correctAnswer": "B",
+      "explanation": "A half-cycle phase difference makes their displacements oppose each other."
+    },
+    {
+      "question": "For a string fixed at both ends, the fundamental wavelength is:",
+      "optionA": "L/2",
+      "optionB": "L",
+      "optionC": "2L",
+      "optionD": "4L",
+      "correctAnswer": "C",
+      "explanation": "The fundamental contains half a wavelength along the string, so λ₁ = 2L."
+    },
+    {
+      "question": "In a dispersive medium, which property varies with frequency?",
+      "optionA": "Propagation speed",
+      "optionB": "Number of seconds per minute",
+      "optionC": "Definition of amplitude",
+      "optionD": "SI unit of energy",
+      "correctAnswer": "A",
+      "explanation": "Dispersion means different frequency components propagate at different phase speeds."
+    }
+  ]
+}
