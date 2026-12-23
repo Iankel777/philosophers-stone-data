@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_007",
+  "lessonNumber": 7,
+  "lessonTitle": "Momentum and Collisions",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Explore momentum, impulse, conservation laws, elastic and inelastic collisions, recoil, two-dimensional impacts, and applications in safety and sports.",
+  "lessonImage": "",
+
+  "section1Title": "Linear Momentum and Its Physical Meaning",
+  "section1Content": "Linear momentum describes motion by combining mass and velocity: p = mv. It is a vector measured in kg·m/s, so two objects with equal momentum magnitudes can have opposite momenta if they travel in opposite directions. Unlike kinetic energy, momentum depends linearly on velocity, and its sign or direction matters whenever objects interact. Momentum is especially useful for collisions and explosions because forces may change rapidly while the total momentum of a suitably isolated system remains predictable. A large slow vehicle and a small fast object can have the same momentum even though their kinetic energies differ. The momentum of a collection of objects is the vector sum of their individual momenta, not the sum of their speeds.",
+  "section1Example": "A 1,500 kg car traveling east at 20 m/s has momentum 30,000 kg·m/s east. A 3,000 kg truck at 10 m/s east has the same momentum, although the car has more kinetic energy.",
+
+  "section2Title": "Newton’s Second Law in Momentum Form",
+  "section2Content": "The most general classical statement of Newton’s second law for a particle is Fnet = dp/dt: net external force equals the rate of change of momentum. For constant mass, this reduces to Fnet = ma because p = mv. The momentum form makes clear that a force changes a vector quantity, which may involve direction, speed, or both. For systems that exchange mass, care is required to account for momentum carried across the boundary; simply inserting a changing mass into F = ma is not sufficient. In collision problems, forces are often difficult to measure moment by moment, but the total change in momentum can be inferred from initial and final velocities.",
+  "section2Example": "A 2 kg ball moving right at 4 m/s has momentum 8 kg·m/s. If its velocity becomes 1 m/s right, the momentum change is −6 kg·m/s, indicating a net impulse toward the left.",
+
+  "section3Title": "Impulse and Force Acting Over Time",
+  "section3Content": "Impulse is the accumulated effect of a force during a time interval: J = ∫F dt. For constant force, J = FΔt; in all cases, net impulse equals change in momentum, Jnet = Δp. Impulse has units N·s, equivalent to kg·m/s, and is a vector. A large force acting briefly and a smaller force acting longer can produce the same momentum change. This is why time matters in cushioning, catching, and impact design. The relation does not by itself tell us how force varies during contact or whether an object is damaged.",
+  "section3Example": "A 0.20 kg ball changes velocity from 10 m/s right to 5 m/s left. Its momentum change is 0.20(−5 − 10) = −3.0 N·s, so the net impulse is 3.0 N·s left.",
+
+  "section4Title": "Force-Time Graphs and Average Impact Force",
+  "section4Content": "On a force-versus-time graph, the signed area under the curve represents impulse. A narrow high peak and a wider low peak may have equal area, meaning equal momentum changes. Average force over the contact interval is Favg = Δp/Δt, but the peak force can be considerably larger than the average. Impact safety depends on peak loading, body mechanics, contact area, and material behavior, not merely total impulse. For a fixed momentum change, increasing stopping time generally reduces the magnitude of average force.",
+  "section4Example": "A helmet liner lengthens the time over which a moving head slows. If momentum changes by 6 kg·m/s over 0.03 s instead of 0.01 s, average force magnitude falls from 600 N to 200 N in this simplified comparison.",
+
+  "section5Title": "Systems, Internal Forces, and External Impulse",
+  "section5Content": "A system is a chosen collection of objects. Forces between objects inside it are internal, while forces from outside are external. Newton’s third-law pairs give equal and opposite internal impulses, so they cancel when the total momentum of the system is calculated. The change in total system momentum therefore equals the net external impulse. A system need not be completely force-free for momentum to be approximately conserved: external impulse may be negligible during a very short collision. Choosing the boundary correctly is the foundation of every conservation argument.",
+  "section5Example": "Two skaters push apart on nearly frictionless ice. Their mutual forces are internal to the two-skater system, so the system’s total horizontal momentum remains approximately unchanged.",
+
+  "section6Title": "Conservation of Linear Momentum",
+  "section6Content": "When net external impulse is zero, total linear momentum before an interaction equals total linear momentum afterward: Σpinitial = Σpfinal. This is a vector equation and must be applied separately along independent axes. Momentum can move between objects while the total remains fixed. Conservation does not require kinetic energy to remain constant, and it can apply during highly deforming impacts. The statement is most useful when initial and final states are known but collision forces are complicated. In real experiments, friction and other external effects must be estimated before claiming exact conservation.",
+  "section6Example": "A 2 kg cart moving right at 3 m/s hits a stationary 1 kg cart and they stick. Their final speed is (2 × 3)/(2 + 1) = 2 m/s right, if external horizontal impulse is negligible.",
+
+  "section7Title": "Center of Mass and System Motion",
+  "section7Content": "The center of mass is the mass-weighted average position of a system. Its velocity is related to total momentum by Ptotal = MvCM for constant total mass. Internal forces may change how components move relative to one another, but they cannot change the center-of-mass momentum without an external impulse. This helps separate the motion of an entire system from the relative motion occurring during a collision. The center of mass can lie outside the material of an object, as for a ring.",
+  "section7Example": "Two people of equal mass move in opposite directions at equal speeds on ice. Their total momentum is zero, so the center of mass remains stationary even while both people move.",
+
+  "section8Title": "Elastic Collisions and Kinetic Energy",
+  "section8Content": "In an ideal elastic collision, both total momentum and total kinetic energy are conserved. Elastic does not mean objects must be made of rubber; it describes the energy accounting of the interaction. In one-dimensional collisions, these two conservation equations can determine final velocities when masses and initial velocities are known. Real collisions are rarely perfectly elastic because some energy becomes heat, sound, or deformation. For equal masses in a one-dimensional ideal elastic collision, an initially moving object can transfer its velocity to an initially stationary one.",
+  "section8Example": "Two identical carts collide head-on on a low-friction track. If one initially moves right at 2 m/s and the other is stationary, an ideal elastic collision leaves the first at rest and the second moving right at 2 m/s.",
+
+  "section9Title": "Inelastic Collisions and Energy Transformation",
+  "section9Content": "An inelastic collision conserves total momentum when external impulse is negligible, but kinetic energy decreases as some energy changes into deformation, heat, sound, or internal motion. The lost kinetic energy is not destroyed, so total energy conservation still holds. The word inelastic does not specify how much kinetic energy is transformed. Solving such collisions generally begins with momentum conservation, followed by an energy comparison to determine the change in kinetic energy.",
+  "section9Example": "A 1 kg cart at 4 m/s collides with a stationary 1 kg cart and they move together at 2 m/s. Kinetic energy falls from 8 J to 4 J, while momentum stays 4 kg·m/s.",
+
+  "section10Title": "Perfectly Inelastic Collisions",
+  "section10Content": "A perfectly inelastic collision is one in which colliding objects stick together and share a common velocity immediately after impact. For two objects in one dimension, vf = (m1v1 + m2v2)/(m1 + m2) when external impulse is negligible. This is a limiting case of maximum kinetic-energy loss for the given initial momenta and masses, not maximum loss of total energy. If initial momenta point in opposite directions, their signs must be included; adding speed magnitudes produces incorrect results.",
+  "section10Example": "A 3 kg cart moving right at 2 m/s sticks to a 1 kg cart moving left at 2 m/s. Their combined velocity is (6 − 2)/4 = 1 m/s right.",
+
+  "section11Title": "Recoil and Explosions",
+  "section11Content": "An explosion or recoil event can increase the kinetic energy of moving pieces by converting stored chemical, elastic, or other internal energy. Nevertheless, total momentum is conserved if external impulse is negligible. For a system initially at rest, fragments must have momenta whose vector sum is zero. A small fragment can leave rapidly while a larger fragment recoils more slowly because their momentum magnitudes balance. This principle underlies rocket propulsion, though a rocket must be analyzed as a system exchanging exhaust mass.",
+  "section11Example": "A 4 kg object at rest separates into a 1 kg piece moving east at 12 m/s and a 3 kg piece. The larger piece must move west at 4 m/s to preserve zero total momentum.",
+
+  "section12Title": "Two-Dimensional Collisions",
+  "section12Content": "In two dimensions, conservation of momentum provides separate equations for x and y components. A collision may change the directions of both objects, so vector diagrams and component calculations are essential. Momentum conservation alone gives two equations, which may be insufficient to determine every unknown velocity; additional information, such as angles or elastic energy conservation, may be required. Choosing axes aligned with a known initial velocity often simplifies the algebra.",
+  "section12Example": "A puck initially travels east, then two pucks separate toward northeast and southeast. Their north-south momentum components must cancel if initial vertical momentum was zero and external vertical impulse is negligible.",
+
+  "section13Title": "Coefficient of Restitution",
+  "section13Content": "The coefficient of restitution e describes the ratio of relative separation speed to relative approach speed along the line of impact. For a simple one-dimensional collision, e = (v2f − v1f)/(v1i − v2i) when the denominator is positive under the chosen ordering. Ideal elastic collisions have e = 1, while objects that stick have e = 0. Values between zero and one describe many ordinary impacts; unusual active or energetic interactions can lie outside that range. The coefficient is a model of collision behavior, not a universal material constant independent of conditions.",
+  "section13Example": "A ball approaches a stationary wall at 6 m/s and rebounds at 3 m/s along the same line. Its restitution coefficient relative to the wall is approximately 3/6 = 0.5.",
+
+  "section14Title": "Momentum in Safety and Sports",
+  "section14Content": "Momentum and impulse help explain protective equipment, vehicle crumple zones, catching techniques, and sporting collisions. Increasing stopping distance or time can reduce average force for a given momentum change, but design must also account for peak forces and injury mechanisms. Momentum conservation predicts the motion of interacting objects, while material mechanics and biomechanics determine how forces affect structures and people. These are complementary analyses, not interchangeable ones.",
+  "section14Example": "A baseball catcher moves the glove backward while receiving a fast ball, extending the stopping interval and reducing the average contact force compared with stopping it abruptly.",
+
+  "section15Title": "A Structured Method for Collision Problems",
+  "section15Content": "Start by identifying the objects, defining positive directions, and deciding whether the net external impulse is negligible. Record masses and signed initial velocities. Write momentum conservation separately along each axis, then add a kinetic-energy equation only if the collision is elastic or another condition justifies it. For sticking objects, use one common final velocity. After solving, check units, momentum balance, and whether kinetic energy behavior matches the stated collision type.",
+  "section15Example": "For two carts that stick, calculate final velocity from total initial momentum divided by combined mass; then compare initial and final kinetic energies to quantify energy transformed during impact.",
+
+  "quiz": [
+    {
+      "question": "Which expression gives linear momentum for a constant-mass object?",
+      "optionA": "p = mv²",
+      "optionB": "p = mv",
+      "optionC": "p = ma",
+      "optionD": "p = F/t",
+      "correctAnswer": "B",
+      "explanation": "Linear momentum equals mass multiplied by velocity."
+    },
+
+    {
+      "question": "What is the general classical momentum form of Newton’s second law?",
+      "optionA": "Fnet = dp/dt",
+      "optionB": "Fnet = p/t²",
+      "optionC": "Fnet = mv²",
+      "optionD": "Fnet = Δx/Δt",
+      "correctAnswer": "A",
+      "explanation": "Net force equals the time rate of change of momentum."
+    },
+
+    {
+      "question": "A 0.5 kg ball changes velocity from +6 to −2 m/s. Its impulse is...",
+      "optionA": "+4 N·s",
+      "optionB": "−2 N·s",
+      "optionC": "−4 N·s",
+      "optionD": "+8 N·s",
+      "correctAnswer": "C",
+      "explanation": "Δp = 0.5(−2 − 6) = −4 N·s."
+    },
+
+    {
+      "question": "What does area under a force-time graph represent?",
+      "optionA": "Power",
+      "optionB": "Displacement",
+      "optionC": "Kinetic energy",
+      "optionD": "Impulse",
+      "correctAnswer": "D",
+      "explanation": "Integrating force over time gives impulse."
+    },
+
+    {
+      "question": "Why do internal forces not change total system momentum?",
+      "optionA": "They are always zero",
+      "optionB": "Their impulses cancel in equal-and-opposite pairs",
+      "optionC": "They act only vertically",
+      "optionD": "They have no units",
+      "correctAnswer": "B",
+      "explanation": "Newton’s third-law internal interactions cancel in the system total."
+    },
+
+    {
+      "question": "When is total momentum conserved?",
+      "optionA": "When net external impulse is zero",
+      "optionB": "Only in elastic collisions",
+      "optionC": "Only when objects stick",
+      "optionD": "Only if kinetic energy is constant",
+      "correctAnswer": "A",
+      "explanation": "Momentum conservation depends on negligible net external impulse."
+    },
+
+    {
+      "question": "What is the momentum of a constant-mass system related to?",
+      "optionA": "Its temperature",
+      "optionB": "Its shape only",
+      "optionC": "Its center-of-mass velocity",
+      "optionD": "Its internal energy alone",
+      "correctAnswer": "C",
+      "explanation": "Ptotal = MvCM."
+    },
+
+    {
+      "question": "Which quantities are conserved in an ideal elastic collision of an isolated system?",
+      "optionA": "Only speed",
+      "optionB": "Only kinetic energy",
+      "optionC": "Neither momentum nor energy",
+      "optionD": "Momentum and kinetic energy",
+      "correctAnswer": "D",
+      "explanation": "Ideal elastic collisions conserve both."
+    },
+
+    {
+      "question": "What happens to kinetic energy in an ordinary inelastic collision?",
+      "optionA": "It must increase",
+      "optionB": "Some transforms into other energy forms",
+      "optionC": "It disappears from the universe",
+      "optionD": "It equals momentum",
+      "correctAnswer": "B",
+      "explanation": "Kinetic energy may become heat, sound, and deformation."
+    },
+
+    {
+      "question": "What defines a perfectly inelastic collision?",
+      "optionA": "Objects share a final velocity after sticking",
+      "optionB": "All kinetic energy is conserved",
+      "optionC": "Momentum is destroyed",
+      "optionD": "Objects must have equal masses",
+      "correctAnswer": "A",
+      "explanation": "Sticking produces a common post-collision velocity."
+    },
+
+    {
+      "question": "A 2 kg object at rest splits into two 1 kg pieces. One moves east at 5 m/s. The other moves...",
+      "optionA": "East at 5 m/s",
+      "optionB": "West at 10 m/s",
+      "optionC": "West at 5 m/s",
+      "optionD": "At rest",
+      "correctAnswer": "C",
+      "explanation": "Zero initial momentum requires equal and opposite fragment momenta."
+    },
+
+    {
+      "question": "How many independent momentum-component equations exist in a planar collision?",
+      "optionA": "One",
+      "optionB": "Three",
+      "optionC": "Four",
+      "optionD": "Two",
+      "correctAnswer": "D",
+      "explanation": "Momentum is conserved separately along x and y."
+    },
+
+    {
+      "question": "For a ball rebounding from a stationary wall at half its approach speed, e is...",
+      "optionA": "2",
+      "optionB": "0.5",
+      "optionC": "1",
+      "optionD": "0",
+      "correctAnswer": "B",
+      "explanation": "Restitution is separation speed divided by approach speed."
+    },
+
+    {
+      "question": "Why does extending impact time often reduce average force?",
+      "optionA": "The same impulse is distributed over a longer interval",
+      "optionB": "Momentum becomes zero before contact",
+      "optionC": "Gravity stops acting",
+      "optionD": "Kinetic energy is always conserved",
+      "correctAnswer": "A",
+      "explanation": "Favg = Δp/Δt for a fixed momentum change."
+    },
+
+    {
+      "question": "Which step is appropriate before solving a collision?",
+      "optionA": "Assume kinetic energy is always conserved",
+      "optionB": "Ignore directions",
+      "optionC": "Check whether external impulse is negligible",
+      "optionD": "Set both final velocities equal in every collision",
+      "correctAnswer": "C",
+      "explanation": "The momentum-conservation assumption must be justified."
+    }
+  ]
+}
