@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_020",
+  "lessonNumber": 20,
+  "lessonTitle": "Electric Circuits",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Study current, voltage, resistance, series and parallel networks, Kirchhoff’s laws, electrical power, batteries, capacitors, RC transients, measurement, and circuit safety.",
+  "lessonImage": "",
+
+  "section1Title": "Electric Current and Charge Flow",
+  "section1Content": "Electric current is the rate at which charge passes through a cross-section: I = dQ/dt, measured in amperes (A = C/s). Conventional current points in the direction positive charge would move, opposite to electron drift in ordinary metal wires. A complete conducting path and an energy source are needed for sustained current in a simple circuit. Electrons drift slowly, although changes in the electromagnetic field propagate through a circuit much faster. Current is not used up by a resistor; energy is transferred.",
+  "section1Example": "A wire carries 12 C of charge through a cross-section in 4 s at a steady rate. Its current is I = Q/t = 3 A.",
+
+  "section2Title": "Voltage and Electrical Energy",
+  "section2Content": "Voltage is electric potential difference, energy transferred per unit charge: ΔV = ΔU/q. A battery maintains a potential difference through chemical processes, allowing electrical energy to be delivered to a circuit. The volt equals one joule per coulomb. A voltage measurement compares two points; voltage is not a substance flowing through a wire. The sign of a potential difference depends on the order of measurement points and the chosen reference.",
+  "section2Example": "A 9 V battery can ideally transfer 9 J of electrical energy per coulomb passing through its terminals. For 2 C, that corresponds to 18 J.",
+
+  "section3Title": "Resistance and Ohm’s Law",
+  "section3Content": "Resistance R describes how strongly an element opposes current for a given voltage. An ohmic element at constant physical conditions follows V = IR, with R measured in ohms (Ω = V/A). Not every device is ohmic: diodes and incandescent lamps can have nonlinear current-voltage relationships. A resistor transforms electrical energy into thermal energy and sometimes other forms. The relationship must be applied to the element under consideration, not indiscriminately to an entire complicated network.",
+  "section3Example": "A 6 Ω resistor connected across 12 V carries I = V/R = 2 A, assuming its resistance stays constant.",
+
+  "section4Title": "Resistivity and Wire Geometry",
+  "section4Content": "For a uniform conductor of length L and cross-sectional area A, R = ρL/A, where ρ is material resistivity in Ω·m. Longer wires offer more resistance; thicker wires offer less. Resistivity depends on temperature and material microstructure. In many metals, resistance rises with temperature over a limited range because lattice vibrations scatter electrons more strongly. This model assumes approximately uniform current density and material properties.",
+  "section4Example": "Doubling the length of a copper wire while keeping material and area fixed doubles its resistance. Doubling its diameter reduces resistance to one quarter because area scales with diameter squared.",
+
+  "section5Title": "Circuit Diagrams and Ideal Components",
+  "section5Content": "Circuit diagrams use symbols to represent sources, resistors, switches, wires, capacitors, and measuring devices. An ideal wire has zero resistance, an ideal voltage source maintains specified terminal voltage, and an ideal ammeter has zero resistance. Real components depart from these approximations, especially at high current or frequency. Drawing a clear circuit with labeled nodes and current directions prevents confusion about which elements share voltage or current.",
+  "section5Example": "A closed switch completes a path between a battery and lamp. An open switch breaks that path, so a simple series lamp has no sustained current.",
+
+  "section6Title": "Resistors in Series",
+  "section6Content": "Series elements lie on a single unbranched current path, so they carry the same current. Their voltage drops add, giving equivalent resistance R_eq = R₁ + R₂ + ... . The larger resistor receives a larger share of voltage at the same current. Series connections can act as voltage dividers, but attaching a load changes the effective resistance and output voltage. A broken element can interrupt the entire path.",
+  "section6Example": "A 2 Ω and 4 Ω resistor in series across 12 V have R_eq = 6 Ω and I = 2 A. Their voltage drops are 4 V and 8 V.",
+
+  "section7Title": "Resistors in Parallel",
+  "section7Content": "Parallel elements connect across the same two nodes and therefore share the same potential difference. Their currents add, and 1/R_eq = 1/R₁ + 1/R₂ + ... . Adding a parallel branch reduces equivalent resistance and can increase total current drawn from a fixed-voltage source. The current in each branch follows its own resistance, not necessarily an equal split.",
+  "section7Example": "A 6 Ω and 3 Ω resistor in parallel across 12 V draw 2 A and 4 A, respectively. Total current is 6 A and R_eq = 2 Ω.",
+
+  "section8Title": "Kirchhoff’s Current Law",
+  "section8Content": "Kirchhoff’s current law (KCL) states that the algebraic sum of currents at a node is zero for a lumped circuit where charge does not accumulate appreciably at that node. It follows from charge conservation. One can define entering currents as positive and leaving currents as negative, or vice versa, as long as signs are consistent. KCL applies even when a circuit has multiple loops and is the basis of nodal analysis.",
+  "section8Example": "At a junction, 5 A enters and two branches carry 2 A and 1 A away. The remaining outgoing branch must carry 2 A.",
+
+  "section9Title": "Kirchhoff’s Voltage Law",
+  "section9Content": "Kirchhoff’s voltage law (KVL) states that the algebraic sum of potential rises and drops around a closed lumped-circuit loop is zero when time-varying magnetic flux through the loop can be neglected. It expresses energy conservation per unit charge. Choosing a loop direction and tracking the sign of each battery rise and resistor drop is essential. With changing magnetic flux, induced emf must be included rather than using a naive electrostatic loop rule.",
+  "section9Example": "A loop contains a 15 V battery and resistors with drops of 6 V and 9 V. Traversing the loop gives +15 − 6 − 9 = 0 V.",
+
+  "section10Title": "Electrical Power and Energy",
+  "section10Content": "Electrical power is the rate of energy transfer: P = VI. For an ohmic resistor, P = I²R = V²/R. Power is measured in watts, while energy is measured in joules or kilowatt-hours. A device rating describes operation under specified conditions; it does not imply fixed power at every voltage. Power dissipated in wires can create unwanted heating, motivating appropriate conductor sizing.",
+  "section10Example": "A 60 W lamp operated for 5 h uses 60 × 5 = 300 Wh = 0.30 kWh of electrical energy.",
+
+  "section11Title": "Batteries, EMF, and Internal Resistance",
+  "section11Content": "A real battery has an electromotive force (emf) ε representing energy supplied per unit charge by internal non-electrostatic processes. Its terminal voltage while delivering current is approximately V_terminal = ε − Ir for internal resistance r. As load current rises, internal voltage drop increases and terminal voltage decreases. Rechargeable batteries also have limits related to chemistry, temperature, state of charge, and aging. The ideal-voltage-source model ignores these constraints.",
+  "section11Example": "A 12 V emf battery with internal resistance 0.5 Ω supplying 4 A has terminal voltage 12 − (4)(0.5) = 10 V.",
+
+  "section12Title": "Capacitors in DC Circuits",
+  "section12Content": "A capacitor stores separated charge with Q = CV and energy U = CV²/2. In a DC circuit, current may flow temporarily while a capacitor charges or discharges; after a long time, an ideal capacitor blocks steady current. Capacitors in parallel add directly, while series combinations obey 1/C_eq = Σ(1/C_i). Their behavior differs fundamentally from resistors because voltage depends on accumulated charge, not only instantaneous current.",
+  "section12Example": "Two capacitors of 2 µF and 3 µF in parallel have C_eq = 5 µF. Connected to 10 V, they store a combined charge of 50 µC.",
+
+  "section13Title": "RC Charging and Discharging",
+  "section13Content": "A resistor-capacitor circuit has time constant τ = RC. For a capacitor charging from zero through R from a constant source V₀, V_C(t) = V₀(1 − e^(−t/RC)); after one time constant it reaches about 63.2% of final voltage. During discharge, V_C(t) = V_initial e^(−t/RC), leaving about 36.8% after one τ. The exponential form follows from Kirchhoff’s laws and I = C dV_C/dt.",
+  "section13Example": "A 100 kΩ resistor and 10 µF capacitor have τ = 1 s. After 1 s of charging toward 5 V, capacitor voltage is about 3.16 V.",
+
+  "section14Title": "Meters and Practical Measurement",
+  "section14Content": "An ammeter is connected in series to measure branch current; a voltmeter is connected in parallel across the two points whose potential difference is required. Real meters have finite input impedance and can alter the circuit. A multimeter must be configured for the correct quantity and range; using a current input across a voltage source can create a dangerous short circuit. Measurement uncertainty, lead resistance, and instrument loading become important in precision work.",
+  "section14Example": "A voltmeter with very high input resistance measures the voltage across a resistor while drawing little extra current. A low-resistance meter would disturb the divider more strongly.",
+
+  "section15Title": "Circuit Safety, Protection, and Model Limits",
+  "section15Content": "Practical circuits require protection against excessive current, overheating, and unintended contact. Fuses and circuit breakers interrupt overcurrent, while insulation and protective earthing reduce shock risk in appropriate installations. Ohm’s law alone cannot predict the behavior of semiconductors, switching transients, or high-frequency circuits where inductance and electromagnetic propagation matter. Safe analysis includes component power ratings, wire limits, source characteristics, and isolation from mains electricity.",
+  "section15Example": "A 10 Ω resistor connected to 20 V dissipates P = V²/R = 40 W. A 0.25 W resistor would be grossly underrated and likely overheat.",
+
+  "quiz": [
+    {
+      "question": "A steady current of 2 A transfers how much charge in 5 s?",
+      "optionA": "0.4 C",
+      "optionB": "2.5 C",
+      "optionC": "7 C",
+      "optionD": "10 C",
+      "correctAnswer": "D",
+      "explanation": "Q = It = 2 × 5 = 10 C."
+    },
+    {
+      "question": "What does a 12 V potential difference mean?",
+      "optionA": "12 C pass each second",
+      "optionB": "12 J of energy per coulomb",
+      "optionC": "12 W are always consumed",
+      "optionD": "12 electrons are present",
+      "correctAnswer": "B",
+      "explanation": "Voltage measures energy per unit charge."
+    },
+    {
+      "question": "A 4 Ω resistor carries 3 A. Voltage across it is:",
+      "optionA": "0.75 V",
+      "optionB": "7 V",
+      "optionC": "12 V",
+      "optionD": "24 V",
+      "correctAnswer": "C",
+      "explanation": "V = IR = 3 × 4 = 12 V."
+    },
+    {
+      "question": "If a wire’s length doubles and area stays fixed, resistance:",
+      "optionA": "Halves",
+      "optionB": "Doubles",
+      "optionC": "Quadruples",
+      "optionD": "Stays fixed",
+      "correctAnswer": "B",
+      "explanation": "R is proportional to L for fixed resistivity and area."
+    },
+    {
+      "question": "In an ideal circuit diagram, an open switch represents:",
+      "optionA": "A complete conducting path",
+      "optionB": "A broken conducting path",
+      "optionC": "A voltage source",
+      "optionD": "A short circuit",
+      "correctAnswer": "B",
+      "explanation": "An open switch interrupts the current path."
+    },
+    {
+      "question": "Two resistors 3 Ω and 7 Ω in series have equivalent resistance:",
+      "optionA": "2.1 Ω",
+      "optionB": "4 Ω",
+      "optionC": "10 Ω",
+      "optionD": "21 Ω",
+      "correctAnswer": "C",
+      "explanation": "Series resistances add directly."
+    },
+    {
+      "question": "Two identical 8 Ω resistors in parallel have equivalent resistance:",
+      "optionA": "4 Ω",
+      "optionB": "8 Ω",
+      "optionC": "16 Ω",
+      "optionD": "64 Ω",
+      "correctAnswer": "A",
+      "explanation": "Equal parallel resistances combine to half their individual value."
+    },
+    {
+      "question": "At a node, 7 A enters and 3 A leaves through one branch. Remaining outgoing current is:",
+      "optionA": "3 A",
+      "optionB": "4 A",
+      "optionC": "7 A",
+      "optionD": "10 A",
+      "correctAnswer": "B",
+      "explanation": "Current conservation requires 7 = 3 + 4 A."
+    },
+    {
+      "question": "A loop has a 10 V source and one 4 V resistor drop. The other drop is:",
+      "optionA": "2 V",
+      "optionB": "4 V",
+      "optionC": "6 V",
+      "optionD": "14 V",
+      "correctAnswer": "C",
+      "explanation": "KVL gives 10 − 4 − V = 0, so V = 6 V."
+    },
+    {
+      "question": "A device draws 2 A at 12 V. Its power is:",
+      "optionA": "6 W",
+      "optionB": "12 W",
+      "optionC": "24 W",
+      "optionD": "144 W",
+      "correctAnswer": "C",
+      "explanation": "P = VI = 12 × 2 = 24 W."
+    },
+    {
+      "question": "A battery delivering current through internal resistance has terminal voltage generally:",
+      "optionA": "Greater than emf",
+      "optionB": "Equal to zero always",
+      "optionC": "Less than emf",
+      "optionD": "Independent of current",
+      "correctAnswer": "C",
+      "explanation": "Internal resistance causes a drop Ir during discharge."
+    },
+    {
+      "question": "In a steady DC circuit after full charging, an ideal capacitor acts as:",
+      "optionA": "A short circuit",
+      "optionB": "An open circuit",
+      "optionC": "A current source",
+      "optionD": "A resistor of 1 Ω",
+      "correctAnswer": "B",
+      "explanation": "An ideal capacitor carries no sustained DC current once its voltage stops changing."
+    },
+    {
+      "question": "After one time constant, a charging capacitor reaches approximately:",
+      "optionA": "10%",
+      "optionB": "37%",
+      "optionC": "63%",
+      "optionD": "100%",
+      "correctAnswer": "C",
+      "explanation": "1 − e⁻¹ ≈ 0.632."
+    },
+    {
+      "question": "How should a voltmeter be connected to measure a resistor’s voltage?",
+      "optionA": "In series only",
+      "optionB": "In parallel across it",
+      "optionC": "In place of the battery always",
+      "optionD": "To one point only without reference",
+      "correctAnswer": "B",
+      "explanation": "Voltage is a potential difference between two nodes."
+    },
+    {
+      "question": "A 100 Ω resistor across 10 V dissipates:",
+      "optionA": "0.1 W",
+      "optionB": "1 W",
+      "optionC": "10 W",
+      "optionD": "100 W",
+      "correctAnswer": "B",
+      "explanation": "P = V²/R = 100/100 = 1 W."
+    }
+  ]
+}
