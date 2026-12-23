@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_017",
+  "lessonNumber": 17,
+  "lessonTitle": "Sound and Acoustics",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Explore sound propagation, hearing, decibels, musical acoustics, Doppler shifts, echoes, ultrasound, and room acoustics through physical reasoning and calculations.",
+  "lessonImage": "",
+
+  "section1Title": "Sound as a Mechanical Pressure Wave",
+  "section1Content": "Sound consists of propagating pressure and density disturbances in a material medium. In ordinary air, alternating compressions and rarefactions travel while molecules oscillate around their average positions. Sound cannot propagate through a vacuum because there are no particles to transmit the disturbance. The distinction between particle motion and wave propagation is essential: a sound pulse can travel hundreds of meters while individual air molecules move only tiny distances.",
+  "section1Example": "A ringing bell in a chamber becomes quieter as air is pumped away, even though the bell still vibrates, because fewer gas molecules transmit its sound.",
+
+  "section2Title": "Speed of Sound and Material Properties",
+  "section2Content": "The speed of sound depends on a medium’s resistance to compression and its inertia. In a fluid, c = √(B/ρ), where B is the appropriate bulk modulus and ρ is density. For an ideal gas undergoing rapid approximately adiabatic compression, c = √(γRT/M). Temperature strongly affects sound speed in air; pressure alone does not change ideal-gas sound speed at fixed temperature. Solids can support additional wave types and require elastic moduli suited to their geometry.",
+  "section2Example": "At about 20 °C, sound travels through ordinary air at approximately 343 m/s. A pulse takes about 0.29 s to travel 100 m.",
+
+  "section3Title": "Frequency, Wavelength, and Pitch",
+  "section3Content": "For a sound wave, c = fλ relates propagation speed, frequency, and wavelength. Frequency is set by the source and remains unchanged when a wave enters another stationary medium; wavelength adjusts to the new speed. Perceived pitch is strongly related to frequency but also influenced by context and complex sound spectra. The human audible range is often approximated as 20 Hz to 20 kHz for young listeners, with substantial individual variation.",
+  "section3Example": "A 686 Hz tone traveling in air at 343 m/s has wavelength λ = 343/686 = 0.50 m.",
+
+  "section4Title": "Sound Pressure and Particle Displacement",
+  "section4Content": "Acoustic pressure is the small fluctuation around ambient pressure produced by a sound wave. In a plane traveling sinusoidal wave, pressure and particle velocity are related through the medium’s acoustic impedance; particle displacement is a separate quantity. A microphone measures pressure variation, not the total atmospheric pressure. Sound waves typically involve pressure variations tiny compared with atmospheric pressure, yet they can be readily detected. These distinctions prevent confusing loudness, pressure, and bulk airflow.",
+  "section4Example": "A microphone signal oscillates above and below its baseline as a tone passes. That oscillation represents the acoustic pressure fluctuation rather than a large change in atmospheric pressure.",
+
+  "section5Title": "Intensity and the Inverse-Square Law",
+  "section5Content": "Sound intensity I is average acoustic power crossing unit area, in W/m². For an ideal point source radiating uniformly into free space without absorption, I = P/(4πr²), so intensity falls as the inverse square of distance. Doubling distance reduces intensity to one quarter. Real rooms, directional sources, ground reflections, and absorption can substantially alter this relation. Intensity is an objective physical measure, while perceived loudness depends on frequency and hearing sensitivity.",
+  "section5Example": "A source produces intensity 0.08 W/m² at 2 m in ideal free-field conditions. At 4 m, intensity falls to 0.02 W/m².",
+
+  "section6Title": "Decibels and Sound Levels",
+  "section6Content": "The sound intensity level is β = 10 log₁₀(I/I₀) dB, commonly using reference intensity I₀ = 10⁻¹² W/m² in air. The decibel is logarithmic: a tenfold increase in intensity adds 10 dB; doubling intensity adds about 3 dB. Sound pressure level uses 20 log₁₀(p_rms/p_ref), typically with p_ref = 20 µPa in air, under specified measurement conditions. Decibel values cannot generally be added arithmetically as if they were linear intensities.",
+  "section6Example": "Two independent equal-intensity sources each at 60 dB combine to about 63 dB at a point, not 120 dB, assuming uncorrelated sound.",
+
+  "section7Title": "Hearing, Loudness, and Frequency Sensitivity",
+  "section7Content": "The ear converts sound-induced mechanical motion into neural signals. The outer ear directs sound toward the eardrum; middle-ear bones transmit vibration to the cochlea, where hair cells respond to fluid motion. Different regions of the basilar membrane are most sensitive to different frequencies. Equal physical intensities at different frequencies do not necessarily sound equally loud. Exposure duration and peak levels also matter when considering hearing risk.",
+  "section7Example": "A low-frequency hum and a mid-frequency tone at equal sound pressure levels may be perceived at different loudness because hearing sensitivity depends on frequency.",
+
+  "section8Title": "Harmonics, Timbre, and Spectra",
+  "section8Content": "Many musical sounds contain a fundamental frequency together with harmonics at integer multiples of that frequency. Their relative strengths and time evolution contribute to timbre, the quality distinguishing sounds with similar pitch and loudness. A Fourier spectrum describes the frequency components of a signal. Not every complex sound is harmonic: bells and percussion instruments can contain inharmonic partials. The attack and decay of a note also affect its perceived character.",
+  "section8Example": "A string vibrating with a 200 Hz fundamental may produce strong components at 400 and 600 Hz. A flute and violin playing the same note differ partly in their spectral balance.",
+
+  "section9Title": "Resonance in Air Columns",
+  "section9Content": "Air columns support standing acoustic waves when boundary conditions select resonant frequencies. An open-open ideal tube has fundamental f₁ = c/(2L), while a closed-open tube has f₁ = c/(4L) and predominantly odd harmonics. Real openings require end corrections, so effective length differs slightly from physical length. Resonance amplifies certain frequencies because energy is supplied efficiently to allowed modes.",
+  "section9Example": "For a closed-open tube of length 0.50 m at c = 340 m/s, the fundamental is f₁ = 340/(4 × 0.50) = 170 Hz.",
+
+  "section10Title": "Beats and Frequency Differences",
+  "section10Content": "When two nearby frequencies are played together, their superposition produces periodic changes in amplitude known as beats. Beat frequency equals |f₁ − f₂| when the tones are sufficiently close. The rapidly oscillating carrier is distinct from the slow amplitude envelope. Musicians use beats to tune instruments, and engineers use the effect to compare oscillators. Very different frequencies do not usually produce a clear slow beat pattern.",
+  "section10Example": "A 440 Hz tuning fork sounded with a 444 Hz fork produces approximately four beats per second.",
+
+  "section11Title": "The Doppler Effect for Sound",
+  "section11Content": "Relative motion between a source, receiver, and medium changes the observed frequency. For sound in still air, f_obs = f_src(c + v_o)/(c − v_s) when the observer moves toward the source with speed v_o and the source moves toward the observer with speed v_s. Signs must be chosen consistently; motion toward each other generally raises observed frequency. Wind complicates the relation because sound speed is measured relative to the medium. The effect concerns frequency, not a change in the intrinsic emission rate.",
+  "section11Example": "An approaching ambulance siren is heard at a higher pitch than when the ambulance moves away, even though the siren emits the same frequency in its own frame.",
+
+  "section12Title": "Reflection, Echoes, and Reverberation",
+  "section12Content": "Sound reflects from boundaries when acoustic impedances differ. A distinct echo is a delayed reflected sound, while reverberation is the dense persistence of many reflections after a source stops. The echo delay from a flat wall at distance d is approximately t = 2d/c because sound travels to the wall and back. Absorptive surfaces reduce reflected energy; reflective surfaces can improve projection but may harm speech clarity if excessive.",
+  "section12Example": "A person stands 17.15 m from a wall. With c = 343 m/s, the round-trip echo delay is 2 × 17.15/343 = 0.10 s.",
+
+  "section13Title": "Diffraction and Acoustic Interference",
+  "section13Content": "Sound bends around obstacles and spreads through openings by diffraction, especially when wavelength is comparable to or larger than obstacle size. Coherent sound fields can also interfere constructively or destructively depending on path difference and phase. Low-frequency sounds with long wavelengths often bend around corners more effectively than high-frequency sounds. Interference patterns can change sharply with listener position, which is why two speakers may produce uneven sound across a room.",
+  "section13Example": "A 100 Hz tone in air has wavelength about 3.43 m, allowing substantial diffraction around a doorway, unlike a 10 kHz tone with wavelength about 3.4 cm.",
+
+  "section14Title": "Ultrasound and Acoustic Imaging",
+  "section14Content": "Ultrasound has frequencies above the usual upper limit of human hearing, approximately 20 kHz. Medical ultrasound sends short pulses into tissue and detects returning echoes from interfaces with different acoustic impedances. Echo travel time estimates depth using d = ct/2, while Doppler shifts can estimate blood flow. Image quality depends on frequency: higher frequency improves spatial resolution but is attenuated more strongly, limiting penetration. The method uses mechanical waves rather than ionizing radiation.",
+  "section14Example": "With assumed tissue sound speed 1540 m/s, an echo returning after 40 µs comes from depth d = 1540 × 40 × 10⁻⁶/2 = 0.0308 m, or 3.08 cm.",
+
+  "section15Title": "Room Acoustics and Noise Control",
+  "section15Content": "Acoustic design balances intelligibility, reverberation, background noise, and the distribution of sound energy. Porous absorbers dissipate acoustic energy, barriers reduce transmission, and diffusers scatter reflections. Sound isolation is different from absorption: soft panels inside a room may improve reverberation without blocking noise through a wall. Measurements such as reverberation time and frequency-dependent sound levels help engineers select treatments. Noise control is often most effective when addressed at the source, along the path, and at the receiver.",
+  "section15Example": "A classroom with hard walls may have long reverberation that obscures speech. Ceiling absorbers can shorten decay time, while sealing gaps in a partition addresses sound leakage from the corridor.",
+
+  "quiz": [
+    {
+      "question": "Why does ordinary sound not travel through vacuum?",
+      "optionA": "Vacuum is too cold",
+      "optionB": "No material particles carry the disturbance",
+      "optionC": "Sound becomes light",
+      "optionD": "Gravity cancels sound",
+      "correctAnswer": "B",
+      "explanation": "Mechanical sound requires a medium capable of transmitting pressure disturbances."
+    },
+    {
+      "question": "Which change usually increases sound speed in ideal-gas air?",
+      "optionA": "Higher absolute temperature",
+      "optionB": "Lower frequency only",
+      "optionC": "Greater amplitude only",
+      "optionD": "A longer wavelength at fixed temperature",
+      "correctAnswer": "A",
+      "explanation": "Ideal-gas sound speed scales with the square root of absolute temperature."
+    },
+    {
+      "question": "A 343 Hz tone travels at 343 m/s. Its wavelength is:",
+      "optionA": "0.1 m",
+      "optionB": "1 m",
+      "optionC": "10 m",
+      "optionD": "343 m",
+      "correctAnswer": "B",
+      "explanation": "Wavelength equals speed divided by frequency."
+    },
+    {
+      "question": "What does a conventional pressure microphone principally detect?",
+      "optionA": "Absolute molecular count",
+      "optionB": "Acoustic pressure fluctuations",
+      "optionC": "The color of the sound source",
+      "optionD": "Only air temperature",
+      "correctAnswer": "B",
+      "explanation": "Its diaphragm responds to changing pressure across it."
+    },
+    {
+      "question": "If distance from an isotropic point source triples, intensity becomes:",
+      "optionA": "One third",
+      "optionB": "One ninth",
+      "optionC": "Three times",
+      "optionD": "Nine times",
+      "correctAnswer": "B",
+      "explanation": "Inverse-square spreading gives I proportional to 1/r²."
+    },
+    {
+      "question": "A tenfold intensity increase changes intensity level by:",
+      "optionA": "1 dB",
+      "optionB": "3 dB",
+      "optionC": "10 dB",
+      "optionD": "100 dB",
+      "correctAnswer": "C",
+      "explanation": "10 log₁₀(10) = 10 dB."
+    },
+    {
+      "question": "Why can equal sound pressure levels sound unequally loud?",
+      "optionA": "Frequency-dependent hearing sensitivity",
+      "optionB": "All sounds have identical pitch",
+      "optionC": "The ear measures only wavelength",
+      "optionD": "Sound pressure is not physical",
+      "correctAnswer": "A",
+      "explanation": "Human auditory sensitivity varies with frequency."
+    },
+    {
+      "question": "Which property most directly helps distinguish violin and flute at the same pitch?",
+      "optionA": "Timbre",
+      "optionB": "Gravitational mass",
+      "optionC": "Ambient pressure alone",
+      "optionD": "Propagation distance alone",
+      "correctAnswer": "A",
+      "explanation": "Timbre depends on spectral components and temporal envelope."
+    },
+    {
+      "question": "An ideal closed-open pipe has fundamental wavelength:",
+      "optionA": "L/4",
+      "optionB": "L",
+      "optionC": "2L",
+      "optionD": "4L",
+      "correctAnswer": "D",
+      "explanation": "A quarter wavelength fits between the closed displacement node and open antinode."
+    },
+    {
+      "question": "What is the beat frequency for 256 Hz and 260 Hz tones?",
+      "optionA": "2 Hz",
+      "optionB": "4 Hz",
+      "optionC": "258 Hz",
+      "optionD": "516 Hz",
+      "correctAnswer": "B",
+      "explanation": "The beat rate is the absolute difference, 260 − 256 = 4 Hz."
+    },
+    {
+      "question": "What happens to observed pitch when a sound source approaches a stationary listener?",
+      "optionA": "Usually rises",
+      "optionB": "Always becomes zero",
+      "optionC": "Usually falls",
+      "optionD": "Cannot change",
+      "correctAnswer": "A",
+      "explanation": "Approaching wavefronts arrive more frequently."
+    },
+    {
+      "question": "A wall is 34.3 m away. Approximate echo delay at 343 m/s is:",
+      "optionA": "0.05 s",
+      "optionB": "0.10 s",
+      "optionC": "0.20 s",
+      "optionD": "1.0 s",
+      "correctAnswer": "C",
+      "explanation": "The sound travels 68.6 m round trip, requiring 0.20 s."
+    },
+    {
+      "question": "Which sound generally diffracts more around a doorway?",
+      "optionA": "Lower frequency with longer wavelength",
+      "optionB": "Higher frequency with shorter wavelength",
+      "optionC": "Both always equally",
+      "optionD": "Only ultrasonic sound",
+      "correctAnswer": "A",
+      "explanation": "Diffraction becomes stronger when wavelength is large relative to the opening."
+    },
+    {
+      "question": "Why is echo time divided by two when estimating ultrasound depth?",
+      "optionA": "Frequency doubles",
+      "optionB": "Pulse travels to the reflector and back",
+      "optionC": "Tissue density is halved",
+      "optionD": "The transducer has two crystals",
+      "correctAnswer": "B",
+      "explanation": "Measured time covers a round trip."
+    },
+    {
+      "question": "Which change primarily reduces reverberation inside a room?",
+      "optionA": "Adding absorptive ceiling panels",
+      "optionB": "Opening a gap under the door",
+      "optionC": "Increasing reflective wall area",
+      "optionD": "Removing soft furnishings",
+      "correctAnswer": "A",
+      "explanation": "Absorbers reduce the energy persisting through repeated reflections."
+    }
+  ]
+}
