@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_024",
+  "lessonNumber": 24,
+  "lessonTitle": "Quantum Mechanics",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Study quantization, photons, matter waves, wavefunctions, superposition, measurement, Schrödinger evolution, uncertainty, tunneling, spin, exclusion, entanglement, and decoherence.",
+  "lessonImage": "",
+
+  "section1Title": "Why Quantum Mechanics Emerged",
+  "section1Content": "Classical physics explains many macroscopic phenomena but could not account for the observed spectrum of thermal radiation, atomic stability, or discrete spectral lines. Quantum mechanics emerged from experiments showing that energy exchange and microscopic behavior differ from classical expectations. It does not simply claim that everything is unpredictable: it provides precise mathematical rules for probabilities and measured quantities. Classical descriptions remain useful approximations when quantum effects average out at large scales.",
+  "section1Example": "An incandescent filament emits a broad thermal spectrum. Classical predictions failed at high frequencies, whereas Planck’s quantized-energy model reproduced the observed distribution.",
+
+  "section2Title": "Energy Quanta and Planck’s Constant",
+  "section2Content": "Planck introduced energy elements proportional to frequency, E = hf, where h = 6.62607015 × 10⁻³⁴ J·s. This constant sets the scale at which quantum effects become significant. The energy of a photon rises with frequency; however, a beam’s total energy also depends on the number of photons. Quantum energy levels in a system depend on its physical constraints and need not all be equally spaced. The word quantum denotes a discrete amount associated with a particular process, not a universal fixed energy unit.",
+  "section2Example": "A photon at frequency 5.0 × 10¹⁴ Hz has energy E = hf ≈ 3.31 × 10⁻¹⁹ J, or about 2.07 eV.",
+
+  "section3Title": "The Photoelectric Effect",
+  "section3Content": "When light strikes a suitable material, electrons may be emitted if photon energy exceeds the material’s work function φ. The maximum emitted-electron kinetic energy is K_max = hf − φ. Increasing intensity at fixed frequency above threshold increases the number of emitted electrons but not their maximum kinetic energy in the basic model. Increasing frequency raises maximum kinetic energy. This behavior challenged purely classical wave explanations and supports quantized light-matter energy exchange.",
+  "section3Example": "A metal has work function 2.0 eV and absorbs 3.5 eV photons. Maximum photoelectron kinetic energy is 1.5 eV, neglecting other losses.",
+
+  "section4Title": "Wave-Particle Duality and Matter Waves",
+  "section4Content": "Photons produce interference patterns yet exchange energy in localized detection events. Matter such as electrons also exhibits wave phenomena, described by de Broglie wavelength λ = h/p for momentum p. This is not a classical object alternating between being literally a tiny ball and a water wave; quantum states predict probabilities for outcomes in different experiments. Wave behavior becomes difficult to observe for large everyday objects because their de Broglie wavelengths are extraordinarily small.",
+  "section4Example": "An electron with momentum 6.63 × 10⁻²⁴ kg·m/s has λ ≈ 1.0 × 10⁻¹⁰ m, comparable to atomic spacing, enabling electron diffraction.",
+
+  "section5Title": "Quantum States and Probability Amplitudes",
+  "section5Content": "A quantum state encodes the probabilities of possible measurement results. For a particle in position representation, the wavefunction ψ(x) is a complex probability amplitude, and |ψ(x)|² gives probability density when the state is normalized. The wavefunction is not itself a directly observable material wave. Relative phases between amplitudes can affect interference, even when the probabilities associated with separate alternatives appear similar. Normalization ensures the total probability over all possible positions equals one.",
+  "section5Example": "If a normalized particle state assigns 0.30 probability to region A and 0.45 to disjoint region B, the probability of being in either region is 0.75.",
+
+  "section6Title": "Superposition and Interference",
+  "section6Content": "Quantum states can be combined in superposition, and the probability of an outcome depends on the sum of complex amplitudes, not simply on adding separate probabilities. Relative phase determines whether amplitudes reinforce or cancel. A double-slit experiment with electrons produces interference when alternatives remain coherent; acquiring reliable which-path information generally removes that interference. Superposition does not mean every measurement yields multiple recorded answers. A measurement produces an outcome according to the state’s probabilities.",
+  "section6Example": "Two equal path amplitudes with opposite phases cancel at a detector location, making its predicted probability zero even though either path alone would allow detection.",
+
+  "section7Title": "Observables and Measurement Outcomes",
+  "section7Content": "Physical quantities such as energy, position, and angular momentum are represented by operators in quantum mechanics. Measurement outcomes correspond to allowed values, and a state may assign different probabilities to them. Repeating a measurement on identically prepared systems reveals a statistical distribution. Measurement changes the description of the system in ways that depend on the experimental interaction and interpretation. Quantum probabilities are not simply measurement errors that better instruments always eliminate.",
+  "section7Example": "A two-outcome measurement repeated on many identically prepared particles yields about 70% of one result and 30% of the other, consistent with the prepared state.",
+
+  "section8Title": "The Schrödinger Equation",
+  "section8Content": "The time-dependent Schrödinger equation iℏ ∂ψ/∂t = Ĥψ governs the evolution of a nonrelativistic quantum state, where ℏ = h/(2π) and Ĥ is the Hamiltonian energy operator. For an isolated system, this evolution is linear and preserves total probability. Stationary energy eigenstates evolve by an overall phase while their probability densities remain constant. The equation does not describe all physics: relativistic particles and quantum fields require more general theories.",
+  "section8Example": "For a stationary state of definite energy E, ψ(x,t) = φ(x)e^(−iEt/ℏ), so |ψ(x,t)|² = |φ(x)|² remains unchanged.",
+
+  "section9Title": "Quantization in a Particle-in-a-Box",
+  "section9Content": "A particle confined to an ideal one-dimensional infinite well of width L has wavefunctions that vanish at its boundaries. Only certain standing-wave patterns fit, producing discrete energies E_n = n²h²/(8mL²) for n = 1,2,3,... . The ground-state energy is nonzero, unlike a classical particle that could rest at zero kinetic energy. Increasing confinement raises energy spacing. The infinite-wall model is idealized but illustrates why boundary conditions create quantized states.",
+  "section9Example": "For a fixed particle mass and well width, E_2 = 4E_1 and E_3 = 9E_1. Doubling the width reduces every energy level to one quarter.",
+
+  "section10Title": "Heisenberg Uncertainty Principle",
+  "section10Content": "The uncertainty principle places a lower bound on spreads of incompatible observables: ΔxΔp ≥ ℏ/2 for position and momentum along the same axis. It is not merely a statement that measuring instruments disturb particles. A state sharply localized in position requires a broad range of momentum components. Related uncertainty relations arise from noncommuting operators. The principle limits simultaneous preparation of arbitrarily narrow distributions, not the accuracy of every individual measurement in isolation.",
+  "section10Example": "If Δx = 1.0 × 10⁻¹⁰ m, then Δp must be at least ℏ/(2Δx) ≈ 5.27 × 10⁻²⁵ kg·m/s.",
+
+  "section11Title": "Quantum Tunneling",
+  "section11Content": "A quantum particle can have nonzero probability of passing through a finite potential barrier even when its energy is below the barrier height. Its wavefunction decays within the classically forbidden region but may extend beyond it. Tunneling probability depends strongly on barrier width, height, and particle mass. This does not violate energy conservation: transmitted particles retain the appropriate total energy. Tunneling is important in scanning tunneling microscopes, semiconductor devices, and nuclear processes.",
+  "section11Example": "An electron can tunnel across a nanometer-scale gap between a metal tip and sample, producing a current extremely sensitive to their separation.",
+
+  "section12Title": "Spin and Quantum Angular Momentum",
+  "section12Content": "Particles possess intrinsic angular momentum called spin, which is not adequately pictured as a tiny classical sphere rotating. Electrons have spin 1/2 and yield two possible projections along a chosen measurement axis. Spin couples to magnetic fields and is central to atomic structure, magnetic resonance, and quantum information. Angular momentum is quantized, with operator rules that differ from classical vectors. Measuring spin along one axis does not generally determine a definite result along a perpendicular axis.",
+  "section12Example": "A Stern–Gerlach-type experiment separates a beam of suitable spin-1/2 particles into two components for measurement along a chosen axis.",
+
+  "section13Title": "Pauli Exclusion and Atomic Structure",
+  "section13Content": "Identical fermions, including electrons, obey the Pauli exclusion principle: no two can occupy the same complete single-particle quantum state in an antisymmetric many-fermion system. In atoms, electron orbitals and spin states organize into shells, helping explain chemical periodicity and material properties. The exclusion principle is distinct from electrostatic repulsion, although both influence electron arrangements. Bosons obey different exchange statistics and can occupy the same state in large numbers.",
+  "section13Example": "An atomic spatial orbital can accommodate two electrons with opposite spin projections, but not a third electron in the same orbital state.",
+
+  "section14Title": "Entanglement and Quantum Correlations",
+  "section14Content": "Two or more quantum systems can occupy an entangled state that cannot be written as independent states for each subsystem. Measurements then exhibit correlations that exceed what certain local hidden-variable models allow, as tested through Bell inequalities. Entanglement does not enable controllable faster-than-light communication: individual local outcomes remain probabilistic. Maintaining entanglement requires limiting unwanted environmental interactions. It supports protocols in quantum communication, sensing, and computing.",
+  "section14Example": "Two entangled particles measured along matching axes may show strong correlated outcomes even when separated, but neither observer can choose the random result to send a message.",
+
+  "section15Title": "Decoherence, Applications, and Limits",
+  "section15Content": "Quantum systems interact with their environments, spreading phase information into inaccessible degrees of freedom. Decoherence suppresses observable interference between alternatives and helps explain why macroscopic measurements appear classical, although it does not by itself settle every interpretation of measurement. Quantum principles enable lasers, semiconductor electronics, MRI, atomic clocks, and emerging quantum technologies. Engineering quantum devices requires control of noise, coherence times, and error rates. Quantum mechanics is extremely successful but is not a complete theory of gravity.",
+  "section15Example": "A qubit prepared in superposition loses interference visibility when uncontrolled interactions with its surroundings scramble relative phase; isolation and error correction help preserve useful behavior.",
+
+  "quiz": [
+    {
+      "question": "Which observation helped motivate quantum theory?",
+      "optionA": "Perfectly classical blackbody spectrum",
+      "optionB": "Failure of classical theory to explain blackbody radiation",
+      "optionC": "Constant planetary orbits",
+      "optionD": "Ordinary static friction",
+      "correctAnswer": "B",
+      "explanation": "Blackbody radiation exposed a limitation of classical predictions."
+    },
+    {
+      "question": "If photon frequency doubles, energy per photon:",
+      "optionA": "Halves",
+      "optionB": "Doubles",
+      "optionC": "Quadruples",
+      "optionD": "Stays fixed",
+      "correctAnswer": "B",
+      "explanation": "E = hf is directly proportional to frequency."
+    },
+    {
+      "question": "Below the threshold frequency, increasing light intensity alone generally:",
+      "optionA": "Ejects faster electrons",
+      "optionB": "Does not produce ordinary photoemission",
+      "optionC": "Raises each photon energy",
+      "optionD": "Reduces the work function to zero",
+      "correctAnswer": "B",
+      "explanation": "Individual photons still lack sufficient energy to overcome the work function."
+    },
+    {
+      "question": "De Broglie wavelength is inversely proportional to:",
+      "optionA": "Momentum",
+      "optionB": "Charge only",
+      "optionC": "Temperature only",
+      "optionD": "Volume",
+      "correctAnswer": "A",
+      "explanation": "λ = h/p."
+    },
+    {
+      "question": "What does |ψ(x)|² represent?",
+      "optionA": "Particle mass",
+      "optionB": "Position probability density",
+      "optionC": "Electric charge only",
+      "optionD": "Classical force",
+      "correctAnswer": "B",
+      "explanation": "The Born rule links squared amplitude to measurement probabilities."
+    },
+    {
+      "question": "Why can two quantum alternatives cancel?",
+      "optionA": "Their probability amplitudes have opposing phases",
+      "optionB": "Their masses disappear",
+      "optionC": "Time stops",
+      "optionD": "All detectors fail",
+      "correctAnswer": "A",
+      "explanation": "Interference arises from adding complex amplitudes before squaring."
+    },
+    {
+      "question": "What does an observable’s quantum operator specify?",
+      "optionA": "Only the apparatus color",
+      "optionB": "Possible measurement values and their state-dependent probabilities",
+      "optionC": "A fixed classical trajectory",
+      "optionD": "A universal measurement error",
+      "correctAnswer": "B",
+      "explanation": "Operators determine the possible outcomes and how the state predicts them."
+    },
+    {
+      "question": "What operator appears on the right side of the Schrödinger equation?",
+      "optionA": "Hamiltonian",
+      "optionB": "Momentum alone in every case",
+      "optionC": "Temperature",
+      "optionD": "Density matrix only",
+      "correctAnswer": "A",
+      "explanation": "The Hamiltonian generates quantum time evolution."
+    },
+    {
+      "question": "If box width doubles, energy levels become:",
+      "optionA": "Twice as large",
+      "optionB": "Half as large",
+      "optionC": "One quarter as large",
+      "optionD": "Unchanged",
+      "correctAnswer": "C",
+      "explanation": "E_n scales as 1/L²."
+    },
+    {
+      "question": "Which pair obeys ΔxΔp ≥ ℏ/2?",
+      "optionA": "Position and momentum",
+      "optionB": "Mass and electric charge",
+      "optionC": "Temperature and color",
+      "optionD": "Volume and density always",
+      "correctAnswer": "A",
+      "explanation": "Position and momentum are noncommuting observables."
+    },
+    {
+      "question": "What generally happens to tunneling probability when a barrier becomes wider?",
+      "optionA": "It increases without limit",
+      "optionB": "It usually decreases",
+      "optionC": "It becomes exactly one",
+      "optionD": "It is independent of width",
+      "correctAnswer": "B",
+      "explanation": "The wavefunction decays through the barrier, suppressing transmission with width."
+    },
+    {
+      "question": "How many spin projections can a spin-1/2 particle have along one axis?",
+      "optionA": "One",
+      "optionB": "Two",
+      "optionC": "Three",
+      "optionD": "Infinitely many equally allowed eigenvalues",
+      "correctAnswer": "B",
+      "explanation": "Spin-1/2 has two projection eigenvalues, ±ℏ/2."
+    },
+    {
+      "question": "Why can an atomic orbital hold at most two electrons in the usual model?",
+      "optionA": "Gravity",
+      "optionB": "Pauli exclusion with two spin states",
+      "optionC": "Photon pressure",
+      "optionD": "All electrons have zero spin",
+      "correctAnswer": "B",
+      "explanation": "Only two distinct spin states are available for a given spatial orbital."
+    },
+    {
+      "question": "Does entanglement allow ordinary faster-than-light messaging?",
+      "optionA": "Yes, by choosing outcomes",
+      "optionB": "No, local results cannot be controlled to send a signal",
+      "optionC": "Only through sound",
+      "optionD": "Only when particles have equal mass",
+      "correctAnswer": "B",
+      "explanation": "Entangled correlations do not permit superluminal signaling."
+    },
+    {
+      "question": "What is a common effect of decoherence?",
+      "optionA": "Stronger interference indefinitely",
+      "optionB": "Loss of accessible phase coherence",
+      "optionC": "Violation of energy conservation",
+      "optionD": "Faster-than-light control",
+      "correctAnswer": "B",
+      "explanation": "Environmental entanglement suppresses observable coherence between alternatives."
+    }
+  ]
+}
