@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_013",
+  "lessonNumber": 13,
+  "lessonTitle": "Temperature and Heat",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Explore thermal equilibrium, temperature scales, internal energy, heat capacity, expansion, heat transfer, and phase changes through physical reasoning and worked calculations.",
+  "lessonImage": "",
+
+  "section1Title": "Temperature and Thermal Equilibrium",
+  "section1Content": "Temperature characterizes the thermal state of a system and determines the direction of spontaneous heat transfer when two systems can exchange energy. It is not the total energy stored in a body: a bathtub of warm water can contain more internal energy than a small cup of hot water. Two objects in thermal equilibrium have the same temperature and no net heat transfer between them. Temperature is an intensive property, whereas total internal energy depends on the amount and state of material.",
+  "section1Example": "A metal spoon left in a cup of tea eventually reaches approximately the tea temperature; its small mass does not prevent thermal equilibrium.",
+
+  "section2Title": "The Zeroth Law and Thermometers",
+  "section2Content": "The zeroth law states that if system A is in thermal equilibrium with C and B is also in equilibrium with C, then A and B are in equilibrium with each other. This transitive property makes temperature measurement possible. A thermometer uses a reproducible property such as electrical resistance or liquid expansion to infer temperature after coming into equilibrium with the object. Good measurement also considers response time and whether the sensor itself disturbs the system.",
+  "section2Example": "If two liquids separately give the same reading on a calibrated thermometer, they have the same temperature within measurement uncertainty.",
+
+  "section3Title": "Celsius, Kelvin, and Fahrenheit",
+  "section3Content": "The kelvin is the SI unit of thermodynamic temperature, with zero at absolute zero. Celsius and kelvin increments have equal size, but different origins: T(K) = t(°C) + 273.15. Fahrenheit uses t(°F) = 1.8t(°C) + 32. Absolute temperature is needed in many physical equations, including ideal-gas relations. A temperature difference of 1 K equals a difference of 1 °C; adding 273.15 to a temperature difference would be incorrect.",
+  "section3Example": "At 25 °C, the absolute temperature is 298.15 K. A rise from 25 °C to 35 °C is 10 K, not 283.15 K.",
+
+  "section4Title": "Internal Energy and Microscopic Motion",
+  "section4Content": "Internal energy U is the sum of microscopic kinetic and interaction potential energies of particles in a system, excluding the bulk motion and external potential energy of the entire system. Translational, rotational, and vibrational motion contribute differently depending on the material and temperature. Heating often raises U, but phase changes can increase interaction potential energy without raising temperature. Distinguish this state property from heat, which names energy crossing a boundary due to a temperature difference.",
+  "section4Example": "When ice melts at 0 °C under ordinary pressure, energy enters the ice-water mixture while its temperature stays nearly constant until melting is complete.",
+
+  "section5Title": "Heat as Energy Transfer",
+  "section5Content": "Heat Q is energy transferred because of a temperature difference. It is not a substance contained in matter; a body stores internal energy. A common sign convention takes Q positive when energy enters the chosen system and negative when it leaves. The quantity of heat exchanged depends on the process, whereas internal energy is a state function. To analyze a warming object, specify its boundary, surroundings, and other energy transfers such as work.",
+  "section5Example": "A 70 °C mug cools in a 20 °C room because energy flows from the mug to the room. The mug loses internal energy; heat is the transfer between them.",
+
+  "section6Title": "Specific Heat Capacity",
+  "section6Content": "Specific heat capacity c measures how much energy is required per unit mass for a one-kelvin temperature increase under specified conditions. For a temperature interval with approximately constant c and no phase transition, Q = mcΔT. Its SI unit is J/(kg·K). Different materials respond differently to equal heating because their microscopic energy-storage mechanisms differ. Water has a relatively high specific heat capacity, which moderates temperature changes in oceans and lakes.",
+  "section6Example": "Heating 2.0 kg of water by 5.0 K requires approximately Q = (2.0)(4180)(5.0) = 41,800 J, assuming c = 4180 J/(kg·K).",
+
+  "section7Title": "Heat Capacity and Calorimetry",
+  "section7Content": "Heat capacity C describes the energy needed to change the temperature of an entire object by one kelvin: C = Q/ΔT, approximately, with C = mc for a uniform material. Calorimetry infers exchanged energy by measuring temperature changes in an insulated arrangement. In an ideal isolated calorimeter, the sum of heat exchanges is zero; in real experiments the container also absorbs energy and losses must be estimated. Mixing calculations assume no phase change unless latent heat is included.",
+  "section7Example": "Mix equal masses of water at 20 °C and 60 °C in a perfectly insulated container. With the same specific heat and no losses, the final temperature is 40 °C.",
+
+  "section8Title": "Thermal Expansion of Solids",
+  "section8Content": "Many solids expand as temperature rises because the average spacing between atoms increases. For modest temperature changes, a uniform rod follows ΔL = αL₀ΔT, where α is the linear expansion coefficient. Area and volume changes have related coefficients, approximately 2α and 3α for isotropic solids over small intervals. Expansion joints in bridges and rails prevent excessive stress when thermal changes are constrained. Some materials have unusual expansion behavior, so the simple model has limits.",
+  "section8Example": "A 10 m steel rail with α = 12 × 10⁻⁶ K⁻¹ warms by 30 K: ΔL = 12 × 10⁻⁶ × 10 × 30 = 0.0036 m, or 3.6 mm.",
+
+  "section9Title": "Expansion of Liquids and Gases",
+  "section9Content": "For many fluids the volume change is approximately ΔV = βV₀ΔT over a limited temperature interval, where β is the volumetric expansion coefficient. Liquids usually expand when heated, but water behaves anomalously near 4 °C: its density is greatest near that temperature at atmospheric pressure. Gases are strongly affected by both pressure and temperature, so their expansion must specify what is held constant. Thermal expansion in fluids underlies liquid thermometers and practical allowances in storage tanks.",
+  "section9Example": "A 1.0 L liquid with β = 9 × 10⁻⁴ K⁻¹ heated by 20 K expands by about 0.018 L, assuming β remains constant.",
+
+  "section10Title": "Conduction and Fourier’s Law",
+  "section10Content": "Conduction transfers thermal energy through a material without large-scale bulk transport. In solids, atomic vibrations and, in metals, mobile electrons carry energy. For a flat slab in steady one-dimensional conditions, the rate is P = kAΔT/L, where k is thermal conductivity, A area, and L thickness. Greater thickness reduces transfer for the same temperature difference, while larger area increases it. Thermal conductivity varies with material and temperature; contact resistance can also matter.",
+  "section10Example": "A wall with k = 0.20 W/(m·K), area 5 m², thickness 0.10 m and ΔT = 10 K conducts approximately P = 100 W.",
+
+  "section11Title": "Convection and Moving Fluids",
+  "section11Content": "Convection transfers energy through the motion of liquids or gases, alongside conduction within the fluid. Natural convection occurs when temperature-dependent density differences drive buoyant circulation; forced convection uses fans or pumps. A common engineering approximation is P = hA(T_surface − T_fluid), where h is a convection coefficient determined by geometry and flow conditions. It is not a universal material constant. Convection helps explain radiator performance, sea breezes, and cooling of electronics.",
+  "section11Example": "A fan increases airflow over a warm heat sink, often increasing h and therefore the heat removed per second at the same surface temperature.",
+
+  "section12Title": "Thermal Radiation",
+  "section12Content": "Every object above absolute zero emits electromagnetic radiation. Unlike conduction and convection, radiation can travel through a vacuum. An ideal blackbody emits power P = σAT⁴, where T is absolute temperature and σ is the Stefan–Boltzmann constant. A real surface has emissivity ε, and net exchange with large surroundings can be modeled as P_net = εσA(T⁴ − T_sur⁴). Emissivity, surface area, and the fourth-power temperature dependence make radiation important for hot objects and spacecraft.",
+  "section12Example": "For otherwise identical blackbody surfaces, doubling absolute temperature multiplies emitted power by 2⁴ = 16. Doubling Celsius temperature does not have this effect.",
+
+  "section13Title": "Latent Heat and Phase Transitions",
+  "section13Content": "During a first-order phase change at fixed pressure, added or removed energy can change phase without changing temperature. The latent heat relation Q = mL uses the specific latent heat L for fusion or vaporization. Melting separates particles from their ordered solid arrangement; vaporization requires much more energy for many substances because molecules become widely separated. Temperature plateaus on heating curves reveal phase changes, but their precise temperatures depend on pressure and composition.",
+  "section13Example": "At atmospheric pressure, melting 0.50 kg of ice at 0 °C requires approximately 0.50 × 334,000 = 167,000 J, without warming the resulting water.",
+
+  "section14Title": "Evaporation, Boiling, and Cooling",
+  "section14Content": "Evaporation occurs at a liquid surface across a range of temperatures when energetic molecules escape. Boiling occurs when vapor bubbles can form throughout the liquid, which happens when vapor pressure reaches the surrounding pressure. Because evaporation preferentially removes relatively energetic molecules, the remaining liquid can cool. Wind, humidity, exposed area, and ambient temperature affect evaporation rates. Boiling temperature falls at lower atmospheric pressure, so cooking conditions change with altitude.",
+  "section14Example": "Sweat cools skin as water evaporates; the energy needed for vaporization comes partly from the skin and surrounding air.",
+
+  "section15Title": "Thermal Balance in Real Systems",
+  "section15Content": "Real thermal problems combine energy storage, transfer mechanisms, and environmental conditions. A simple transient model for a uniformly warm object is mc(dT/dt) = −hA(T − T_air), assuming constant properties and negligible internal gradients. The resulting temperature difference decays exponentially with time constant τ = mc/(hA). This lumped model is useful only when the object’s interior stays approximately uniform in temperature. More complex systems require spatial conduction equations, radiation terms, or phase-change models.",
+  "section15Example": "A 0.5 kg object with c = 900 J/(kg·K), h = 10 W/(m²·K), and A = 0.10 m² has τ = (0.5 × 900)/(10 × 0.10) = 450 s. After one time constant, its temperature excess is about 37% of its initial value.",
+
+  "quiz": [
+    {
+      "question": "Which condition defines thermal equilibrium?",
+      "optionA": "Equal masses",
+      "optionB": "No net heat transfer between systems",
+      "optionC": "Equal internal energies",
+      "optionD": "Equal volumes",
+      "correctAnswer": "B",
+      "explanation": "Thermal equilibrium requires equal temperatures, not equal total energies."
+    },
+    {
+      "question": "What principle permits a thermometer to compare temperatures?",
+      "optionA": "Conservation of momentum",
+      "optionB": "Zeroth law of thermodynamics",
+      "optionC": "Hooke law",
+      "optionD": "Archimedes principle",
+      "correctAnswer": "B",
+      "explanation": "The zeroth law establishes temperature as a consistent equilibrium property."
+    },
+    {
+      "question": "What is 20 °C in kelvin?",
+      "optionA": "253.15 K",
+      "optionB": "293.15 K",
+      "optionC": "303.15 K",
+      "optionD": "320 K",
+      "correctAnswer": "B",
+      "explanation": "Add 273.15 to the Celsius temperature."
+    },
+    {
+      "question": "Which statement best describes internal energy?",
+      "optionA": "Energy transferred only by friction",
+      "optionB": "Microscopic kinetic and potential energies within a system",
+      "optionC": "Only the kinetic energy of its center of mass",
+      "optionD": "The same as temperature",
+      "correctAnswer": "B",
+      "explanation": "Internal energy includes microscopic motion and interactions, not bulk kinetic energy."
+    },
+    {
+      "question": "Heat is best defined as what?",
+      "optionA": "A material stored in hot objects",
+      "optionB": "Energy transfer caused by temperature difference",
+      "optionC": "The temperature of an object",
+      "optionD": "All mechanical work",
+      "correctAnswer": "B",
+      "explanation": "Heat refers to energy in transit across a boundary due to a temperature difference."
+    },
+    {
+      "question": "How much energy heats 1 kg of water by 2 K if c = 4180 J/(kg·K)?",
+      "optionA": "2090 J",
+      "optionB": "4180 J",
+      "optionC": "8360 J",
+      "optionD": "16,720 J",
+      "correctAnswer": "C",
+      "explanation": "Use Q = mcΔT = 1 × 4180 × 2 = 8360 J."
+    },
+    {
+      "question": "In ideal calorimetry with no work or heat loss, what holds?",
+      "optionA": "Each object gains heat",
+      "optionB": "Total heat exchanged sums to zero",
+      "optionC": "Final temperature equals the hotter initial temperature",
+      "optionD": "Heat capacity vanishes",
+      "correctAnswer": "B",
+      "explanation": "Energy gained by colder components equals energy lost by hotter components."
+    },
+    {
+      "question": "What happens to a freely expanding metal rod when heated?",
+      "optionA": "Its length generally increases",
+      "optionB": "Its mass increases",
+      "optionC": "Its density necessarily increases",
+      "optionD": "Its length remains fixed",
+      "correctAnswer": "A",
+      "explanation": "Most metals have positive linear thermal expansion coefficients."
+    },
+    {
+      "question": "Why must pressure be specified for gas expansion?",
+      "optionA": "Gas mass changes automatically",
+      "optionB": "Gas volume depends on both temperature and pressure",
+      "optionC": "Gases have no thermal motion",
+      "optionD": "Pressure is always zero",
+      "correctAnswer": "B",
+      "explanation": "Gas state variables are coupled; heating at fixed pressure differs from heating at fixed volume."
+    },
+    {
+      "question": "Doubling slab thickness while other factors remain fixed changes steady conduction how?",
+      "optionA": "Doubles it",
+      "optionB": "Halves it",
+      "optionC": "Quadruples it",
+      "optionD": "Leaves it unchanged",
+      "correctAnswer": "B",
+      "explanation": "Fourier’s slab relation has transfer rate inversely proportional to thickness."
+    },
+    {
+      "question": "What distinguishes forced convection?",
+      "optionA": "It requires radiation",
+      "optionB": "An external device drives fluid motion",
+      "optionC": "It occurs only in solids",
+      "optionD": "It has no conduction component",
+      "correctAnswer": "B",
+      "explanation": "Fans and pumps impose fluid movement, enhancing convective transport."
+    },
+    {
+      "question": "Why can the Sun warm Earth through space?",
+      "optionA": "Conduction through vacuum",
+      "optionB": "Convection through vacuum",
+      "optionC": "Electromagnetic radiation crosses vacuum",
+      "optionD": "Air transports heat across space",
+      "correctAnswer": "C",
+      "explanation": "Thermal radiation needs no material medium."
+    },
+    {
+      "question": "What does energy supplied during melting at constant pressure primarily do?",
+      "optionA": "Raise temperature continuously",
+      "optionB": "Change the phase at nearly constant temperature",
+      "optionC": "Increase total mass",
+      "optionD": "Eliminate internal energy",
+      "correctAnswer": "B",
+      "explanation": "Latent energy changes the microscopic arrangement rather than raising temperature during the transition."
+    },
+    {
+      "question": "Which statement about evaporation is correct?",
+      "optionA": "It occurs only at the boiling point",
+      "optionB": "It can occur below the boiling point",
+      "optionC": "It requires a vacuum",
+      "optionD": "It never cools a liquid",
+      "correctAnswer": "B",
+      "explanation": "Surface molecules can escape at temperatures below the boiling point."
+    },
+    {
+      "question": "What does the time constant τ = mc/(hA) indicate?",
+      "optionA": "Time to reach absolute zero",
+      "optionB": "Time for excess temperature to fall to about 37%",
+      "optionC": "Time to double mass",
+      "optionD": "Time until convection stops completely",
+      "correctAnswer": "B",
+      "explanation": "Exponential cooling leaves e⁻¹ ≈ 0.368 of the initial temperature difference after τ."
+    }
+  ]
+}
