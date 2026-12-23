@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_025",
+  "lessonNumber": 25,
+  "lessonTitle": "Atomic, Nuclear, and Particle Physics",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Explore atomic structure and spectra, nuclear binding, radioactivity, fission, fusion, radiation measurement, elementary particles, and modern particle experiments.",
+  "lessonImage": "",
+
+  "section1Title": "Atoms as Structured Physical Systems",
+  "section1Content": "Atoms consist of a compact positively charged nucleus surrounded by electrons described by quantum states. Most atomic volume is occupied by the electron probability distribution rather than solid material. Atomic size is typically around 10⁻¹⁰ m, while a nuclear radius is around 10⁻¹⁵ m. This enormous scale difference explains why matter is mostly empty space in the classical geometric sense, although quantum and electromagnetic effects prevent ordinary objects from passing through each other. Atomic properties depend on nuclear charge and electron configuration.",
+  "section1Example": "If an atom were scaled to 100 m across, its nucleus would be only about a millimeter across, illustrating the approximate five-order-of-magnitude radius difference.",
+
+  "section2Title": "Atomic Number, Isotopes, and Nuclides",
+  "section2Content": "The atomic number Z counts protons and identifies the chemical element. Mass number A counts protons plus neutrons, so neutron number N = A − Z. Isotopes share Z but differ in N; their chemistry is often similar, while nuclear stability and mass differ. A nuclide is specified by its proton and neutron counts. Atomic mass in unified atomic mass units is not exactly the integer A because of binding energy and particle mass differences.",
+  "section2Example": "Carbon-14 has Z = 6 and A = 14, so it contains six protons and eight neutrons. A neutral carbon-14 atom also has six electrons.",
+
+  "section3Title": "Quantized Atomic Energy Levels",
+  "section3Content": "Electrons in atoms occupy discrete bound energy states. Transitions between states involve absorption or emission of photons with energy ΔE = hf, provided the transition is allowed by quantum selection rules. Spectral lines therefore reveal energy differences rather than continuous arbitrary electron energies. The simplest hydrogen atom can be modeled analytically, while multi-electron atoms require approximations for electron interactions. Energy levels should not be imagined as literal circular tracks in a planetary atom.",
+  "section3Example": "A transition with energy difference 3.0 eV emits a photon of wavelength λ ≈ 1240 eV·nm / 3.0 eV ≈ 413 nm, in the violet part of visible light.",
+
+  "section4Title": "Hydrogen Spectrum and the Bohr Model",
+  "section4Content": "The Bohr model assigns hydrogen electron energies E_n = −13.6 eV/n² for n = 1,2,... . It successfully predicts many hydrogen spectral wavelengths but does not fully describe quantum wavefunctions, fine structure, or multi-electron atoms. The Rydberg relation 1/λ = R_H(1/n_f² − 1/n_i²) describes emission for n_i > n_f. Modern quantum mechanics replaces fixed classical orbits with orbitals.",
+  "section4Example": "For a hydrogen transition n = 3 to n = 2, photon energy is 13.6(1/4 − 1/9) ≈ 1.89 eV, producing the red H-alpha line near 656 nm.",
+
+  "section5Title": "Electron Orbitals and Quantum Numbers",
+  "section5Content": "Atomic orbitals are quantum states characterized by principal, orbital angular momentum, magnetic, and spin quantum numbers. The principal quantum number n influences energy and spatial extent; l describes orbital angular momentum; m_l labels its projection. Electron spin provides two possible spin projections. The familiar s, p, d, and f labels correspond to l = 0,1,2,3. Orbital shapes represent probability distributions, not rigid electron paths.",
+  "section5Example": "A p subshell has three possible m_l values, −1, 0, and +1, and can accommodate up to six electrons when spin is included.",
+
+  "section6Title": "Nuclear Size and the Strong Interaction",
+  "section6Content": "Nuclei contain protons and neutrons, collectively called nucleons. Their radius approximately follows R = r₀A^(1/3), with r₀ around 1.2 fm, reflecting nearly constant nuclear density. The residual strong nuclear interaction binds nucleons despite electrostatic repulsion among protons. This residual force is related to the underlying strong interaction between quarks and gluons. Nuclear forces are short-ranged and depend on nucleon configuration, so simple classical force pictures are incomplete.",
+  "section6Example": "A nucleus with A = 64 has radius roughly R ≈ 1.2 × 64^(1/3) = 4.8 fm, about four times the reference length r₀.",
+
+  "section7Title": "Mass Defect and Nuclear Binding Energy",
+  "section7Content": "A bound nucleus has less mass than its separated constituent protons and neutrons. The mass difference Δm corresponds to binding energy E_b = Δmc², which must be supplied to separate the nucleus into free nucleons. Binding energy per nucleon provides a rough comparison of nuclear stability, but stability also depends on decay channels and quantum structure. Nuclear energy release in fission or fusion arises from differences in total mass-energy between initial and final states, not from creating energy.",
+  "section7Example": "A mass defect of 0.001 u corresponds to about 0.9315 MeV of binding energy because 1 u·c² ≈ 931.5 MeV.",
+
+  "section8Title": "Radioactivity and Decay Law",
+  "section8Content": "Unstable nuclei can transform spontaneously through radioactive decay. For a population of identical unstable nuclei, N(t) = N₀e^(−λt), where λ is decay constant; half-life t_1/2 = ln 2/λ. Individual decay times are unpredictable, but large populations follow reliable statistical laws. Activity A_act = λN is the expected number of decays per second, measured in becquerels. A short half-life implies a larger decay probability per unit time for each nucleus, not necessarily greater exposure risk in every situation.",
+  "section8Example": "A sample initially containing 8000 unstable nuclei with a 2-hour half-life has about 1000 undecayed nuclei after 6 hours, or three half-lives.",
+
+  "section9Title": "Alpha, Beta, and Gamma Radiation",
+  "section9Content": "Alpha decay emits a helium-4 nucleus and lowers Z by two and A by four. Beta-minus decay converts a neutron into a proton while emitting an electron and antineutrino; Z rises by one while A stays fixed. Gamma emission releases a high-energy photon from an excited nucleus without changing Z or A. Different radiation types have different charge, mass, penetration, and ionization behavior. Shielding and detection depend on energy and material, so broad statements such as gamma always being most dangerous are misleading.",
+  "section9Example": "Uranium-238 undergoing alpha decay becomes thorium-234: its atomic number falls from 92 to 90 and mass number from 238 to 234.",
+
+  "section10Title": "Nuclear Fission and Chain Reactions",
+  "section10Content": "Fission splits a heavy nucleus into lighter fragments, typically releasing neutrons and energy. A neutron-induced fission event can produce additional neutrons that trigger further fissions, forming a chain reaction. The effective multiplication factor k_eff describes whether the neutron population decreases (subcritical), remains steady (critical), or grows (supercritical). Controlled reactors use fuel geometry, neutron moderation where appropriate, control materials, and cooling systems. Reactor power and safety depend on more than the energy of a single event.",
+  "section10Example": "A typical fission of uranium-235 releases energy of order 200 MeV, roughly 3.2 × 10⁻¹¹ J per fission. Large total output requires enormous numbers of events.",
+
+  "section11Title": "Nuclear Fusion and Stellar Energy",
+  "section11Content": "Fusion joins light nuclei into more tightly bound products and can release energy because final mass-energy is lower. Stars produce energy mainly through fusion pathways that convert hydrogen into helium, with detailed reactions depending on stellar mass and temperature. Fusion requires overcoming electrostatic repulsion, aided by high temperatures and quantum tunneling. Terrestrial fusion research uses magnetic or inertial confinement, but achieving useful sustained net electricity is a demanding engineering challenge.",
+  "section11Example": "The deuterium-tritium reaction produces helium-4 and a neutron with about 17.6 MeV of released energy, shared between the products.",
+
+  "section12Title": "Radiation Detection and Dosimetry",
+  "section12Content": "Ionizing radiation can be detected through ionization, scintillation light, or semiconductor charge signals. A Geiger–Müller counter counts events but does not by itself fully characterize radiation energy or absorbed dose. Absorbed dose is measured in gray (Gy = J/kg), while equivalent and effective dose use sieverts (Sv) to account for radiation type and, for effective dose, tissue weighting. Activity in becquerels is not interchangeable with dose. Responsible interpretation requires exposure geometry, energy, time, and shielding.",
+  "section12Example": "A tissue sample absorbing 0.002 J of radiation energy per kilogram receives 0.002 Gy, or 2 mGy, regardless of how many becquerels the source has.",
+
+  "section13Title": "Fundamental Particles and the Standard Model",
+  "section13Content": "The Standard Model describes known elementary matter particles and three nongravitational interactions. Quarks and leptons occur in three generations. Six quark flavors combine into hadrons, while charged leptons include electron, muon, and tau with corresponding neutrinos. Gauge bosons mediate interactions: photons for electromagnetism, gluons for the strong interaction, and W and Z bosons for the weak interaction. The Higgs boson is associated with the Higgs field and electroweak symmetry breaking. Gravity is not incorporated into the Standard Model.",
+  "section13Example": "A proton consists predominantly of two up valence quarks and one down valence quark, giving charge 2/3 + 2/3 − 1/3 = +1 in units of e.",
+
+  "section14Title": "Quarks, Hadrons, and Confinement",
+  "section14Content": "Quarks carry fractional electric charge and color charge. The strong interaction, described by quantum chromodynamics, binds quarks with gluons into color-neutral hadrons. Baryons contain three valence quarks in the simplest picture, while mesons contain a quark-antiquark pair. Quarks are not observed as isolated free particles under ordinary conditions because of confinement. Much of proton mass arises from strong-interaction energy rather than simply adding bare quark masses.",
+  "section14Example": "A neutron has valence content udd, with charge +2/3 − 1/3 − 1/3 = 0. It remains a composite strongly interacting particle despite being electrically neutral.",
+
+  "section15Title": "Particle Experiments and Open Questions",
+  "section15Content": "Particle accelerators use electric fields to increase charged-particle energies and magnetic fields to guide beams. Collisions can create short-lived particles whose properties are reconstructed from detector tracks, energy deposits, and missing momentum. Experiments test Standard Model predictions and search for phenomena beyond it. Outstanding questions include the nature of dark matter, neutrino masses, matter-antimatter asymmetry, and quantum gravity. A measured anomaly is not automatically a discovery; statistical significance and independent checks are essential.",
+  "section15Example": "In a collider detector, a charged particle curves in a magnetic field; its track curvature helps estimate momentum, while calorimeters measure deposited energy.",
+
+  "quiz": [
+    {
+      "question": "Which component contains most of an atom’s mass?",
+      "optionA": "Electron cloud",
+      "optionB": "Nucleus",
+      "optionC": "Photons around it",
+      "optionD": "Empty space",
+      "correctAnswer": "B",
+      "explanation": "Protons and neutrons dominate atomic mass."
+    },
+    {
+      "question": "An isotope has Z = 8 and A = 18. Its neutron count is:",
+      "optionA": "8",
+      "optionB": "10",
+      "optionC": "18",
+      "optionD": "26",
+      "correctAnswer": "B",
+      "explanation": "N = A − Z = 18 − 8 = 10."
+    },
+    {
+      "question": "What determines the frequency of an emitted atomic photon?",
+      "optionA": "Difference between energy levels",
+      "optionB": "Atomic diameter alone",
+      "optionC": "The laboratory clock",
+      "optionD": "Number of nearby observers",
+      "correctAnswer": "A",
+      "explanation": "Photon energy hf equals the allowed transition energy difference."
+    },
+    {
+      "question": "Hydrogen’s ground state in the Bohr model has n equal to:",
+      "optionA": "0",
+      "optionB": "1",
+      "optionC": "2",
+      "optionD": "Infinity",
+      "correctAnswer": "B",
+      "explanation": "The lowest allowed principal quantum number is n = 1."
+    },
+    {
+      "question": "What orbital angular momentum quantum number corresponds to a p orbital?",
+      "optionA": "0",
+      "optionB": "1",
+      "optionC": "2",
+      "optionD": "3",
+      "correctAnswer": "B",
+      "explanation": "The p label means l = 1."
+    },
+    {
+      "question": "If mass number A increases eightfold, approximate nuclear radius changes by:",
+      "optionA": "A factor of 2",
+      "optionB": "A factor of 8",
+      "optionC": "A factor of 64",
+      "optionD": "No change",
+      "correctAnswer": "A",
+      "explanation": "Radius scales with A^(1/3), and the cube root of eight is two."
+    },
+    {
+      "question": "A positive nuclear mass defect corresponds to:",
+      "optionA": "Binding energy",
+      "optionB": "Zero nuclear interaction",
+      "optionC": "Negative proton count",
+      "optionD": "Loss of electric charge",
+      "correctAnswer": "A",
+      "explanation": "The mass difference is equivalent to the energy required to separate the bound nucleus."
+    },
+    {
+      "question": "After two half-lives, what fraction of original unstable nuclei remains?",
+      "optionA": "1/2",
+      "optionB": "1/4",
+      "optionC": "1/8",
+      "optionD": "None",
+      "correctAnswer": "B",
+      "explanation": "Each half-life halves the remaining population."
+    },
+    {
+      "question": "In beta-minus decay, atomic number generally:",
+      "optionA": "Decreases by two",
+      "optionB": "Increases by one",
+      "optionC": "Stays zero",
+      "optionD": "Increases by four",
+      "correctAnswer": "B",
+      "explanation": "A neutron becomes a proton, raising Z by one."
+    },
+    {
+      "question": "A critical steady-state fission chain reaction has k_eff approximately:",
+      "optionA": "0",
+      "optionB": "0.5",
+      "optionC": "1",
+      "optionD": "10",
+      "correctAnswer": "C",
+      "explanation": "At criticality, successive neutron generations sustain the same average population."
+    },
+    {
+      "question": "Why can fusion of light nuclei release energy?",
+      "optionA": "Products can have greater binding energy per nucleon",
+      "optionB": "Energy is created from nothing",
+      "optionC": "All protons vanish",
+      "optionD": "Gravity becomes repulsive",
+      "correctAnswer": "A",
+      "explanation": "The products can have lower total mass-energy and higher binding per nucleon."
+    },
+    {
+      "question": "What does the gray measure?",
+      "optionA": "Decays per second",
+      "optionB": "Absorbed energy per unit mass",
+      "optionC": "Electric potential",
+      "optionD": "Photon wavelength",
+      "correctAnswer": "B",
+      "explanation": "One gray equals one joule deposited per kilogram."
+    },
+    {
+      "question": "Which particles are leptons?",
+      "optionA": "Electrons and neutrinos",
+      "optionB": "Protons and neutrons",
+      "optionC": "Pions and kaons",
+      "optionD": "Gluons and photons",
+      "correctAnswer": "A",
+      "explanation": "Electrons and neutrinos belong to the lepton family."
+    },
+    {
+      "question": "A conventional meson consists primarily of:",
+      "optionA": "Three electrons",
+      "optionB": "A quark and antiquark",
+      "optionC": "Three neutrinos",
+      "optionD": "Two photons",
+      "correctAnswer": "B",
+      "explanation": "Mesons are quark-antiquark hadrons in the simple constituent model."
+    },
+    {
+      "question": "Why do collider detectors use magnetic fields around tracking systems?",
+      "optionA": "To curve charged tracks for momentum measurement",
+      "optionB": "To stop all neutral particles",
+      "optionC": "To change particle mass",
+      "optionD": "To eliminate background completely",
+      "correctAnswer": "A",
+      "explanation": "Track curvature depends on charge and momentum in a known magnetic field."
+    }
+  ]
+}
