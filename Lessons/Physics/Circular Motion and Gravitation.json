@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_008",
+  "lessonNumber": 8,
+  "lessonTitle": "Circular Motion and Gravitation",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Understand angular motion, centripetal acceleration, gravitational fields, orbital dynamics, Kepler’s laws, satellite periods, and escape speed through worked examples.",
+  "lessonImage": "",
+
+  "section1Title": "Circular Motion and Changing Velocity",
+  "section1Content": "An object moving around a circle can have constant speed while its velocity changes continuously because velocity includes direction. This means circular motion is accelerated motion even when a speedometer would show a steady reading. At each point, instantaneous velocity is tangent to the path, whereas the acceleration needed to bend that path points toward its center in uniform circular motion. Circular motion appears in wheels, rotating machinery, amusement rides, and orbital motion. The circular model assumes a fixed radius; real paths may be elliptical or irregular. Understanding the difference between speed and velocity prevents the common mistake of concluding that constant-speed motion has no acceleration.",
+  "section1Example": "A car rounds a circular bend at 15 m/s without changing its speed. Its velocity still changes direction, so a net inward force is required to follow the curve.",
+
+  "section2Title": "Angular Displacement and Radians",
+  "section2Content": "Angular position describes where an object lies around a circle, and angular displacement measures the change in that position. The radian is defined by θ = s/r, where s is arc length and r is radius. One complete revolution is 2π radians or 360 degrees. Radians are dimensionless in SI, but naming the unit clarifies that the number describes an angle. Using radians makes relationships between angular and linear quantities particularly simple. An angle alone does not specify the distance traveled because the same angle corresponds to a longer arc on a larger circle.",
+  "section2Example": "A wheel of radius 0.40 m turns through 1.5 radians. A point on its rim travels arc length s = rθ = 0.60 m.",
+
+  "section3Title": "Angular Speed, Period, and Frequency",
+  "section3Content": "Angular speed ω measures angular displacement per unit time and is commonly expressed in rad/s. Period T is the time for one complete revolution, while frequency f counts revolutions per second in hertz. For uniform circular motion, f = 1/T and ω = 2πf = 2π/T. A larger frequency means a shorter period, not a larger radius. These quantities characterize repeating motion independently of the size of the circular path. When rotation is nonuniform, instantaneous angular speed can differ from its average.",
+  "section3Example": "A fan rotating at 120 revolutions per minute makes 2 revolutions per second, so f = 2 Hz, T = 0.50 s, and ω ≈ 12.57 rad/s.",
+
+  "section4Title": "Tangential Speed and Radius",
+  "section4Content": "A point at distance r from the rotation axis has tangential speed v = rω for rigid rotation. Points on the same rigid wheel share angular speed but not tangential speed: points farther from the axis travel greater distances each second. This relationship applies instantaneously even when angular speed changes. It also distinguishes a spinning object from an object translating along a straight line. When using the formula, angular speed should be expressed in radians per second.",
+  "section4Example": "On a wheel rotating at 5 rad/s, a point 0.20 m from the center moves at 1.0 m/s, while a point 0.50 m away moves at 2.5 m/s.",
+
+  "section5Title": "Centripetal Acceleration",
+  "section5Content": "For uniform circular motion, the inward or centripetal acceleration has magnitude ac = v²/r = ω²r. Its direction continually changes so that it points toward the circle center. The formula shows that doubling speed at fixed radius quadruples acceleration, while increasing radius at fixed speed reduces it. This is a geometric consequence of changing velocity direction, not a separate kind of force. If speed also changes, tangential acceleration must be considered in addition to the inward component.",
+  "section5Example": "A bicycle moving at 8 m/s around a curve of radius 20 m has inward acceleration ac = 64/20 = 3.2 m/s².",
+
+  "section6Title": "Centripetal Force Is a Net Force",
+  "section6Content": "The required inward net force for a mass m moving uniformly in a circle is Fnet,inward = mv²/r. The term centripetal describes the direction and role of the net force, not an additional force to draw beside tension, gravity, or friction. A string may provide the inward force for a whirling ball; friction may provide it for a turning car. If the inward force disappears, the object initially moves tangent to the circle rather than flying radially outward.",
+  "section6Example": "A 0.5 kg ball moves at 4 m/s in a circle of radius 2 m. The inward net force is 0.5 × 16/2 = 4 N, supplied by the string tension in an ideal horizontal setup.",
+
+  "section7Title": "Banked Turns and Road Friction",
+  "section7Content": "A vehicle turning on a flat road needs horizontal inward force, commonly provided by static friction between tires and road. On an ideal frictionless banked curve, the normal force has a horizontal component that supplies centripetal acceleration. For bank angle θ and curve radius r, the design-speed relation is tan θ = v²/(rg). Real roads involve tire grip, speed ranges, and changing conditions. The normal force is not simply equal to weight on a banked surface.",
+  "section7Example": "For a frictionless banked turn of radius 50 m at 15 m/s, tan θ = 225/(50 × 9.81) ≈ 0.459, giving θ ≈ 24.7°.",
+
+  "section8Title": "Vertical Circles and Apparent Weight",
+  "section8Content": "In a vertical circle, gravity changes its radial component around the path, so the normal force or tension usually varies with position. At the bottom, the net inward direction is upward; at the top, it is downward. A roller-coaster rider’s apparent weight is associated with the contact force from the seat, not directly with gravitational weight. A vehicle remaining in contact at the top of an ideal inside loop requires sufficient speed for the necessary inward acceleration. Real rides have additional engineering and safety constraints.",
+  "section8Example": "At the bottom of a circular dip, a 60 kg rider moving at 10 m/s on a path of radius 20 m experiences seat force N = mg + mv²/r ≈ 889 N.",
+
+  "section9Title": "Newton’s Universal Law of Gravitation",
+  "section9Content": "Newton’s law of universal gravitation states that two point masses attract with force magnitude F = Gm1m2/r², where r is their separation and G ≈ 6.674 × 10⁻¹¹ N·m²/kg². The force acts along the line joining the masses and is equal and opposite on the two objects. For spherical bodies with symmetric mass distributions, the external gravitational field behaves as though mass were concentrated at the center. The inverse-square dependence means doubling separation reduces force to one quarter. This law explains many planetary motions accurately but is not the final description of gravity in every regime.",
+  "section9Example": "If two small masses are moved from 1 m apart to 2 m apart without changing their masses, their mutual gravitational attraction becomes one quarter as large.",
+
+  "section10Title": "Gravitational Field Strength and Weight",
+  "section10Content": "Gravitational field strength g at a point is the gravitational force per unit test mass. Outside a spherical mass M, its magnitude is g = GM/r² and points toward the mass center. Weight is W = mg, so weight changes with location while an object’s mass remains the same. Near Earth’s surface g is approximately 9.81 N/kg, numerically equal to 9.81 m/s². The value decreases with altitude and varies slightly with latitude and local geology.",
+  "section10Example": "At an altitude where the distance from Earth’s center is twice Earth’s radius, the ideal inverse-square model gives gravitational field strength one quarter of its surface value.",
+
+  "section11Title": "Gravitational Potential Energy Beyond Earth",
+  "section11Content": "For two point masses or suitable spherical bodies, gravitational potential energy is U = −GMm/r when zero potential is defined at infinite separation. The negative sign reflects that energy must be supplied to separate gravitationally bound objects to infinity. Near Earth’s surface, the change in this expression reduces approximately to ΔU = mgΔh for small height changes. The absolute value depends on the chosen reference, but energy differences govern physical predictions. This more general formula is needed for satellites and distant orbits.",
+  "section11Example": "Moving a satellite farther from Earth increases its gravitational potential energy toward zero, even though U remains negative while the satellite is gravitationally bound.",
+
+  "section12Title": "Circular Orbits and Orbital Speed",
+  "section12Content": "A satellite in a circular orbit is continually falling toward the central body while moving sideways fast enough to keep missing it. Gravity supplies the inward net force, so GMm/r² = mv²/r, giving v = √(GM/r). Satellite mass cancels from the ideal orbital-speed expression. A higher circular orbit has a lower orbital speed, although the orbit’s circumference is larger. These relations assume a central spherical mass and negligible effects from other bodies or atmospheric drag.",
+  "section12Example": "For Earth with GM ≈ 3.986 × 10¹⁴ m³/s² and orbital radius about 7.0 × 10⁶ m, circular orbital speed is approximately 7.55 km/s.",
+
+  "section13Title": "Kepler’s Laws and Elliptical Orbits",
+  "section13Content": "Kepler’s first law describes planetary orbits as ellipses with the Sun at one focus. The second law states that the line from Sun to planet sweeps equal areas in equal times, so planets move faster near perihelion than near aphelion. The third law relates orbital period and semimajor axis: T² is proportional to a³ for bodies orbiting the same dominant central mass. Newtonian gravity explains these patterns and extends them to satellites. Real orbital motion is influenced by additional gravitational bodies and perturbations.",
+  "section13Example": "A planet on an elliptical orbit speeds up as it approaches the Sun and slows as it moves away, while equal areas are swept during equal time intervals.",
+
+  "section14Title": "Orbital Periods and Geostationary Satellites",
+  "section14Content": "For an ideal circular orbit around a central mass M, period T = 2π√(r³/GM). Orbital period increases with radius because higher satellites travel a longer path at lower speed. A geostationary satellite must orbit in Earth’s equatorial plane, move in the same rotational direction as Earth, and have an orbital period equal to one sidereal day. A satellite with only the correct period but a tilted orbit is not fixed over one point on the equator.",
+  "section14Example": "A communications satellite with a sidereal-day period in a circular equatorial prograde orbit appears nearly stationary above a fixed longitude.",
+
+  "section15Title": "Escape Speed and Limits of Classical Gravity",
+  "section15Content": "Escape speed is the minimum initial speed needed to reach arbitrarily large distance with zero remaining speed in an ideal model without drag or further propulsion. From energy conservation, vesc = √(2GM/r). It is independent of the escaping object’s mass, but real launches involve atmosphere, rotation, fuel, and trajectory constraints. Escape speed differs from circular orbital speed by a factor of √2 at the same radius. Newtonian gravity works well for many spaceflight calculations, while general relativity becomes essential for extreme gravity or high-precision effects.",
+  "section15Example": "Near Earth’s surface, ideal escape speed is about 11.2 km/s, compared with ideal low circular orbital speed near 7.9 km/s before accounting for atmosphere and altitude.",
+
+  "quiz": [
+    {
+      "question": "Why is uniform circular motion accelerated?",
+      "optionA": "Mass changes each revolution",
+      "optionB": "Velocity direction changes continuously",
+      "optionC": "Speed must increase",
+      "optionD": "Gravity always vanishes",
+      "correctAnswer": "B",
+      "explanation": "Velocity is a vector, so changing direction means acceleration."
+    },
+
+    {
+      "question": "What arc length corresponds to 2 radians on a circle of radius 3 m?",
+      "optionA": "6 m",
+      "optionB": "1.5 m",
+      "optionC": "3 m",
+      "optionD": "9 m",
+      "correctAnswer": "A",
+      "explanation": "s = rθ = 3 × 2 = 6 m."
+    },
+
+    {
+      "question": "A wheel rotates at 4 Hz. Its period is...",
+      "optionA": "4 s",
+      "optionB": "2 s",
+      "optionC": "0.25 s",
+      "optionD": "8 s",
+      "correctAnswer": "C",
+      "explanation": "T = 1/f = 1/4 = 0.25 s."
+    },
+
+    {
+      "question": "At equal angular speed, which point on a rigid disk has greatest tangential speed?",
+      "optionA": "The center",
+      "optionB": "Any point equally",
+      "optionC": "The closest point to the axis",
+      "optionD": "The farthest point from the axis",
+      "correctAnswer": "D",
+      "explanation": "v = rω increases with radius."
+    },
+
+    {
+      "question": "A body moves at 6 m/s in a circle of radius 3 m. Centripetal acceleration is...",
+      "optionA": "2 m/s²",
+      "optionB": "12 m/s²",
+      "optionC": "18 m/s²",
+      "optionD": "36 m/s²",
+      "correctAnswer": "B",
+      "explanation": "ac = v²/r = 36/3 = 12 m/s²."
+    },
+
+    {
+      "question": "What is centripetal force?",
+      "optionA": "The inward resultant of real forces",
+      "optionB": "A new force added to tension",
+      "optionC": "A force always directed outward",
+      "optionD": "The same as kinetic energy",
+      "correctAnswer": "A",
+      "explanation": "Centripetal names the inward net-force requirement."
+    },
+
+    {
+      "question": "On an ideal frictionless banked curve, what provides the horizontal inward force?",
+      "optionA": "Weight alone",
+      "optionB": "Engine power",
+      "optionC": "The horizontal component of the normal force",
+      "optionD": "Air resistance only",
+      "correctAnswer": "C",
+      "explanation": "The tilted normal force supplies centripetal acceleration."
+    },
+
+    {
+      "question": "At the bottom of a vertical circular dip, the seat force on a rider is typically...",
+      "optionA": "Zero",
+      "optionB": "Less than weight",
+      "optionC": "Always equal to weight",
+      "optionD": "Greater than weight",
+      "correctAnswer": "D",
+      "explanation": "N − mg = mv²/r, so N exceeds mg."
+    },
+
+    {
+      "question": "If gravitational separation doubles, force becomes...",
+      "optionA": "Half",
+      "optionB": "One quarter",
+      "optionC": "Twice",
+      "optionD": "Four times",
+      "correctAnswer": "B",
+      "explanation": "The inverse-square law gives F proportional to 1/r²."
+    },
+
+    {
+      "question": "What happens to gravitational field strength when distance from a spherical mass center doubles?",
+      "optionA": "It becomes one quarter",
+      "optionB": "It doubles",
+      "optionC": "It stays unchanged",
+      "optionD": "It becomes four times larger",
+      "correctAnswer": "A",
+      "explanation": "g = GM/r²."
+    },
+
+    {
+      "question": "Why is gravitational potential energy negative when zero is at infinity?",
+      "optionA": "Gravity is repulsive",
+      "optionB": "Mass is negative",
+      "optionC": "Bound configurations lie below the chosen zero",
+      "optionD": "Energy is not conserved",
+      "correctAnswer": "C",
+      "explanation": "Energy must be added to separate bound masses to infinity."
+    },
+
+    {
+      "question": "For ideal circular orbits, what happens to orbital speed at larger radius?",
+      "optionA": "It increases",
+      "optionB": "It stays constant",
+      "optionC": "It becomes zero immediately",
+      "optionD": "It decreases",
+      "correctAnswer": "D",
+      "explanation": "v = √(GM/r) falls as radius grows."
+    },
+
+    {
+      "question": "Which statement is Kepler’s second law?",
+      "optionA": "All orbits are circles",
+      "optionB": "Equal areas are swept in equal times",
+      "optionC": "Period is independent of radius",
+      "optionD": "All planets move at constant speed",
+      "correctAnswer": "B",
+      "explanation": "Areal velocity is constant in the ideal two-body orbit."
+    },
+
+    {
+      "question": "Which is necessary for a geostationary orbit?",
+      "optionA": "An equatorial prograde orbit with sidereal-day period",
+      "optionB": "Any orbit with a 24-hour clock period",
+      "optionC": "A polar orbit",
+      "optionD": "An elliptical orbit with any inclination",
+      "correctAnswer": "A",
+      "explanation": "Geostationarity requires equatorial, circular, prograde motion matching Earth’s rotation."
+    },
+
+    {
+      "question": "How does escape speed compare with circular orbital speed at the same radius in the ideal model?",
+      "optionA": "They are equal",
+      "optionB": "Escape speed is half",
+      "optionC": "Escape speed is √2 times greater",
+      "optionD": "Escape speed is twice greater",
+      "correctAnswer": "C",
+      "explanation": "vesc/vcirc = √2."
+    }
+  ]
+}
