@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_023",
+  "lessonNumber": 23,
+  "lessonTitle": "Special and General Relativity",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Learn inertial frames, Lorentz transformations, time dilation, length contraction, spacetime, relativistic energy, curved gravity, black holes, and gravitational waves.",
+  "lessonImage": "",
+
+  "section1Title": "Why Classical Physics Needed Relativity",
+  "section1Content": "Newtonian mechanics assumes a universal time and uses Galilean transformations between inertial observers. Electromagnetism predicts a fixed vacuum light speed, creating tension with the simple addition of velocities. Experiments such as Michelson–Morley found no expected ether-wind effect, while later precision tests supported Lorentz-invariant physics. Einstein’s special relativity replaces universal simultaneity with a consistent spacetime description. It does not make classical mechanics useless: Newtonian predictions remain excellent when speeds are small compared with light speed and gravity is weak.",
+  "section1Example": "At 30 m/s, a car travels at only 10⁻⁷ times the speed of light, so relativistic corrections to ordinary driving calculations are negligible.",
+
+  "section2Title": "The Two Postulates of Special Relativity",
+  "section2Content": "Special relativity begins with two principles: the laws of physics take the same form in all inertial frames, and light in vacuum has the same speed c for all inertial observers regardless of source motion. These postulates apply to inertial observers and do not say every observer agrees on elapsed time or spatial distance. The invariant light speed forces changes to our understanding of simultaneity and measurement. The framework has been tested through particle physics, atomic clocks, and precision timing.",
+  "section2Example": "Two spacecraft pass each other and measure a vacuum light pulse. Each obtains c ≈ 3.00 × 10⁸ m/s, not c plus or minus their relative speed.",
+
+  "section3Title": "Events and Reference Frames",
+  "section3Content": "An event is a point in spacetime specified by three spatial coordinates and one time coordinate. Different inertial frames assign different coordinate values to the same event, but agree on whether two observers meet at that event. Choosing a reference frame means choosing a systematic set of clocks and rulers. Measurements of time and position must be made consistently within that frame; mixing coordinates from different frames produces errors. A spacetime diagram helps visualize events, worldlines, and light propagation.",
+  "section3Example": "A flash occurs where two passing spacecraft meet. Both observers agree that the flash and encounter coincide, even if they assign different coordinates to distant events.",
+
+  "section4Title": "Relativity of Simultaneity",
+  "section4Content": "Events simultaneous in one inertial frame need not be simultaneous in another moving frame. Synchronizing distant clocks requires a convention for light travel, and Lorentz transformations mix space and time coordinates. This is not merely a delay in what observers see; after accounting for signal travel, observers can still disagree about simultaneity of spatially separated events. Events at the same location in one frame are treated differently from events separated in space.",
+  "section4Example": "Two flashes at opposite ends of a moving train can be simultaneous in the track frame but occur at different coordinate times in the train frame.",
+
+  "section5Title": "Lorentz Factor and Transformations",
+  "section5Content": "For relative speed v along x, the Lorentz factor is γ = 1/√(1 − v²/c²). The coordinate transformations are x′ = γ(x − vt) and t′ = γ(t − vx/c²). At low speed, γ approaches one and the formulas reduce approximately to classical transformations. At speeds approaching c, the coupling between time and space becomes significant. These formulas compare inertial coordinate systems and should not be confused with direct visual appearances.",
+  "section5Example": "At v = 0.60c, γ = 1/√(1 − 0.36) = 1.25. Relativistic effects are therefore substantial.",
+
+  "section6Title": "Time Dilation and Proper Time",
+  "section6Content": "Proper time is the elapsed time measured by a clock traveling along the events being compared. For a clock moving at constant speed v relative to an inertial observer, the observer assigns Δt = γΔτ, where Δτ is the clock’s proper time. Each inertial observer can describe the other’s moving clocks as slow when comparisons are defined symmetrically; no contradiction arises because distant simultaneity differs. Real clock comparisons involving reunion require considering the complete paths.",
+  "section6Example": "A moving clock experiences 4 s of proper time at v = 0.60c. A laboratory observer assigns Δt = 1.25 × 4 = 5 s between the same two clock events.",
+
+  "section7Title": "Length Contraction",
+  "section7Content": "The proper length L₀ of an object is measured in the frame where it is at rest. An observer seeing the object move along its length measures L = L₀/γ, provided the positions of its endpoints are recorded simultaneously in that observer’s frame. Contraction occurs only along the direction of relative motion, not perpendicular to it. It is a difference between valid frame-dependent measurements, not a claim that the object is mechanically crushed.",
+  "section7Example": "A 10 m spacecraft moving at 0.80c relative to a station has γ ≈ 1.667, so the station measures its length along motion as about 6 m.",
+
+  "section8Title": "Relativistic Velocity Addition",
+  "section8Content": "Velocities do not simply add at speeds comparable to c. For collinear motion, u′ = (u − v)/(1 − uv/c²), with signs chosen according to frame directions. This relation ensures that combining subluminal velocities does not yield a speed above c. At low speeds, the denominator is nearly one and Galilean addition is recovered. The formula is especially important for particle beams and high-speed astronomical jets.",
+  "section8Example": "If one spacecraft moves at 0.80c and launches a probe forward at 0.80c in its own frame, the probe speed in the original frame is (0.8 + 0.8)/(1 + 0.64)c ≈ 0.976c.",
+
+  "section9Title": "Spacetime Interval and Causality",
+  "section9Content": "For two events in flat spacetime, the invariant interval can be expressed as s² = c²Δt² − Δx² − Δy² − Δz² using the stated sign convention. All inertial observers agree on this quantity even though they disagree on separate times and distances. Timelike separation permits a slower-than-light causal connection, lightlike separation permits a light signal, and spacelike separation cannot be linked by signals at or below c. Light cones therefore organize causal possibilities.",
+  "section9Example": "Two events separated by 1 light-second in distance and 0.5 s in time are spacelike separated, so no ordinary causal signal can connect them.",
+
+  "section10Title": "Relativistic Momentum and Energy",
+  "section10Content": "At relativistic speeds, momentum is p = γmv and total energy is E = γmc² for a particle of rest mass m. Its rest energy is E₀ = mc² and kinetic energy is K = (γ − 1)mc². The invariant relation E² = (pc)² + (mc²)² applies to free particles, including photons with zero rest mass and E = pc. These formulas replace classical p = mv and K = mv²/2 when v approaches c.",
+  "section10Example": "At v = 0.60c, γ = 1.25, so a particle’s kinetic energy is 0.25mc², whereas its rest energy remains mc².",
+
+  "section11Title": "Equivalence Principle and Gravity",
+  "section11Content": "The equivalence principle connects gravity and acceleration: in a sufficiently small freely falling laboratory, local nongravitational experiments resemble those in an inertial frame without gravity. Conversely, a uniformly accelerating laboratory can mimic aspects of a gravitational field locally. This insight motivated Einstein’s general relativity, where gravity is represented through spacetime geometry. The equivalence is local; tidal effects can distinguish a real gravitational field over a large enough region.",
+  "section11Example": "An astronaut floating inside an orbiting spacecraft feels weightless because spacecraft and astronaut are both in free fall, not because Earth’s gravity has vanished.",
+
+  "section12Title": "Curved Spacetime and Geodesics",
+  "section12Content": "General relativity describes gravitation as curvature of spacetime associated with energy, momentum, and stress. Freely falling bodies follow geodesics, the natural paths in curved spacetime, rather than being pulled by a Newtonian force in the same conceptual sense. The Einstein field equations relate spacetime curvature to the stress-energy tensor. In weak gravitational fields and at low speeds, the theory reproduces Newtonian gravity to excellent approximation. A common rubber-sheet analogy is limited because it uses gravity to illustrate gravity.",
+  "section12Example": "Earth orbits the Sun along a nearly geodesic path in the curved spacetime of the solar system, with small corrections beyond Newtonian orbital predictions.",
+
+  "section13Title": "Gravitational Time Dilation and Redshift",
+  "section13Content": "Clocks at different gravitational potentials can tick at different rates. In weak static fields, the fractional clock-rate difference is approximately Δf/f ≈ ΔΦ/c², where Φ is Newtonian gravitational potential. Light climbing out of a gravitational well is gravitationally redshifted when compared by stationary observers at different heights. These effects have been measured with precise clocks and must be accounted for in satellite navigation. They are distinct from Doppler shifts caused by relative motion, although both may contribute to observations.",
+  "section13Example": "GPS satellite clocks require relativistic corrections from both orbital speed and their higher gravitational potential; neglecting them would produce rapidly accumulating position errors.",
+
+  "section14Title": "Light Deflection, Lensing, and Black Holes",
+  "section14Content": "Curved spacetime bends light trajectories near massive objects. Gravitational lensing can magnify, distort, or multiply images of distant galaxies, providing evidence about matter distributions. A black hole has an event horizon, a boundary beyond which future-directed light signals cannot escape to distant observers. The Schwarzschild radius for a nonrotating uncharged black hole is r_s = 2GM/c². Real astrophysical black holes may rotate, and the full geometry is more complex.",
+  "section14Example": "For a mass equal to the Sun’s, r_s is about 3 km. This is the horizon radius if that mass were compressed into a nonrotating black hole, not the Sun’s actual radius.",
+
+  "section15Title": "Gravitational Waves and Tests of Relativity",
+  "section15Content": "Accelerating mass distributions with changing quadrupole moments can generate gravitational waves, ripples in spacetime curvature that propagate at light speed. Detectors such as LIGO measure extraordinarily small relative length changes from passing waves. Other tests of relativity include Mercury’s perihelion precession, gravitational redshift, light bending, and timing of binary pulsars. General relativity is highly successful, yet its reconciliation with quantum mechanics remains unresolved, particularly at extreme scales.",
+  "section15Example": "A gravitational wave strain h = 10⁻²¹ across a 4 km interferometer arm corresponds to a characteristic length change of order 4 × 10⁻¹⁸ m before detector response details.",
+
+  "quiz": [
+    {
+      "question": "When is Newtonian mechanics usually a good approximation?",
+      "optionA": "At speeds much less than c",
+      "optionB": "Only near black holes",
+      "optionC": "At speeds above c",
+      "optionD": "Only for photons",
+      "correctAnswer": "A",
+      "explanation": "Relativistic effects are tiny when v/c is very small."
+    },
+    {
+      "question": "According to special relativity, vacuum light speed measured by inertial observers is:",
+      "optionA": "Dependent on source speed",
+      "optionB": "The same for all",
+      "optionC": "Zero in a moving frame",
+      "optionD": "Infinite",
+      "correctAnswer": "B",
+      "explanation": "Invariant c is one of the theory’s postulates."
+    },
+    {
+      "question": "What is an event in relativity?",
+      "optionA": "A point in spacetime",
+      "optionB": "A speed only",
+      "optionC": "A force vector",
+      "optionD": "An entire reference frame",
+      "correctAnswer": "A",
+      "explanation": "An event has a position and time in a chosen coordinate system."
+    },
+    {
+      "question": "Which statement is correct?",
+      "optionA": "All inertial frames agree on distant simultaneity",
+      "optionB": "Distant simultaneity can depend on frame",
+      "optionC": "Time never changes coordinates",
+      "optionD": "Only accelerating observers measure time",
+      "correctAnswer": "B",
+      "explanation": "Lorentz transformations mix time and position for separated events."
+    },
+    {
+      "question": "At v = 0.80c, γ is approximately:",
+      "optionA": "1.00",
+      "optionB": "1.25",
+      "optionC": "1.67",
+      "optionD": "2.50",
+      "correctAnswer": "C",
+      "explanation": "γ = 1/√(1 − 0.64) = 1/0.6 ≈ 1.67."
+    },
+    {
+      "question": "If γ = 2 and proper time is 3 s, coordinate elapsed time is:",
+      "optionA": "1.5 s",
+      "optionB": "3 s",
+      "optionC": "6 s",
+      "optionD": "9 s",
+      "correctAnswer": "C",
+      "explanation": "Δt = γΔτ = 2 × 3 = 6 s."
+    },
+    {
+      "question": "A moving rod’s measured length along motion is:",
+      "optionA": "L₀γ",
+      "optionB": "L₀/γ",
+      "optionC": "Always L₀",
+      "optionD": "Zero at any speed",
+      "correctAnswer": "B",
+      "explanation": "Length contraction gives L = L₀/γ."
+    },
+    {
+      "question": "Two collinear speeds of 0.8c combined relativistically yield:",
+      "optionA": "1.6c",
+      "optionB": "Exactly c",
+      "optionC": "About 0.976c",
+      "optionD": "0.4c",
+      "correctAnswer": "C",
+      "explanation": "Relativistic addition keeps the combined speed below c."
+    },
+    {
+      "question": "Which separation cannot be causally connected by a light-speed-or-slower signal?",
+      "optionA": "Timelike",
+      "optionB": "Lightlike",
+      "optionC": "Spacelike",
+      "optionD": "Coincident",
+      "correctAnswer": "C",
+      "explanation": "Spacelike events lie outside each other’s light cones."
+    },
+    {
+      "question": "What is the rest energy of mass m?",
+      "optionA": "mv",
+      "optionB": "mc²",
+      "optionC": "γmv²",
+      "optionD": "Zero for all matter",
+      "correctAnswer": "B",
+      "explanation": "Rest energy is E₀ = mc²."
+    },
+    {
+      "question": "Why do astronauts in orbit feel weightless?",
+      "optionA": "Earth gravity is zero there",
+      "optionB": "They are in free fall",
+      "optionC": "They have no mass",
+      "optionD": "Light pressure cancels gravity",
+      "correctAnswer": "B",
+      "explanation": "Both spacecraft and occupants accelerate together under gravity."
+    },
+    {
+      "question": "In general relativity, free-falling objects approximately follow:",
+      "optionA": "Geodesics",
+      "optionB": "Always straight Euclidean lines",
+      "optionC": "Magnetic field lines",
+      "optionD": "Constant-pressure surfaces",
+      "correctAnswer": "A",
+      "explanation": "Geodesics describe free motion in curved spacetime."
+    },
+    {
+      "question": "Relative to a lower clock, a clock higher in Earth’s gravitational field generally ticks:",
+      "optionA": "More slowly",
+      "optionB": "More quickly",
+      "optionC": "At exactly the same rate in all circumstances",
+      "optionD": "Backward",
+      "correctAnswer": "B",
+      "explanation": "At higher gravitational potential, stationary clocks generally run faster."
+    },
+    {
+      "question": "What defines a black hole event horizon?",
+      "optionA": "A solid surface",
+      "optionB": "Boundary beyond which outgoing light cannot reach distant infinity",
+      "optionC": "A region without gravity",
+      "optionD": "An ordinary optical lens",
+      "correctAnswer": "B",
+      "explanation": "The horizon is a causal boundary, not necessarily a material surface."
+    },
+    {
+      "question": "What does a gravitational-wave detector such as LIGO measure?",
+      "optionA": "Changes in spacetime-induced arm lengths",
+      "optionB": "Only sound pressure",
+      "optionC": "Direct electric charge",
+      "optionD": "Atmospheric temperature alone",
+      "correctAnswer": "A",
+      "explanation": "Interferometry detects tiny differential length changes caused by passing gravitational waves."
+    }
+  ]
+}
