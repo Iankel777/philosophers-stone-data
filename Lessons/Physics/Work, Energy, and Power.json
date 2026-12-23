@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_006",
+  "lessonNumber": 6,
+  "lessonTitle": "Work, Energy, and Power",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Understand mechanical work, kinetic and potential energy, conservation, nonconservative forces, power, efficiency, and practical energy calculations.",
+  "lessonImage": "",
+
+  "section1Title": "Work as Energy Transfer by a Force",
+  "section1Content": "In mechanics, work measures energy transferred by a force acting through a displacement. For a constant force, W = Fd cos θ, where θ is the angle between force and displacement. Work is a scalar measured in joules (J), with 1 J = 1 N·m. A force perpendicular to displacement does zero work, even though it may change direction of motion. Work can be positive or negative depending on alignment.",
+  "section1Example": "A person pulls a suitcase 5 m with a 20 N horizontal force in the direction of motion, doing 100 J of work.",
+
+  "section2Title": "Positive, Negative, and Zero Work",
+  "section2Content": "Positive work transfers energy into the motion associated with a force component, while negative work removes kinetic energy in common mechanical situations. A force opposing displacement does negative work; a force perpendicular to displacement does zero work. These signs do not label a force as helpful or harmful. Several forces may do work simultaneously, and their contributions add algebraically.",
+  "section2Example": "Friction of 8 N opposing a crate sliding 3 m does −24 J of work; an upward normal force on a level floor does zero work.",
+
+  "section3Title": "Net Work and the Work–Energy Theorem",
+  "section3Content": "The work–energy theorem states that net work on a particle equals its change in kinetic energy: Wnet = ΔK. This follows from Newtonian dynamics and provides an alternative to solving for acceleration and time. Net work means the sum of work by all forces, not just the applied push. The theorem remains valid even when individual forces vary, provided work is calculated correctly.",
+  "section3Example": "A 2 kg cart accelerates from 3 to 5 m/s. Its kinetic energy changes by 0.5 × 2 × (25 − 9) = 16 J, so net work is 16 J.",
+
+  "section4Title": "Kinetic Energy and Speed",
+  "section4Content": "Translational kinetic energy is K = (1/2)mv² in classical mechanics. Because speed is squared, doubling speed quadruples kinetic energy for the same mass. Kinetic energy is nonnegative and independent of the direction of velocity. The formula applies when speeds are small compared with light speed and the object can be modeled appropriately.",
+  "section4Example": "A 1,000 kg car moving at 10 m/s has 50,000 J of kinetic energy; at 20 m/s it has 200,000 J.",
+
+  "section5Title": "Gravitational Potential Energy Near Earth",
+  "section5Content": "Potential energy describes energy associated with configuration in a conservative interaction. Near Earth, gravitational potential energy may be written Ug = mgh relative to a chosen reference height. Only differences in potential energy matter for ordinary mechanical predictions, so the zero level can be selected conveniently. Lifting an object slowly increases its gravitational potential energy when other effects are negligible.",
+  "section5Example": "Raising a 3 kg box by 2 m increases gravitational potential energy by approximately 3 × 9.81 × 2 = 58.9 J.",
+
+  "section6Title": "Elastic Potential Energy in Springs",
+  "section6Content": "An ideal spring obeying Hooke’s law exerts restoring force F = −kx, where k is stiffness and x is extension or compression from equilibrium. Its stored elastic potential energy is Us = (1/2)kx². The square means both compression and extension store positive energy. Real materials cease to behave like ideal springs beyond their elastic range.",
+  "section6Example": "A spring with k = 200 N/m compressed by 0.10 m stores 0.5 × 200 × 0.10² = 1 J.",
+
+  "section7Title": "Conservative Forces and Potential Energy",
+  "section7Content": "A conservative force does work that depends only on initial and final positions, not the path. Gravity and ideal spring forces are standard examples. For such forces, Wconservative = −ΔU. A closed path produces zero net work by a conservative force. This property allows motion to be analyzed using potential energy rather than tracking force along every segment.",
+  "section7Example": "Moving a book from a shelf to a higher shelf changes gravitational potential energy by the same amount whether it is lifted directly or carried along a ramp.",
+
+  "section8Title": "Conservation of Mechanical Energy",
+  "section8Content": "Mechanical energy is the sum Emech = K + U. If only conservative forces do work, mechanical energy remains constant. This does not mean kinetic or potential energy stays fixed: they can transform into each other. Choose a consistent system and reference level before applying the equation. Energy conservation often solves motion problems without calculating elapsed time.",
+  "section8Example": "A frictionless roller coaster descends 5 m, converting gravitational potential energy into kinetic energy; if released from rest, speed is about √(2gh) = 9.9 m/s.",
+
+  "section9Title": "Nonconservative Work and Thermal Energy",
+  "section9Content": "Friction, drag, and some applied forces can change a system’s mechanical energy. For a common mechanical model, Wnonconservative = Δ(K + U). Mechanical energy lost to friction is not destroyed; it transfers to internal energy and surroundings. Careful system boundaries are needed to avoid double-counting transfers. The total energy of an isolated system remains conserved.",
+  "section9Example": "A sliding block loses 40 J of mechanical energy to friction; the energy becomes thermal and other microscopic forms rather than vanishing.",
+
+  "section10Title": "Energy Bar Charts and System Boundaries",
+  "section10Content": "An energy diagram tracks initial and final stores together with transfers across a chosen system boundary. Including Earth with a falling object allows gravitational potential energy to be treated as internal to that system. Excluding Earth instead requires accounting for gravitational work crossing the boundary. Different bookkeeping choices can describe the same physical event if used consistently.",
+  "section10Example": "For a dropped ball and Earth as one system, gravitational potential energy decreases while the ball’s kinetic energy increases; the total remains constant if drag is negligible.",
+
+  "section11Title": "Power as the Rate of Work",
+  "section11Content": "Average power is Pavg = W/Δt, the work done or energy transferred per unit time. Its SI unit is the watt (W), equal to one joule per second. Two machines can perform the same work but have different power if one completes it faster. Instantaneous mechanical power for a force acting on a moving point is P = F · v.",
+  "section11Example": "A lift transfers 12,000 J in 6 s, giving average power of 2,000 W or 2 kW.",
+
+  "section12Title": "Efficiency and Useful Energy Output",
+  "section12Content": "Efficiency compares useful output energy or power with total input, η = useful output/input, often expressed as a percentage. It cannot exceed 100 percent for an ordinary device when all inputs and outputs are correctly accounted for. Energy that is not useful may be dissipated as heat, sound, or other forms. Efficiency depends on the intended task and system boundary.",
+  "section12Example": "A motor receiving 500 J of electrical energy and delivering 400 J of useful mechanical work has efficiency 400/500 = 80%.",
+
+  "section13Title": "Variable Forces and Work from Graphs",
+  "section13Content": "When force changes with position, work is the integral of the force component along displacement: W = ∫ F · dr. In one dimension, signed area under a force-versus-position graph gives work. A rectangular area represents constant force, while a triangular area can represent a linearly increasing force. The sign depends on the force component relative to displacement.",
+  "section13Example": "A spring force increasing linearly from 0 to 50 N over 0.20 m produces work magnitude equal to triangular area: 0.5 × 50 × 0.20 = 5 J.",
+
+  "section14Title": "Energy Methods Versus Force Methods",
+  "section14Content": "Newton’s laws and energy methods describe the same motion from different viewpoints. Force equations are useful for acceleration and contact interactions, while energy relations often connect speeds and positions directly. Energy is scalar, which can simplify problems, but it does not by itself give the direction of motion or every contact force. Selecting a method depends on what is known and what must be found.",
+  "section14Example": "For a frictionless sled descending a hill, energy conservation quickly finds its final speed; a force diagram is still needed to calculate the normal force.",
+
+  "section15Title": "Solving Work, Energy, and Power Problems",
+  "section15Content": "Begin by choosing the system, identifying initial and final states, and listing forces or energy transfers. Check whether the forces are conservative, whether friction or external work matters, and which reference height is convenient. Write a balanced energy equation, keep units consistent, and verify that signs and magnitudes make physical sense. Power questions additionally require time or instantaneous velocity.",
+  "section15Example": "A 4 kg object lifted 3 m in 2 s gains about 118 J of gravitational potential energy, requiring at least 59 W average mechanical power if other losses are ignored.",
+
+  "quiz": [
+    {
+      "question": "What is the work done by a 10 N force along a 4 m displacement in the same direction?",
+      "optionA": "2.5 J",
+      "optionB": "40 J",
+      "optionC": "14 J",
+      "optionD": "0 J",
+      "correctAnswer": "B",
+      "explanation": "W = Fd cos 0° = 10 × 4 = 40 J."
+    },
+
+    {
+      "question": "When is work by a constant force zero?",
+      "optionA": "When force is perpendicular to displacement",
+      "optionB": "When force is parallel to displacement",
+      "optionC": "Whenever the object moves",
+      "optionD": "Whenever force is nonzero",
+      "correctAnswer": "A",
+      "explanation": "cos 90° = 0, so perpendicular force does no work."
+    },
+
+    {
+      "question": "What does the work–energy theorem state?",
+      "optionA": "Work equals power times mass",
+      "optionB": "Kinetic energy never changes",
+      "optionC": "Net work equals change in kinetic energy",
+      "optionD": "All forces do positive work",
+      "correctAnswer": "C",
+      "explanation": "Wnet = ΔK."
+    },
+
+    {
+      "question": "If speed doubles at constant mass, kinetic energy becomes...",
+      "optionA": "Twice as large",
+      "optionB": "Half as large",
+      "optionC": "Unchanged",
+      "optionD": "Four times as large",
+      "correctAnswer": "D",
+      "explanation": "K depends on the square of speed."
+    },
+
+    {
+      "question": "A 2 kg object rises 5 m. Its gravitational potential energy increases by approximately...",
+      "optionA": "9.81 J",
+      "optionB": "98.1 J",
+      "optionC": "49.1 J",
+      "optionD": "196 J",
+      "correctAnswer": "B",
+      "explanation": "ΔU = mgh = 2 × 9.81 × 5 = 98.1 J."
+    },
+
+    {
+      "question": "What is the elastic potential energy of a 100 N/m spring stretched 0.2 m?",
+      "optionA": "2 J",
+      "optionB": "20 J",
+      "optionC": "10 J",
+      "optionD": "0.2 J",
+      "correctAnswer": "A",
+      "explanation": "U = 0.5 × 100 × 0.2² = 2 J."
+    },
+
+    {
+      "question": "What distinguishes a conservative force?",
+      "optionA": "Its work always increases speed",
+      "optionB": "It acts only vertically",
+      "optionC": "Its work depends only on endpoints",
+      "optionD": "It always produces zero work",
+      "correctAnswer": "C",
+      "explanation": "Path independence characterizes conservative work."
+    },
+
+    {
+      "question": "When is mechanical energy conserved?",
+      "optionA": "Whenever friction is present",
+      "optionB": "Only when velocity is zero",
+      "optionC": "Whenever any external work occurs",
+      "optionD": "When only conservative forces do work",
+      "correctAnswer": "D",
+      "explanation": "K + U remains constant under conservative-only work."
+    },
+
+    {
+      "question": "What happens to mechanical energy lost through friction?",
+      "optionA": "It is destroyed",
+      "optionB": "It is transferred to internal and other energy forms",
+      "optionC": "It becomes mass automatically",
+      "optionD": "It remains all kinetic",
+      "correctAnswer": "B",
+      "explanation": "Total energy is conserved even when mechanical energy decreases."
+    },
+
+    {
+      "question": "Why define a system boundary in energy accounting?",
+      "optionA": "To decide which energy stores and transfers are internal or external",
+      "optionB": "To make gravity disappear",
+      "optionC": "To eliminate measurement units",
+      "optionD": "To guarantee no losses",
+      "correctAnswer": "A",
+      "explanation": "System boundaries determine how transfers are counted."
+    },
+
+    {
+      "question": "A machine transfers 900 J in 3 s. Its average power is...",
+      "optionA": "2,700 W",
+      "optionB": "903 W",
+      "optionC": "300 W",
+      "optionD": "0.003 W",
+      "correctAnswer": "C",
+      "explanation": "P = W/t = 900/3 = 300 W."
+    },
+
+    {
+      "question": "A device gives 60 J useful output from 100 J input. Efficiency is...",
+      "optionA": "160%",
+      "optionB": "40%",
+      "optionC": "6%",
+      "optionD": "60%",
+      "correctAnswer": "D",
+      "explanation": "η = 60/100 = 0.60 = 60%."
+    },
+
+    {
+      "question": "What does area under a force-position graph represent?",
+      "optionA": "Acceleration",
+      "optionB": "Work",
+      "optionC": "Momentum",
+      "optionD": "Power",
+      "correctAnswer": "B",
+      "explanation": "Signed area integrates force over displacement."
+    },
+
+    {
+      "question": "Which quantity cannot generally be determined from energy conservation alone?",
+      "optionA": "Direction of every contact force",
+      "optionB": "A final speed from height",
+      "optionC": "Change in potential energy",
+      "optionD": "Total energy balance",
+      "correctAnswer": "A",
+      "explanation": "Scalar energy relations do not determine all vector forces."
+    },
+
+    {
+      "question": "A 5 kg mass is raised 2 m in 5 s without losses. Average power is about...",
+      "optionA": "9.81 W",
+      "optionB": "98.1 W",
+      "optionC": "19.6 W",
+      "optionD": "49.1 W",
+      "correctAnswer": "C",
+      "explanation": "P = mgh/t = 5 × 9.81 × 2 / 5 ≈ 19.6 W."
+    }
+  ]
+}
