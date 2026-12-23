@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_003",
+  "lessonNumber": 3,
+  "lessonTitle": "Scalars and Vectors",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Understand scalar and vector quantities, components, vector operations, relative velocity, equilibrium, and practical problem-solving methods.",
+  "lessonImage": "",
+
+  "section1Title": "Scalars and Vectors: Two Kinds of Quantities",
+  "section1Content": "A scalar is specified by a magnitude and unit, while a vector also has a direction. Mass, temperature, and elapsed time are scalars; displacement, velocity, acceleration, and force are vectors. A vector does not become scalar simply because a calculation produces a single number: its magnitude is scalar, but the full quantity includes direction. This distinction matters whenever motions or forces point in different directions.",
+  "section1Example": "A person walks 5 m east. The distance traveled is a scalar of 5 m, while the displacement is a vector of magnitude 5 m directed east.",
+
+  "section2Title": "Magnitude, Direction, and Vector Notation",
+  "section2Content": "A vector can be represented by a bold symbol or an arrow over a letter, and its magnitude by vertical bars such as |A|. Magnitude is nonnegative and carries the relevant physical unit. Direction can be specified using compass bearings, angles, or coordinate axes. A negative component is not a negative magnitude: it indicates orientation relative to the chosen positive axis. Clear notation prevents confusing a vector with one of its components.",
+  "section2Example": "A horizontal force of 12 N to the left has magnitude 12 N, but its x-component is −12 N when right is chosen as positive.",
+
+  "section3Title": "Representing Vectors with Arrows",
+  "section3Content": "In a scale diagram, an arrow’s length represents magnitude and its orientation represents direction. Arrows can be moved parallel to themselves when representing free vectors such as displacement, but forces applied at different points can produce different rotational effects. A scale must be stated so the diagram can be interpreted quantitatively. Drawings support intuition, while components provide more accurate calculations.",
+  "section3Example": "Using a scale of 1 cm per 10 N, a 30 N force pointing upward is drawn as a 3 cm arrow in the upward direction.",
+
+  "section4Title": "Coordinate Systems and Sign Conventions",
+  "section4Content": "A coordinate system assigns axes and positive directions. In two dimensions, x and y axes are commonly perpendicular; in three dimensions a z axis is added. The choice of axes is flexible, but once chosen it must be used consistently. Angles are often measured counterclockwise from the positive x axis, though a problem may specify another convention. A sign is meaningful only relative to this choice.",
+  "section4Example": "For a ball moving down a slope, choosing the positive x axis downhill makes its downhill velocity component positive; reversing the axis changes the sign, not the motion.",
+
+  "section5Title": "Vector Addition by the Head-to-Tail Method",
+  "section5Content": "Vectors add by placing the tail of the second at the head of the first, without changing either vector’s length or direction. The resultant extends from the first tail to the final head. The order of addition does not affect the final resultant for ordinary free vectors. This geometric method makes it clear why vector magnitudes cannot generally be added as plain numbers.",
+  "section5Example": "Walking 3 m east and then 4 m north gives a resultant displacement of 5 m northeast, not 7 m in one direction.",
+
+  "section6Title": "Subtraction and Opposite Vectors",
+  "section6Content": "Subtracting a vector means adding its opposite: A − B = A + (−B). The opposite vector has the same magnitude as B but points in the reverse direction. This operation is useful for changes in position and velocity. The difference between two vectors depends on their directions as well as magnitudes.",
+  "section6Example": "If a cyclist’s initial velocity is 6 m/s east and final velocity is 2 m/s east, the change in velocity is 4 m/s west.",
+
+  "section7Title": "Resolving Vectors into Components",
+  "section7Content": "A vector in a plane can be written as the sum of perpendicular components. For magnitude A at angle θ measured from positive x, Ax = A cos θ and Ay = A sin θ. The signs of components depend on the quadrant. Components are projections, not separate physical vectors that must act independently. They make multi-directional problems easier to solve algebraically.",
+  "section7Example": "A 10 N force at 30° above positive x has components approximately 8.66 N rightward and 5.00 N upward.",
+
+  "section8Title": "Finding Magnitude and Direction from Components",
+  "section8Content": "Perpendicular components reconstruct the original vector. In two dimensions, magnitude A = √(Ax² + Ay²). The angle is found from the component ratio, but the quadrant must be checked; a basic arctangent alone can give the wrong orientation. If Ax is zero, the direction is vertical. The Pythagorean formula applies to orthogonal components, not arbitrary oblique directions.",
+  "section8Example": "A displacement with components −3 m in x and 4 m in y has magnitude 5 m and points into the upper-left quadrant.",
+
+  "section9Title": "Unit Vectors and Cartesian Form",
+  "section9Content": "Unit vectors describe directions with magnitude one. In Cartesian coordinates, i points along positive x, j along positive y, and k along positive z. A vector can be written as A = Ax i + Ay j + Az k, with units attached to its components. This compact form is useful for calculations and computer simulations. Unit vectors themselves are dimensionless; the coefficients carry physical units.",
+  "section9Example": "A velocity of 3 m/s east and 4 m/s north can be written v = (3i + 4j) m/s.",
+
+  "section10Title": "Multiplying Vectors by Scalars",
+  "section10Content": "Multiplying a vector by a scalar changes its magnitude and may reverse its direction. A positive factor preserves direction, a negative factor reverses it, and zero produces the zero vector. The units of the result follow from the scalar and vector units. Scalar multiplication appears in relations such as momentum p = mv and force F = ma.",
+  "section10Example": "Doubling a velocity of 5 m/s north gives 10 m/s north; multiplying by −2 gives 10 m/s south.",
+
+  "section11Title": "The Dot Product and Projection",
+  "section11Content": "The dot product of two vectors is a scalar: A · B = AB cos θ. It measures how strongly one vector aligns with another and can also be calculated by multiplying corresponding Cartesian components and adding. The result is zero for perpendicular vectors. In mechanics, work by a constant force equals the dot product of force and displacement. The dot product’s units are the product of the input units.",
+  "section11Example": "A 20 N force applied at 60° to a 3 m displacement does 20 × 3 × cos 60° = 30 J of work.",
+
+  "section12Title": "The Cross Product and Orientation",
+  "section12Content": "The cross product produces a vector perpendicular to the plane of two input vectors, with magnitude AB sin θ. Its direction follows the right-hand rule, and reversing the order reverses the result. It vanishes for parallel vectors. Cross products are useful for torque and angular momentum, where both size and orientation matter. This operation is defined in the familiar three-dimensional vector setting.",
+  "section12Example": "A force applied perpendicular to a 0.5 m lever arm produces torque magnitude 0.5 m × 10 N = 5 N·m, oriented by the right-hand rule.",
+
+  "section13Title": "Relative Velocity as a Vector Difference",
+  "section13Content": "Relative velocity compares how one object moves with respect to another. In ordinary classical mechanics, v(A relative to B) = vA − vB when both velocities are measured in the same reference frame. Directions matter: two vehicles moving together can have small relative velocity even when both move rapidly relative to the road. This rule is appropriate at everyday speeds; relativity modifies it near light speed.",
+  "section13Example": "A train moves east at 20 m/s while a passenger walks east at 2 m/s relative to the train. The passenger moves east at about 22 m/s relative to the ground.",
+
+  "section14Title": "Vector Equilibrium and Net Force",
+  "section14Content": "Forces acting on an object combine vectorially. Equilibrium requires the net force to be zero; in two dimensions this means the sums of x-components and y-components both vanish. Opposing forces can cancel, but perpendicular forces do not cancel merely because their magnitudes are equal. This is a foundation for later studies of Newton’s laws and statics.",
+  "section14Example": "A suspended lamp remains still when upward support forces combine to balance its downward weight, so the horizontal and vertical net forces are each zero.",
+
+  "section15Title": "A Reliable Strategy for Vector Problems",
+  "section15Content": "Begin by identifying the physical vector, drawing directions, choosing axes, and recording units. Next resolve vectors into components, perform algebra separately along each axis, and reconstruct magnitude and direction if needed. Finally check signs, quadrants, and whether the answer is plausible. Diagram-based estimates can catch errors in a calculator result. The same procedure works for displacement, force, velocity, and many field quantities.",
+  "section15Example": "A boat traveling east while a current flows north is solved by adding east and north velocity components, then calculating the resulting speed and heading.",
+
+  "quiz": [
+    {
+      "question": "Which quantity is a vector?",
+      "optionA": "Temperature",
+      "optionB": "Displacement",
+      "optionC": "Mass",
+      "optionD": "Elapsed time",
+      "correctAnswer": "B",
+      "explanation": "Displacement has both magnitude and direction."
+    },
+
+    {
+      "question": "If right is positive, what is the x-component of a 7 N force leftward?",
+      "optionA": "−7 N",
+      "optionB": "7 N",
+      "optionC": "0 N",
+      "optionD": "−7 m",
+      "correctAnswer": "A",
+      "explanation": "The negative sign indicates leftward orientation, not negative magnitude."
+    },
+
+    {
+      "question": "What does arrow length represent in a scale vector diagram?",
+      "optionA": "Time",
+      "optionB": "Coordinate origin",
+      "optionC": "Magnitude",
+      "optionD": "Unit system",
+      "correctAnswer": "C",
+      "explanation": "Arrow length is proportional to vector magnitude."
+    },
+
+    {
+      "question": "What changes when the positive x axis is reversed?",
+      "optionA": "The object’s mass",
+      "optionB": "The physical motion",
+      "optionC": "The length unit",
+      "optionD": "The signs of x-components",
+      "correctAnswer": "D",
+      "explanation": "Axis choice changes component signs but not the actual vector."
+    },
+
+    {
+      "question": "What is the magnitude of 3 m east plus 4 m north?",
+      "optionA": "7 m",
+      "optionB": "5 m",
+      "optionC": "1 m",
+      "optionD": "12 m",
+      "correctAnswer": "B",
+      "explanation": "Perpendicular components give √(3² + 4²) = 5 m."
+    },
+
+    {
+      "question": "What is A − B equivalent to?",
+      "optionA": "A + (−B)",
+      "optionB": "A + B",
+      "optionC": "B − A",
+      "optionD": "|A| + |B|",
+      "correctAnswer": "A",
+      "explanation": "Subtracting a vector means adding its opposite."
+    },
+
+    {
+      "question": "What is the x-component of a 10 N vector at 60° above positive x?",
+      "optionA": "10 N",
+      "optionB": "8.66 N",
+      "optionC": "5 N",
+      "optionD": "−5 N",
+      "correctAnswer": "C",
+      "explanation": "Ax = 10 cos 60° = 5 N."
+    },
+
+    {
+      "question": "A vector with components −3 and 4 has magnitude...",
+      "optionA": "1",
+      "optionB": "7",
+      "optionC": "−5",
+      "optionD": "5",
+      "correctAnswer": "D",
+      "explanation": "The magnitude is √(9 + 16) = 5."
+    },
+
+    {
+      "question": "Which expression represents 2 m/s east and 3 m/s north?",
+      "optionA": "(2j + 3i) m/s",
+      "optionB": "(2i + 3j) m/s",
+      "optionC": "5i m/s",
+      "optionD": "6k m/s",
+      "correctAnswer": "B",
+      "explanation": "i denotes positive x and j denotes positive y."
+    },
+
+    {
+      "question": "What does multiplying a nonzero vector by −2 do?",
+      "optionA": "Doubles magnitude and reverses direction",
+      "optionB": "Halves magnitude",
+      "optionC": "Makes it scalar",
+      "optionD": "Leaves it unchanged",
+      "correctAnswer": "A",
+      "explanation": "A negative scalar reverses the vector."
+    },
+
+    {
+      "question": "What is the dot product of perpendicular vectors?",
+      "optionA": "Their magnitude sum",
+      "optionB": "Always one",
+      "optionC": "Zero",
+      "optionD": "A perpendicular vector",
+      "correctAnswer": "C",
+      "explanation": "cos 90° = 0, so the dot product vanishes."
+    },
+
+    {
+      "question": "What direction does a cross product have?",
+      "optionA": "Always along the first vector",
+      "optionB": "Always along the second vector",
+      "optionC": "Always downward",
+      "optionD": "Perpendicular to both input vectors",
+      "correctAnswer": "D",
+      "explanation": "The right-hand rule determines the perpendicular direction."
+    },
+
+    {
+      "question": "A car moves east at 15 m/s and another east at 10 m/s. Their relative speed is...",
+      "optionA": "25 m/s",
+      "optionB": "5 m/s",
+      "optionC": "150 m/s",
+      "optionD": "0 m/s",
+      "correctAnswer": "B",
+      "explanation": "Subtracting their same-direction velocities gives 5 m/s."
+    },
+
+    {
+      "question": "For equilibrium in two dimensions, which condition is necessary?",
+      "optionA": "Both net force components equal zero",
+      "optionB": "Only the x-component is zero",
+      "optionC": "The object must have no mass",
+      "optionD": "Every individual force is zero",
+      "correctAnswer": "A",
+      "explanation": "A zero resultant requires zero sums along both independent axes."
+    },
+
+    {
+      "question": "Which is the best first step in solving a vector problem?",
+      "optionA": "Add all magnitudes",
+      "optionB": "Ignore units",
+      "optionC": "Draw directions and choose axes",
+      "optionD": "Take an arctangent immediately",
+      "correctAnswer": "C",
+      "explanation": "A diagram and coordinate choice organize the component calculation."
+    }
+  ]
+}
