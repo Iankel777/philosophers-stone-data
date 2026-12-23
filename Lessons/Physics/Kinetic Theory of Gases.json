@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_015",
+  "lessonNumber": 15,
+  "lessonTitle": "Kinetic Theory of Gases",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Connect gas pressure, temperature, energy, molecular speed distributions, collisions, transport, and heat capacities to the microscopic motion of particles.",
+  "lessonImage": "",
+
+  "section1Title": "Matter as Moving Particles",
+  "section1Content": "Kinetic theory connects measurable gas properties with the statistical behavior of enormous numbers of molecules. Instead of tracking each molecule, it describes distributions of speeds, energies, and collisions. A gas exerts pressure because its molecules transfer momentum to container walls. Temperature measures a statistical property of microscopic motion, not the speed of any particular molecule. The theory is most successful for dilute gases, where molecules are widely separated and interactions are brief.",
+  "section1Example": "Air in a sealed balloon contains molecules moving in many directions. Even when the balloon is motionless, those molecules continually strike its interior surface.",
+
+  "section2Title": "Assumptions of the Ideal-Gas Model",
+  "section2Content": "An ideal gas is modeled as many pointlike particles in random motion, with negligible intermolecular forces except during brief elastic collisions. The particles occupy negligible volume compared with the container and obey classical mechanics. These assumptions simplify the connection between molecular behavior and PV = nRT. Real gases approximate the model best at low density and temperatures well above condensation. The model does not imply molecules have no mass or that all molecules travel at the same speed.",
+  "section2Example": "Helium at room temperature and modest pressure is often close to ideal. Near liquefaction, attractions become important and predictions depart from the ideal-gas law.",
+
+  "section3Title": "Amount of Substance and Molecular Counting",
+  "section3Content": "The mole counts microscopic entities: one mole contains exactly 6.02214076 × 10²³ specified particles, Avogadro’s constant N_A. The number of particles is N = nN_A, where n is amount in moles. Molecular mass m relates to molar mass M through m = M/N_A, with M expressed in kg/mol. This conversion connects laboratory-scale mass and microscopic equations. Careful unit choices matter because molar mass is often tabulated in g/mol.",
+  "section3Example": "A 0.50 mol gas sample contains approximately 3.011 × 10²³ molecules. If the gas is oxygen O₂, those are molecules rather than individual oxygen atoms.",
+
+  "section4Title": "Ideal-Gas Equation in Molecular Form",
+  "section4Content": "The macroscopic equation PV = nRT can be written PV = Nk_BT, where N is the number of molecules and k_B = R/N_A is Boltzmann’s constant, approximately 1.380649 × 10⁻²³ J/K. These forms express the same relationship at different counting scales. At fixed volume and particle number, pressure is proportional to absolute temperature. At fixed temperature, increasing the volume reduces pressure. These relationships assume an equilibrium gas and negligible nonideal effects.",
+  "section4Example": "Doubling the absolute temperature of a sealed rigid ideal-gas container doubles its pressure, provided the container and gas remain in the ideal regime.",
+
+  "section5Title": "Pressure from Molecular Momentum",
+  "section5Content": "A molecule bouncing elastically from a wall reverses its perpendicular momentum component. The accumulated momentum transfer per unit time and wall area creates pressure. For isotropic motion, kinetic theory gives P = (1/3)(N/V)m⟨v²⟩, where m is molecular mass and ⟨v²⟩ is mean squared speed. The factor one-third comes from distributing random motion among three spatial directions. Pressure therefore depends on number density and molecular speed statistics, not just on a single average speed.",
+  "section5Example": "If number density doubles while the mean squared speed stays unchanged, the kinetic expression predicts twice the pressure.",
+
+  "section6Title": "Translational Kinetic Energy and Temperature",
+  "section6Content": "Combining the microscopic pressure equation with PV = Nk_BT yields (1/2)m⟨v²⟩ = (3/2)k_BT for a classical monatomic ideal gas in three dimensions. Thus the mean translational kinetic energy per molecule depends only on absolute temperature. Different gases at the same temperature have equal mean translational kinetic energy but not equal typical speeds: lighter molecules must move faster on average. This result concerns translational motion and does not include rotational or vibrational energy.",
+  "section6Example": "At 300 K, mean translational kinetic energy per molecule is about 1.5 × 1.380649 × 10⁻²³ × 300 ≈ 6.21 × 10⁻²¹ J.",
+
+  "section7Title": "Root-Mean-Square Molecular Speed",
+  "section7Content": "The root-mean-square speed is v_rms = √⟨v²⟩ = √(3k_BT/m) = √(3RT/M). It is useful because mean squared speed appears directly in pressure and kinetic energy. At fixed temperature, lighter molecules have higher rms speeds; doubling absolute temperature increases rms speed by √2, not by a factor of two. RMS speed is not the same as mean speed or most probable speed.",
+  "section7Example": "For nitrogen with M = 0.028 kg/mol at 300 K, v_rms ≈ √(3 × 8.314 × 300/0.028) ≈ 517 m/s.",
+
+  "section8Title": "Maxwell-Boltzmann Speed Distribution",
+  "section8Content": "At equilibrium, gas molecules have a range of speeds described by the Maxwell-Boltzmann distribution in the classical ideal-gas limit. The curve begins at zero, rises to a most probable speed, and has a long high-speed tail. Heating broadens the distribution and shifts it toward higher speeds. At a given temperature, a lighter gas has a broader distribution at higher speeds than a heavier gas. A single average cannot capture the probability of unusually fast molecules, which matters in escape and reaction processes.",
+  "section8Example": "A small fraction of room-temperature oxygen molecules move substantially faster than the most probable speed, even though the gas has one measured temperature.",
+
+  "section9Title": "Most Probable, Mean, and RMS Speeds",
+  "section9Content": "Three useful speed measures differ: v_mp = √(2RT/M), mean speed v_mean = √(8RT/(πM)), and v_rms = √(3RT/M). For a Maxwell-Boltzmann distribution, v_mp < v_mean < v_rms. The difference arises because squaring emphasizes fast molecules, while the mode identifies the peak of the distribution. These formulas require a classical equilibrium gas and consistent molar-mass units.",
+  "section9Example": "For the same gas and temperature, v_rms/v_mp = √(3/2) ≈ 1.225. Treating these speeds as interchangeable introduces systematic errors.",
+
+  "section10Title": "Equipartition and Degrees of Freedom",
+  "section10Content": "In classical thermal equilibrium, each independent quadratic energy term contributes an average of (1/2)k_BT per molecule. Three translational degrees of freedom therefore contribute 3k_BT/2. Rotational modes can add energy, while a fully active vibrational mode contributes both kinetic and potential terms. Quantum effects can freeze out modes at low temperatures, so equipartition is not universally valid. It helps explain why gases with different molecular structures have different heat capacities.",
+  "section10Example": "A rigid diatomic molecule with three translational and two active rotational degrees of freedom has mean energy approximately (5/2)k_BT per molecule when vibrations are inactive.",
+
+  "section11Title": "Molecular Structure and Heat Capacity",
+  "section11Content": "For an ideal gas with f active quadratic degrees of freedom, the classical molar constant-volume heat capacity is C_V = (f/2)R and C_P = C_V + R. Monatomic gases have f = 3 and C_V ≈ 3R/2. Many diatomic gases near room temperature have five active degrees and C_V ≈ 5R/2, but vibrational contributions increase at sufficiently high temperatures. Real measurements reveal departures from simple classical predictions because molecular energy levels are quantized.",
+  "section11Example": "For an ideal diatomic gas with f = 5, C_V ≈ (5/2)(8.314) = 20.8 J/(mol·K), compared with 12.5 J/(mol·K) for monatomic gas.",
+
+  "section12Title": "Mean Free Path and Collision Frequency",
+  "section12Content": "Molecules travel between collisions over distances that vary randomly. The mean free path λ is their average travel distance between collisions; for hard spheres of diameter d, λ = 1/(√2 πd²n_d), where n_d = N/V is number density. Higher number density or larger collision cross-section shortens the mean free path. Collision frequency rises when molecules move faster or when their paths are shorter. This microscopic length helps determine whether continuum fluid descriptions remain accurate.",
+  "section12Example": "At lower air pressure, molecular density falls and mean free path grows, which becomes important in high-altitude flight and vacuum systems.",
+
+  "section13Title": "Diffusion and Effusion",
+  "section13Content": "Diffusion is the gradual mixing of particles driven by random molecular motion and concentration gradients. Effusion is escape through a tiny opening into a low-pressure region, with negligible collisions in the opening. For gases at the same temperature under ideal effusion conditions, Graham’s law gives rate₁/rate₂ = √(M₂/M₁). Lighter molecules generally effuse faster, but bulk diffusion through a gas also depends on collisions and geometry. Effusion and diffusion should not be treated as identical processes.",
+  "section13Example": "Helium (4 g/mol) effuses through a small hole about √(16/4) = 2 times as fast as methane (16 g/mol) under comparable ideal conditions.",
+
+  "section14Title": "Transport Properties from Molecular Motion",
+  "section14Content": "Viscosity, thermal conductivity, and diffusion arise from molecules transporting momentum, energy, and matter. Gas viscosity is related to molecular momentum exchange between adjacent layers; thermal conductivity arises when faster, more energetic particles carry energy into cooler regions. Unlike many liquids, dilute-gas viscosity often increases with temperature because faster molecular motion enhances momentum transport. The simple kinetic picture predicts trends, while precise coefficients require molecular collision models and measured data.",
+  "section14Example": "Air viscosity generally rises as air warms, even though many familiar liquids become less viscous when heated.",
+
+  "section15Title": "Real Gases and Limits of Kinetic Theory",
+  "section15Content": "Ideal kinetic theory becomes inaccurate when molecules occupy a significant fraction of available volume or attract one another strongly. The van der Waals equation, (P + an²/V²)(V − nb) = nRT, introduces parameters a for attractions and b for excluded volume. Near critical points and phase transitions, more sophisticated equations and statistical mechanics are needed. Classical Maxwell-Boltzmann statistics also fail for quantum-degenerate gases. Choosing a model requires checking temperature, pressure, density, and the scale of observation.",
+  "section15Example": "Carbon dioxide near its critical point at roughly 304 K and 7.38 MPa cannot be modeled reliably with a simple ideal-gas equation.",
+
+  "quiz": [
+    {
+      "question": "What directly creates gas pressure in the kinetic model?",
+      "optionA": "Molecular collisions with walls",
+      "optionB": "Gravity alone",
+      "optionC": "Chemical reactions alone",
+      "optionD": "A fixed molecular lattice",
+      "correctAnswer": "A",
+      "explanation": "Molecules transfer momentum to walls during collisions."
+    },
+    {
+      "question": "Which assumption is used for an ideal gas?",
+      "optionA": "Molecules have identical speeds",
+      "optionB": "Intermolecular forces are negligible except in collisions",
+      "optionC": "Molecules never collide",
+      "optionD": "Molecules fill most of the container volume",
+      "correctAnswer": "B",
+      "explanation": "Ideal-gas molecules interact primarily through brief elastic collisions."
+    },
+    {
+      "question": "How many particles are in 2.0 mol?",
+      "optionA": "About 3.0 × 10²³",
+      "optionB": "About 6.0 × 10²³",
+      "optionC": "About 1.2 × 10²⁴",
+      "optionD": "Exactly 2 particles",
+      "correctAnswer": "C",
+      "explanation": "Multiply 2.0 mol by Avogadro’s constant."
+    },
+    {
+      "question": "At fixed N and V, ideal-gas pressure is proportional to:",
+      "optionA": "Molecular diameter",
+      "optionB": "Absolute temperature",
+      "optionC": "Container color",
+      "optionD": "Inverse molar mass",
+      "correctAnswer": "B",
+      "explanation": "PV = Nk_BT gives P proportional to T for fixed N and V."
+    },
+    {
+      "question": "What quantity appears in the kinetic pressure equation?",
+      "optionA": "Mean squared molecular speed",
+      "optionB": "Only the slowest speed",
+      "optionC": "Container mass",
+      "optionD": "Average molecular position",
+      "correctAnswer": "A",
+      "explanation": "Pressure depends on the average of v squared through momentum transfer."
+    },
+    {
+      "question": "Two ideal gases at the same temperature have equal mean:",
+      "optionA": "Molecular speeds",
+      "optionB": "Molecular masses",
+      "optionC": "Translational kinetic energies",
+      "optionD": "Molecular diameters",
+      "correctAnswer": "C",
+      "explanation": "Mean translational kinetic energy is 3k_BT/2 regardless of molecular mass."
+    },
+    {
+      "question": "If absolute temperature quadruples, v_rms becomes:",
+      "optionA": "Twice as large",
+      "optionB": "Four times as large",
+      "optionC": "Half as large",
+      "optionD": "Unchanged",
+      "correctAnswer": "A",
+      "explanation": "RMS speed scales as the square root of absolute temperature."
+    },
+    {
+      "question": "What happens to a Maxwell-Boltzmann speed distribution when temperature rises?",
+      "optionA": "It becomes a single speed",
+      "optionB": "It shifts toward higher speeds and broadens",
+      "optionC": "Every molecule stops",
+      "optionD": "It loses its high-speed tail",
+      "correctAnswer": "B",
+      "explanation": "Higher temperature increases the spread and typical speeds."
+    },
+    {
+      "question": "Which ordering is correct?",
+      "optionA": "v_rms < v_mean < v_mp",
+      "optionB": "v_mp < v_mean < v_rms",
+      "optionC": "All three are equal",
+      "optionD": "v_mean < v_mp < v_rms",
+      "correctAnswer": "B",
+      "explanation": "The mode, arithmetic mean, and rms are distinct moments of the speed distribution."
+    },
+    {
+      "question": "What is the classical mean energy per quadratic degree of freedom?",
+      "optionA": "k_BT",
+      "optionB": "(1/2)k_BT",
+      "optionC": "2k_BT",
+      "optionD": "Zero",
+      "correctAnswer": "B",
+      "explanation": "The equipartition theorem assigns k_BT/2 to each quadratic term."
+    },
+    {
+      "question": "What is C_V for a monatomic ideal gas?",
+      "optionA": "R/2",
+      "optionB": "3R/2",
+      "optionC": "5R/2",
+      "optionD": "7R/2",
+      "correctAnswer": "B",
+      "explanation": "Three translational degrees of freedom yield C_V = 3R/2."
+    },
+    {
+      "question": "What generally happens to mean free path when gas number density doubles?",
+      "optionA": "It doubles",
+      "optionB": "It halves",
+      "optionC": "It quadruples",
+      "optionD": "It stays unchanged",
+      "correctAnswer": "B",
+      "explanation": "Mean free path is inversely proportional to number density in the hard-sphere model."
+    },
+    {
+      "question": "Which gas effuses faster at the same temperature, all else equal?",
+      "optionA": "Heavier gas",
+      "optionB": "Lighter gas",
+      "optionC": "Both at exactly the same rate",
+      "optionD": "Neither can effuse",
+      "correctAnswer": "B",
+      "explanation": "Effusion rate is inversely proportional to the square root of molar mass."
+    },
+    {
+      "question": "Which quantity is transported microscopically in gas viscosity?",
+      "optionA": "Electric charge only",
+      "optionB": "Momentum",
+      "optionC": "Nuclear binding energy",
+      "optionD": "Gravitational mass",
+      "correctAnswer": "B",
+      "explanation": "Viscous stress results from molecular momentum exchange across fluid layers."
+    },
+    {
+      "question": "Which condition makes ideal-gas behavior least reliable?",
+      "optionA": "Low pressure, high temperature",
+      "optionB": "Very dilute gas",
+      "optionC": "Near condensation at high density",
+      "optionD": "Small amount of gas in a large vessel",
+      "correctAnswer": "C",
+      "explanation": "Molecular attractions and excluded volume matter most at high density and near phase changes."
+    }
+  ]
+}
