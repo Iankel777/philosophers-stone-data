@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_005",
+  "lessonNumber": 5,
+  "lessonTitle": "Newton's Laws of Motion",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Explain forces and acceleration through Newton’s three laws, free-body diagrams, friction, tension, inclines, connected systems, and practical dynamics calculations.",
+  "lessonImage": "",
+
+  "section1Title": "Dynamics and the Meaning of Force",
+  "section1Content": "Dynamics asks why an object accelerates rather than merely describing its trajectory. A force represents an interaction between objects or between an object and a field. Forces have magnitudes and directions, and the net force is their vector sum. Motion itself does not require a continuously applied net force: acceleration does. Newtonian dynamics works exceptionally well for ordinary speeds and macroscopic objects, while more general theories are needed in other regimes.",
+  "section1Example": "A hockey puck gliding across nearly frictionless ice continues moving after the stick loses contact; the stick was needed to change its velocity, not to maintain it.",
+
+  "section2Title": "Newton’s First Law and Inertial Frames",
+  "section2Content": "Newton’s first law states that an object remains at rest or moves at constant velocity when the net external force is zero, as observed in an inertial reference frame. It defines the meaning of an inertial frame and corrects the idea that all motion naturally dies away. Everyday objects often stop because friction and drag act on them. The first law is not limited to stationary objects; constant straight-line motion is equally consistent with zero net force.",
+  "section2Example": "A passenger in a smoothly moving train sees a ball resting on the table. When the train brakes, the ball tends to keep its previous velocity relative to the ground.",
+
+  "section3Title": "Inertia and Mass",
+  "section3Content": "Inertia is resistance to changes in velocity. In Newtonian mechanics, inertial mass quantifies this resistance: a larger mass requires a larger net force for the same acceleration. Mass is measured in kilograms and is not the same as weight, which is a gravitational force. Mass does not disappear in orbit or change simply because an object is transported to the Moon.",
+  "section3Example": "A loaded shopping cart is harder to accelerate than an empty cart when the same horizontal net force is applied.",
+
+  "section4Title": "Newton’s Second Law",
+  "section4Content": "For an object of constant mass in an inertial frame, Newton’s second law is ΣF = ma, where ΣF is the net external force, m is mass, and a is acceleration. The law is vectorial: the acceleration points in the direction of the resultant force. The newton is defined as kg·m/s². An individual force need not equal ma when other forces also act. More generally, net force relates to the rate of change of momentum.",
+  "section4Example": "A 4 kg sled subjected to a net horizontal force of 12 N accelerates at 3 m/s² in the force’s direction.",
+
+  "section5Title": "Newton’s Third Law and Interaction Pairs",
+  "section5Content": "Whenever object A exerts a force on B, B exerts an equal-magnitude, opposite-direction force on A. The two forces act on different objects, so they do not cancel in a force diagram for either object alone. This explains how walking, swimming, and propulsion transfer momentum through interactions. A larger object does not exert a larger third-law force on a smaller object in the same interaction; their accelerations may differ because their masses differ.",
+  "section5Example": "A swimmer pushes water backward, and the water pushes the swimmer forward with an equal and opposite interaction force.",
+
+  "section6Title": "Drawing Free-Body Diagrams",
+  "section6Content": "A free-body diagram isolates one object and displays the external forces acting on it. Common forces include weight, normal force, tension, friction, and applied pushes or pulls. Velocity and acceleration are not themselves forces and should not appear as force arrows. Choose axes, label forces, and resolve components before applying ΣFx = max and ΣFy = may. A correct diagram is often more important than memorizing an equation.",
+  "section6Example": "For a box pulled across a floor, draw its weight downward, the normal force upward, the pull forward, and friction backward.",
+
+  "section7Title": "Weight and Gravitational Force Near Earth",
+  "section7Content": "Near Earth’s surface, weight is the gravitational force W = mg, directed approximately toward Earth’s center. The local gravitational acceleration is about 9.81 m/s², so a 2 kg object weighs about 19.6 N. Mass and weight use different units and describe different properties. The gravitational force persists during free fall even when a scale reads zero.",
+  "section7Example": "An astronaut in orbit has nearly the same mass as on Earth and still experiences gravity, but a freely falling scale does not provide an ordinary support-force reading.",
+
+  "section8Title": "Normal Force and Contact Support",
+  "section8Content": "The normal force is the contact force exerted perpendicular to a surface. It is not automatically equal to an object’s weight; its value depends on acceleration, other forces, and surface orientation. On a horizontal floor with no vertical acceleration or additional vertical forces, N = mg. On an incline or in an accelerating elevator, that equality generally changes.",
+  "section8Example": "A 10 kg box resting on a level floor has N about 98.1 N if no other vertical forces act; pushing downward increases the required normal force.",
+
+  "section9Title": "Tension in Ropes and Cables",
+  "section9Content": "Tension is a pulling force transmitted through a taut rope or cable. In an ideal massless rope over a frictionless pulley, the tension can be treated as uniform, but real ropes and pulleys may differ. A rope cannot push an object along its length. When analyzing connected objects, draw a separate free-body diagram for each and apply a consistent acceleration constraint.",
+  "section9Example": "A lamp hanging motionless from a vertical cable has upward tension equal to its downward weight, provided no other forces act.",
+
+  "section10Title": "Static and Kinetic Friction",
+  "section10Content": "Friction acts parallel to contacting surfaces and opposes relative sliding or the tendency to slide. Static friction adjusts up to a maximum magnitude fs ≤ μsN, while a common approximate kinetic model is fk = μkN during sliding. The coefficients depend on the surfaces and conditions; these simple laws are empirical approximations. Static friction is not always at its maximum.",
+  "section10Example": "A small push on a heavy cabinet may be balanced by static friction; once the cabinet slides, kinetic friction acts opposite its motion.",
+
+  "section11Title": "Inclined Planes and Force Components",
+  "section11Content": "On a slope of angle θ, weight can be resolved into mg sin θ parallel to the plane and mg cos θ perpendicular to it. Choosing axes along and normal to the slope simplifies Newton’s second law. With no other normal-direction forces and no acceleration away from the plane, N = mg cos θ. Friction and applied forces must be included when present.",
+  "section11Example": "A frictionless 5 kg block on a 30° incline has downhill acceleration g sin 30° ≈ 4.91 m/s².",
+
+  "section12Title": "Connected Bodies and Pulleys",
+  "section12Content": "When objects are linked by an ideal inextensible rope, their accelerations are constrained by the rope’s length. Each object has its own force equation, and internal tensions can cancel when the entire connected system is considered. This method helps solve Atwood machines and coupled carts. Ideal assumptions should be stated because pulley inertia and rope mass can change the result.",
+  "section12Example": "Two masses of 3 kg and 2 kg hang on opposite sides of an ideal pulley. Their acceleration magnitude is (3 − 2)g/(3 + 2) ≈ 1.96 m/s².",
+
+  "section13Title": "Elevators and Apparent Weight",
+  "section13Content": "A scale measures a contact force, usually the normal force, not mass directly. In an elevator accelerating upward, the scale reading is N = m(g + a) for a person standing on it; when accelerating downward with magnitude a, N = m(g − a). Constant upward velocity alone does not change the reading. Apparent weight depends on acceleration, not simply direction of travel.",
+  "section13Example": "A 60 kg passenger in an elevator accelerating upward at 2 m/s² has scale force about 60(9.81 + 2) = 709 N.",
+
+  "section14Title": "Drag, Terminal Speed, and Model Limits",
+  "section14Content": "Air or fluid drag generally opposes an object’s motion relative to the fluid. Its magnitude depends on speed, shape, area, and fluid conditions, so it is not usually a constant force. A falling object reaches terminal speed when downward weight is balanced by upward drag and the net acceleration becomes zero. Newton’s laws still apply; what changes is the force model.",
+  "section14Example": "A parachutist initially accelerates downward, but increasing drag reduces acceleration until the forces nearly balance at a terminal descent speed.",
+
+  "section15Title": "Solving Newton’s Law Problems",
+  "section15Content": "A disciplined solution identifies the object or system, chooses an inertial frame, draws all external forces, resolves vectors, and writes ΣF = ma along each axis. Distinguish forces acting on the same object from third-law pairs on different objects. Solve algebraically, check signs and units, and test whether the answer fits limiting cases. Avoid inventing a force in the direction of motion merely because an object is moving.",
+  "section15Example": "For a crate pulled right with 40 N against 15 N of friction, the net force is 25 N right; if its mass is 5 kg, acceleration is 5 m/s² right.",
+
+  "quiz": [
+    {
+      "question": "What is required to change an object’s velocity in Newtonian dynamics?",
+      "optionA": "Constant speed",
+      "optionB": "A nonzero net force",
+      "optionC": "Zero mass",
+      "optionD": "A force in the direction of existing motion only",
+      "correctAnswer": "B",
+      "explanation": "A nonzero resultant force produces acceleration."
+    },
+
+    {
+      "question": "What happens in an inertial frame when net force is zero?",
+      "optionA": "Velocity remains constant",
+      "optionB": "Speed must decrease",
+      "optionC": "Acceleration increases",
+      "optionD": "The object must be at rest",
+      "correctAnswer": "A",
+      "explanation": "Zero net force means zero acceleration, not necessarily zero velocity."
+    },
+
+    {
+      "question": "Which quantity measures inertia?",
+      "optionA": "Weight",
+      "optionB": "Speed",
+      "optionC": "Mass",
+      "optionD": "Temperature",
+      "correctAnswer": "C",
+      "explanation": "Mass measures resistance to acceleration."
+    },
+
+    {
+      "question": "A 6 kg object experiences 18 N net force. Its acceleration magnitude is...",
+      "optionA": "108 m/s²",
+      "optionB": "12 m/s²",
+      "optionC": "0.33 m/s²",
+      "optionD": "3 m/s²",
+      "correctAnswer": "D",
+      "explanation": "a = Fnet/m = 18/6 = 3 m/s²."
+    },
+
+    {
+      "question": "Why do third-law forces not cancel on one free-body diagram?",
+      "optionA": "They are unequal",
+      "optionB": "They act on different objects",
+      "optionC": "They point in the same direction",
+      "optionD": "They are not real forces",
+      "correctAnswer": "B",
+      "explanation": "An action-reaction pair acts on two separate bodies."
+    },
+
+    {
+      "question": "Which item belongs on a free-body diagram?",
+      "optionA": "The normal contact force",
+      "optionB": "The object’s velocity arrow as a force",
+      "optionC": "Its trajectory",
+      "optionD": "Its acceleration as a force",
+      "correctAnswer": "A",
+      "explanation": "Free-body diagrams show external forces, not kinematic quantities."
+    },
+
+    {
+      "question": "Approximately how much does a 3 kg object weigh near Earth?",
+      "optionA": "3 N",
+      "optionB": "9.81 N",
+      "optionC": "29.4 N",
+      "optionD": "294 N",
+      "correctAnswer": "C",
+      "explanation": "W = mg ≈ 3 × 9.81 = 29.4 N."
+    },
+
+    {
+      "question": "When is normal force equal to mg on a horizontal surface?",
+      "optionA": "Always",
+      "optionB": "Only in orbit",
+      "optionC": "Whenever an object moves",
+      "optionD": "When there is no vertical acceleration or other vertical force",
+      "correctAnswer": "D",
+      "explanation": "Other vertical forces or acceleration can change N."
+    },
+
+    {
+      "question": "What kind of force can an ideal taut rope transmit?",
+      "optionA": "A pushing force",
+      "optionB": "A pulling tension",
+      "optionC": "A gravitational field",
+      "optionD": "A normal force perpendicular to itself",
+      "correctAnswer": "B",
+      "explanation": "Tension acts along a taut rope and pulls."
+    },
+
+    {
+      "question": "Which statement about static friction is correct?",
+      "optionA": "Its magnitude can vary up to a maximum",
+      "optionB": "It always equals μsN",
+      "optionC": "It acts only during sliding",
+      "optionD": "It is always zero at rest",
+      "correctAnswer": "A",
+      "explanation": "Static friction adjusts to oppose impending slip up to its limit."
+    },
+
+    {
+      "question": "On a frictionless incline at angle θ, downhill acceleration is...",
+      "optionA": "g cos θ",
+      "optionB": "g/ sin θ",
+      "optionC": "g sin θ",
+      "optionD": "g tan θ",
+      "correctAnswer": "C",
+      "explanation": "The downhill component mg sin θ divided by mass gives g sin θ."
+    },
+
+    {
+      "question": "For an ideal Atwood machine with unequal masses, which way does it accelerate?",
+      "optionA": "Both masses downward",
+      "optionB": "Both masses upward",
+      "optionC": "Neither moves",
+      "optionD": "The heavier mass moves downward",
+      "correctAnswer": "D",
+      "explanation": "The net gravitational imbalance drives the heavier side down."
+    },
+
+    {
+      "question": "An elevator moving upward at constant velocity has scale reading...",
+      "optionA": "Greater than mg",
+      "optionB": "Equal to mg if no other vertical forces act",
+      "optionC": "Zero",
+      "optionD": "Less than mg solely because it moves up",
+      "correctAnswer": "B",
+      "explanation": "Constant velocity implies zero acceleration and N = mg."
+    },
+
+    {
+      "question": "What defines terminal speed for a falling object?",
+      "optionA": "Net force becomes zero as drag balances weight",
+      "optionB": "Gravity disappears",
+      "optionC": "Velocity becomes zero",
+      "optionD": "Mass becomes smaller",
+      "correctAnswer": "A",
+      "explanation": "At terminal speed the forces balance and acceleration is zero."
+    },
+
+    {
+      "question": "A 5 kg crate has 40 N rightward pull and 15 N leftward friction. Acceleration is...",
+      "optionA": "11 m/s² left",
+      "optionB": "8 m/s² right",
+      "optionC": "5 m/s² right",
+      "optionD": "3 m/s² left",
+      "correctAnswer": "C",
+      "explanation": "Net force 25 N right divided by 5 kg gives 5 m/s² right."
+    }
+  ]
+}
