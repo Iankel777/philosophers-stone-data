@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_009",
+  "lessonNumber": 9,
+  "lessonTitle": "Rotational Motion",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Learn rigid-body rotation, angular kinematics, torque, moment of inertia, rotational energy, angular momentum, rolling, and engineering applications.",
+  "lessonImage": "",
+
+  "section1Title": "Rotation of Rigid Bodies",
+  "section1Content": "Rotational dynamics describes how extended objects turn about an axis. Unlike a point particle, a rigid body contains mass distributed at different distances from the axis, so the same angular motion corresponds to different linear speeds at different points. The rigid-body idealization assumes that distances between parts remain fixed; real objects can bend or vibrate. Translational motion tracks the center of mass, whereas rotational motion tracks orientation and angular velocity. Many systems, from gears to flywheels, combine both kinds of motion. Choosing a clear axis is essential because torque and rotational inertia depend on it.",
+  "section1Example": "A spinning disk has the same angular velocity at its center and rim, but a point near the rim moves faster through space than one near the center.",
+
+  "section2Title": "Angular Position, Velocity, and Acceleration",
+  "section2Content": "Angular position θ describes orientation, usually in radians. Angular velocity ω = dθ/dt measures how rapidly orientation changes, and angular acceleration α = dω/dt measures changes in angular velocity. For rotation about a fixed axis, signs indicate direction according to a chosen convention. Angular speed is the magnitude of angular velocity, not the same quantity when direction matters. A rotating wheel can have positive angular velocity and negative angular acceleration while slowing. Radians are dimensionless in SI, but rad/s and rad/s² clarify angular quantities.",
+  "section2Example": "A wheel slows from 20 rad/s to 8 rad/s over 4 s with uniform angular acceleration α = (8 − 20)/4 = −3 rad/s².",
+
+  "section3Title": "Constant Angular Acceleration Equations",
+  "section3Content": "For fixed-axis rotation with constant angular acceleration, the equations mirror linear kinematics: ω = ω0 + αt, Δθ = ω0t + (1/2)αt², and ω² = ω0² + 2αΔθ. Angles must be expressed in radians for consistency with common rotational relations. These equations do not apply unchanged if angular acceleration varies significantly. The sign convention must be maintained through every step, especially when a rotating object reverses direction.",
+  "section3Example": "Starting from rest, a turntable accelerates at 2 rad/s² for 3 s. It reaches ω = 6 rad/s and rotates through Δθ = 9 rad.",
+
+  "section4Title": "Tangential and Radial Acceleration",
+  "section4Content": "A point on a rotating rigid body can experience two perpendicular acceleration components. Tangential acceleration at = rα changes its speed, while radial acceleration ar = ω²r = v²/r changes the direction of velocity. The radial component points inward even during constant angular speed. The magnitude of total acceleration is √(at² + ar²) when both components are present. Confusing them obscures why a wheel accelerating from rest eventually develops strong inward acceleration even after α becomes zero.",
+  "section4Example": "At radius 0.5 m with α = 4 rad/s² and ω = 6 rad/s, tangential acceleration is 2 m/s² and radial acceleration is 18 m/s².",
+
+  "section5Title": "Torque and the Lever Arm",
+  "section5Content": "Torque measures the turning effect of a force about a chosen axis. In vector form τ = r × F, with magnitude τ = rF sin θ, where θ is the angle between position vector and force. Only the perpendicular component of force contributes to torque. A force directed through the axis has zero torque even when its magnitude is large. The SI unit is N·m, dimensionally the same as a joule but physically distinct because torque is not energy.",
+  "section5Example": "A 40 N force applied perpendicular to a 0.25 m wrench produces 10 N·m of torque about the bolt.",
+
+  "section6Title": "Net Torque and Rotational Acceleration",
+  "section6Content": "For a rigid body rotating about a fixed principal axis with constant moment of inertia, the rotational form of Newton’s second law is Στ = Iα. The net torque is the algebraic sum of torques about the selected axis. Opposing torques can cancel even when substantial forces act. A torque is not required to maintain constant angular velocity in an ideal frictionless bearing, but is required to change it. For more general three-dimensional rotation, angular momentum methods are needed.",
+  "section6Example": "A wheel with I = 2 kg·m² experiences a net torque of 6 N·m, producing angular acceleration α = 3 rad/s².",
+
+  "section7Title": "Moment of Inertia and Mass Distribution",
+  "section7Content": "Moment of inertia I measures resistance to angular acceleration about a specified axis. For point masses, I = Σmr², and for a continuous body I = ∫r² dm. Mass farther from the axis contributes disproportionately because distance is squared. Two objects with equal mass can therefore have different rotational inertia. Moment of inertia is measured in kg·m² and is not an intrinsic single number independent of axis.",
+  "section7Example": "Two 1 kg masses located 0.5 m from a rotation axis have combined moment of inertia I = 2 × 1 × 0.5² = 0.50 kg·m².",
+
+  "section8Title": "Common Moments of Inertia",
+  "section8Content": "Standard shapes have useful formulas about specified symmetry axes. A uniform solid disk about its central perpendicular axis has I = (1/2)MR²; a thin hoop about the same kind of axis has I = MR²; and a uniform slender rod about its center perpendicular to its length has I = (1/12)ML². These results assume uniform density and ideal geometry. Using a formula for the wrong axis is a frequent source of error.",
+  "section8Example": "A solid disk of mass 4 kg and radius 0.30 m has I = 0.5 × 4 × 0.30² = 0.18 kg·m² about its central perpendicular axis.",
+
+  "section9Title": "The Parallel-Axis Theorem",
+  "section9Content": "The parallel-axis theorem relates the moment of inertia about an axis through the center of mass to that about a parallel axis displaced by distance d: I = ICM + Md². It applies to rigid bodies when the axes are parallel. The added term reflects the extra rotational resistance created by moving the axis away from the center of mass. It is especially useful for rods, doors, and composite structures. The theorem does not permit arbitrary rotation of the axis direction.",
+  "section9Example": "For a uniform rod of length L pivoted at one end, I = (1/12)ML² + M(L/2)² = (1/3)ML².",
+
+  "section10Title": "Rotational Kinetic Energy",
+  "section10Content": "A rotating rigid body stores kinetic energy because its particles move at different linear speeds. Summing their individual energies gives Krot = (1/2)Iω². This is analogous to translational kinetic energy (1/2)Mv², but I replaces mass and angular speed replaces linear speed. A rolling object can possess both translational and rotational kinetic energy, so using only one term underestimates its total. Energy is scalar and does not specify the axis direction of angular momentum.",
+  "section10Example": "A flywheel with I = 0.8 kg·m² spinning at 10 rad/s stores Krot = 0.5 × 0.8 × 100 = 40 J.",
+
+  "section11Title": "Work and Power in Rotation",
+  "section11Content": "A torque acting through an angular displacement transfers work. For constant torque aligned with the rotation axis, W = τΔθ, with θ in radians. Instantaneous rotational power is P = τω for torque and angular velocity about the same axis. These relations parallel linear work and power but apply to turning motion. In a real motor, energy losses through bearings, heating, and other processes reduce useful mechanical output.",
+  "section11Example": "A motor supplies constant torque 5 N·m through 4 radians, doing 20 J of rotational work. At angular speed 20 rad/s, its instantaneous power is 100 W.",
+
+  "section12Title": "Angular Momentum of a Rigid Body",
+  "section12Content": "Angular momentum describes rotational motion relative to an origin or axis. For a rigid body rotating about a fixed principal axis, L = Iω along that axis. More generally, angular momentum is a vector and need not point in the same direction as angular velocity. External torque changes angular momentum according to Στext = dL/dt. This form is more general than Στ = Iα and becomes especially important when the rotation axis changes.",
+  "section12Example": "A disk with I = 0.25 kg·m² rotating at 12 rad/s has axial angular momentum magnitude L = 3 kg·m²/s.",
+
+  "section13Title": "Conservation of Angular Momentum",
+  "section13Content": "When the net external torque about a chosen origin is zero, total angular momentum about that origin is conserved. An object can change its moment of inertia and angular speed while keeping their product constant in suitable fixed-axis cases. This explains why a skater spins faster when pulling arms inward. The increase in rotational kinetic energy is not free: internal muscular work changes the energy while angular momentum remains conserved.",
+  "section13Example": "A skater reduces moment of inertia from 4 to 2 kg·m² with negligible external torque. Angular speed doubles from 3 to 6 rad/s.",
+
+  "section14Title": "Rolling Motion Without Slipping",
+  "section14Content": "Pure rolling combines translation of the center of mass with rotation about it. For a wheel of radius R rolling without slipping on a stationary surface, vCM = ωR and aCM = αR along the rolling direction. The contact point is instantaneously at rest relative to the surface, although other points move. Static friction may supply necessary torque without doing work at the instantaneous stationary contact in the ideal model. Total kinetic energy is K = (1/2)MvCM² + (1/2)ICMω².",
+  "section14Example": "A wheel of radius 0.4 m rolling without slipping with angular speed 5 rad/s has center-of-mass speed 2 m/s.",
+
+  "section15Title": "Rotational Dynamics in Machines and Design",
+  "section15Content": "Rotational motion is central to gears, turbines, engines, flywheels, and braking systems. Engineers must consider torque, inertia, speed, angular momentum, material strength, and energy dissipation together. Gear ratios trade angular speed for torque in ideal transmission, while real devices lose energy to friction and deformation. A flywheel can smooth short-term speed variations by storing rotational kinetic energy, but high-speed rotating parts require careful containment and balancing. A sound analysis identifies the axis, loads, and whether rigid-body assumptions are appropriate.",
+  "section15Example": "A gear train reduces output speed while increasing available output torque approximately in inverse proportion to speed, before accounting for mechanical losses.",
+
+  "quiz": [
+    {
+      "question": "What distinguishes rotational motion of a rigid body from pure translation?",
+      "optionA": "All points have identical linear velocity",
+      "optionB": "Different points can have different linear speeds at the same angular speed",
+      "optionC": "The body has no mass",
+      "optionD": "Angular position cannot change",
+      "correctAnswer": "B",
+      "explanation": "Tangential speed depends on distance from the axis."
+    },
+
+    {
+      "question": "A wheel slows from 18 to 6 rad/s in 4 s. Angular acceleration is...",
+      "optionA": "−3 rad/s²",
+      "optionB": "+3 rad/s²",
+      "optionC": "−6 rad/s²",
+      "optionD": "+6 rad/s²",
+      "correctAnswer": "A",
+      "explanation": "α = (6 − 18)/4 = −3 rad/s²."
+    },
+
+    {
+      "question": "From rest with α = 2 rad/s² for 4 s, angular displacement is...",
+      "optionA": "4 rad",
+      "optionB": "8 rad",
+      "optionC": "16 rad",
+      "optionD": "32 rad",
+      "correctAnswer": "C",
+      "explanation": "Δθ = 0.5 × 2 × 4² = 16 rad."
+    },
+
+    {
+      "question": "Which component changes the speed of a point on a rotating body?",
+      "optionA": "Radial acceleration only",
+      "optionB": "Gravity only",
+      "optionC": "Normal force always",
+      "optionD": "Tangential acceleration",
+      "correctAnswer": "D",
+      "explanation": "Tangential acceleration at = rα changes speed."
+    },
+
+    {
+      "question": "What torque results from a 20 N perpendicular force at a 0.3 m lever arm?",
+      "optionA": "60 N·m",
+      "optionB": "6 N·m",
+      "optionC": "0.015 N·m",
+      "optionD": "20.3 N·m",
+      "correctAnswer": "B",
+      "explanation": "τ = rF = 0.3 × 20 = 6 N·m."
+    },
+
+    {
+      "question": "A body with I = 3 kg·m² experiences net torque 12 N·m. Its angular acceleration is...",
+      "optionA": "4 rad/s²",
+      "optionB": "36 rad/s²",
+      "optionC": "9 rad/s²",
+      "optionD": "0.25 rad/s²",
+      "correctAnswer": "A",
+      "explanation": "α = τ/I = 12/3 = 4 rad/s²."
+    },
+
+    {
+      "question": "How does moving the same mass farther from the axis affect I?",
+      "optionA": "It always decreases",
+      "optionB": "It stays unchanged",
+      "optionC": "It increases with squared distance",
+      "optionD": "It becomes negative",
+      "correctAnswer": "C",
+      "explanation": "I includes terms mr²."
+    },
+
+    {
+      "question": "What is the moment of inertia of a thin hoop about its central perpendicular axis?",
+      "optionA": "(1/2)MR²",
+      "optionB": "(1/12)ML²",
+      "optionC": "(2/5)MR²",
+      "optionD": "MR²",
+      "correctAnswer": "D",
+      "explanation": "A thin hoop concentrates mass at radius R."
+    },
+
+    {
+      "question": "What does the parallel-axis theorem add to ICM?",
+      "optionA": "Md",
+      "optionB": "Md²",
+      "optionC": "M/d",
+      "optionD": "M²d",
+      "correctAnswer": "B",
+      "explanation": "I = ICM + Md²."
+    },
+
+    {
+      "question": "For I = 2 kg·m² and ω = 3 rad/s, rotational kinetic energy is...",
+      "optionA": "9 J",
+      "optionB": "3 J",
+      "optionC": "18 J",
+      "optionD": "6 J",
+      "correctAnswer": "A",
+      "explanation": "Krot = 0.5 × 2 × 3² = 9 J."
+    },
+
+    {
+      "question": "A constant torque of 4 N·m acts through 5 rad. Work is...",
+      "optionA": "1.25 J",
+      "optionB": "9 J",
+      "optionC": "20 J",
+      "optionD": "0.8 J",
+      "correctAnswer": "C",
+      "explanation": "W = τΔθ = 4 × 5 = 20 J."
+    },
+
+    {
+      "question": "Which relation describes angular momentum for fixed-axis principal-axis rotation?",
+      "optionA": "L = Mv",
+      "optionB": "L = I/ω",
+      "optionC": "L = τω",
+      "optionD": "L = Iω",
+      "correctAnswer": "D",
+      "explanation": "Axial angular momentum equals Iω."
+    },
+
+    {
+      "question": "Why does a skater spin faster when drawing arms inward?",
+      "optionA": "External torque necessarily increases",
+      "optionB": "Moment of inertia decreases while angular momentum is conserved",
+      "optionC": "Mass disappears",
+      "optionD": "Gravity stops acting",
+      "correctAnswer": "B",
+      "explanation": "Reducing I increases ω if L stays constant."
+    },
+
+    {
+      "question": "For a wheel rolling without slipping, which relation holds?",
+      "optionA": "vCM = ωR",
+      "optionB": "vCM = ω/R",
+      "optionC": "vCM = αR²",
+      "optionD": "vCM = 0 always",
+      "correctAnswer": "A",
+      "explanation": "Pure rolling links center-of-mass speed to angular speed."
+    },
+
+    {
+      "question": "What is a key design consideration for high-speed flywheels?",
+      "optionA": "Only their paint color",
+      "optionB": "Ignoring angular momentum",
+      "optionC": "Material strength and safe containment",
+      "optionD": "Assuming no stored energy",
+      "correctAnswer": "C",
+      "explanation": "High rotational energy requires strength and safety measures."
+    }
+  ]
+}
