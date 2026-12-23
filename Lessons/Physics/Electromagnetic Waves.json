@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_022",
+  "lessonNumber": 22,
+  "lessonTitle": "Electromagnetic Waves",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Explore Maxwell’s electromagnetic waves, field geometry, spectrum, energy and momentum, polarization, materials, diffraction, antennas, communication, and applications.",
+  "lessonImage": "",
+
+  "section1Title": "From Electricity and Magnetism to Waves",
+  "section1Content": "Electromagnetic waves are propagating disturbances of electric and magnetic fields. A time-varying electric field contributes to magnetic circulation, and a time-varying magnetic field produces a circulating electric field. These coupled effects allow fields to sustain a wave even in empty space. The wave does not require charged particles to travel with it; sources such as accelerating charges generate radiation that carries energy away. The full mathematical description follows from Maxwell’s equations.",
+  "section1Example": "An antenna driven by alternating current radiates electromagnetic waves into surrounding space, even though conduction electrons remain confined within the metal.",
+
+  "section2Title": "Maxwell’s Equations as a Unified Framework",
+  "section2Content": "Maxwell’s four equations describe how electric charges create electric flux, how magnetic flux has no observed isolated sources, how changing magnetic flux induces electric circulation, and how currents plus changing electric flux generate magnetic circulation. The displacement-current term added to Ampère’s law makes the theory consistent with charge conservation. In vacuum without sources, the equations imply wave equations for E and B. Their predictions unify light with electricity and magnetism.",
+  "section2Example": "A charging capacitor has conduction current in its wires but no charge crossing the insulating gap; changing electric flux through the gap contributes to magnetic circulation.",
+
+  "section3Title": "Wave Speed in Vacuum",
+  "section3Content": "The vacuum electromagnetic wave speed is c = 1/√(μ₀ε₀), approximately 3.00 × 10⁸ m/s. The relation emerges from Maxwell’s equations and shows that light is an electromagnetic phenomenon. In a material, propagation depends on its electromagnetic response, often summarized by refractive index n = c/v for a transparent nondispersive approximation. Vacuum speed is independent of frequency; material speeds may vary with frequency.",
+  "section3Example": "A radio signal traveling 300 km in vacuum takes about 300,000/(3.00 × 10⁸) = 0.001 s, or 1 ms.",
+
+  "section4Title": "Transverse Field Geometry",
+  "section4Content": "In a plane electromagnetic wave in vacuum, electric field E and magnetic field B are perpendicular to each other and to the direction of propagation. Their magnitudes satisfy E = cB. The direction of energy flow is along E × B, not necessarily along either field separately. This transverse structure explains polarization and distinguishes electromagnetic radiation from longitudinal pressure waves in air. Near sources and in complex media, fields need not resemble ideal plane waves.",
+  "section4Example": "For a plane wave with E amplitude 300 V/m in vacuum, magnetic amplitude is B = E/c ≈ 1.0 × 10⁻⁶ T.",
+
+  "section5Title": "Frequency, Wavelength, and Photon Energy",
+  "section5Content": "An electromagnetic wave in vacuum obeys c = fλ. Its frequency f describes temporal oscillation, while wavelength λ is the distance between repeating wave phases. In quantum theory, each photon carries energy E_photon = hf, with Planck’s constant h = 6.62607015 × 10⁻³⁴ J·s. Higher-frequency radiation has more energy per photon, but total beam power also depends on photon arrival rate. This distinction matters when comparing a bright radio transmitter with weak X-rays.",
+  "section5Example": "A 100 MHz radio wave has wavelength λ = (3.00 × 10⁸)/(1.00 × 10⁸) = 3.0 m.",
+
+  "section6Title": "The Electromagnetic Spectrum",
+  "section6Content": "The electromagnetic spectrum spans radio waves, microwaves, infrared, visible light, ultraviolet, X-rays, and gamma rays. These categories overlap at some boundaries and are named partly by their typical sources and applications rather than by fundamentally different wave types. Frequency rises and wavelength falls across this ordering. High-energy photons can ionize atoms and molecules, while lower-frequency radiation is generally nonionizing. The physical effect also depends on intensity, duration, and material.",
+  "section6Example": "A 3 GHz Wi-Fi-related microwave signal has wavelength near 0.10 m in vacuum; visible light wavelengths are hundreds of nanometers, vastly shorter.",
+
+  "section7Title": "Energy Flow and the Poynting Vector",
+  "section7Content": "The Poynting vector S = (1/μ₀)(E × B) describes electromagnetic energy flow per unit area and time in vacuum. For a sinusoidal plane wave, average intensity is ⟨S⟩ = (1/2)cε₀E₀² = cε₀E_rms². Intensity grows with the square of field amplitude. The energy is distributed between electric and magnetic fields; neither field alone accounts for all the wave energy. Real beams have spatial intensity patterns and finite apertures.",
+  "section7Example": "Doubling the electric-field amplitude of an otherwise identical sinusoidal plane wave multiplies average intensity by four.",
+
+  "section8Title": "Radiation Pressure and Momentum",
+  "section8Content": "Electromagnetic radiation carries momentum as well as energy. A perfectly absorbing surface receiving normal-incidence intensity I experiences pressure p = I/c, while an ideal perfectly reflecting surface receives approximately p = 2I/c. The effect is tiny in everyday lighting but measurable and useful in space applications. Radiation pressure follows from momentum conservation, and its exact value depends on reflection, absorption, and incidence angle.",
+  "section8Example": "Sunlight with intensity 1000 W/m² exerts about 3.3 × 10⁻⁶ Pa on an ideal absorbing surface at normal incidence.",
+
+  "section9Title": "Polarization of Electromagnetic Waves",
+  "section9Content": "Polarization describes how the transverse electric-field direction varies in time. Linearly polarized light oscillates along a fixed transverse direction; circular and elliptical polarization involve a rotating electric-field vector. An ideal linear polarizer transmits the component aligned with its axis. For incident linearly polarized light, Malus’s law gives I = I₀cos²θ after a polarizer at relative angle θ. Polarization is widely used in displays, antennas, imaging, and communications.",
+  "section9Example": "Linearly polarized light of intensity 80 W/m² passes through an ideal analyzer at 60° to its polarization direction; transmitted intensity is 80cos²60° = 20 W/m².",
+
+  "section10Title": "Reflection and Transmission at Interfaces",
+  "section10Content": "When an electromagnetic wave meets a boundary, some energy may reflect, transmit, or be absorbed. Reflection and transmission depend on refractive index, impedance, incidence angle, and polarization. At normal incidence between nonabsorbing media, the reflected fraction of intensity can be approximated by R = ((n₁ − n₂)/(n₁ + n₂))² for nonmagnetic media. Energy conservation requires reflected plus transmitted fractions to equal one when absorption is absent. Anti-reflection coatings exploit interference to reduce reflections.",
+  "section10Example": "At an air-glass boundary with n₁ = 1 and n₂ = 1.5, R ≈ ((1 − 1.5)/(1 + 1.5))² = 0.04, so about 4% reflects at normal incidence.",
+
+  "section11Title": "Dispersion, Absorption, and Attenuation",
+  "section11Content": "Material response depends on electromagnetic frequency. Dispersion means wave speed or refractive index varies with frequency; absorption converts field energy into other forms, often heat. A simple attenuation model is I(x) = I₀e^(−αx), where α is an intensity attenuation coefficient. Scattering can also reduce the intensity traveling in a particular direction without absorbing all energy. Material composition and frequency determine whether radiation penetrates, reflects, or is absorbed.",
+  "section11Example": "If α = 0.50 m⁻¹ and a beam travels 2.0 m, intensity falls to I/I₀ = e⁻¹ ≈ 0.368 in the simple absorption model.",
+
+  "section12Title": "Diffraction and Limits of Beam Direction",
+  "section12Content": "Finite apertures cause electromagnetic waves to spread by diffraction. For a circular aperture, the approximate first-minimum angle is θ ≈ 1.22λ/D when the angle is small, where D is aperture diameter. Larger apertures produce narrower beams at fixed wavelength. This principle applies to radio dishes as well as optical telescopes. Diffraction is not a defect of poor construction but a consequence of wave propagation.",
+  "section12Example": "A radio dish of diameter 3 m operating at λ = 0.03 m has approximate angular scale θ ≈ 1.22(0.03)/3 = 0.0122 rad, about 0.70°.",
+
+  "section13Title": "Antennas and Electromagnetic Radiation",
+  "section13Content": "An antenna couples time-varying electrical currents to radiated fields and can also convert incoming fields into electrical signals. Efficient antenna dimensions are often comparable to a significant fraction of the operating wavelength, though electrically small designs are possible with trade-offs. Radiation patterns determine directionality and gain. A receiver does not need a continuous conducting path to the transmitter because energy travels through the electromagnetic field. Practical links must account for polarization, impedance matching, obstacles, and noise.",
+  "section13Example": "At 100 MHz, free-space wavelength is 3 m, making a quarter-wave monopole roughly 0.75 m long before practical adjustments.",
+
+  "section14Title": "Wireless Communication and Modulation",
+  "section14Content": "Information is carried by changing a wave property in a controlled way. Amplitude modulation varies signal amplitude; frequency modulation varies instantaneous frequency; digital systems encode symbols using amplitude, phase, frequency, or combinations. The receiver must distinguish the intended signal from noise and interference. Bandwidth, data rate, power, and reliability are linked through communication theory rather than being freely adjustable. The electromagnetic carrier itself does not contain words until modulation and decoding give it meaning.",
+  "section14Example": "A radio transmitter can encode an audio signal by varying the amplitude of a higher-frequency carrier, allowing a tuned receiver to recover the original audio.",
+
+  "section15Title": "Applications, Exposure, and Model Boundaries",
+  "section15Content": "Electromagnetic waves enable radar, medical imaging, satellite links, remote sensing, heating, and optical communication. Different frequencies interact differently with tissue and materials: radio and microwave photons are nonionizing, while sufficiently energetic ultraviolet, X-ray, and gamma photons can ionize. Risk depends on exposure conditions, not simply whether a wave is called radiation. Maxwell’s classical field theory describes propagation extremely well, but quantum electrodynamics is required for some microscopic emission and detection phenomena.",
+  "section15Example": "A microwave oven heats food mainly through electromagnetic energy absorption and subsequent thermal processes; its photons are not energetic enough to ionize molecules individually.",
+
+  "quiz": [
+    {
+      "question": "What can propagate through vacuum as an electromagnetic wave?",
+      "optionA": "A sound pressure pulse",
+      "optionB": "Coupled changing electric and magnetic fields",
+      "optionC": "A stream of air molecules",
+      "optionD": "A static voltage alone",
+      "correctAnswer": "B",
+      "explanation": "Electromagnetic radiation is a self-propagating field disturbance."
+    },
+    {
+      "question": "Which addition completed Ampère’s law for time-varying fields?",
+      "optionA": "Gravitational potential",
+      "optionB": "Displacement current",
+      "optionC": "Frictional torque",
+      "optionD": "Thermal expansion",
+      "correctAnswer": "B",
+      "explanation": "The displacement-current term accounts for changing electric fields."
+    },
+    {
+      "question": "Approximately how far does light travel in vacuum in 1 microsecond?",
+      "optionA": "3 m",
+      "optionB": "30 m",
+      "optionC": "300 m",
+      "optionD": "300 km",
+      "correctAnswer": "C",
+      "explanation": "c × 10⁻⁶ s ≈ 300 m."
+    },
+    {
+      "question": "In an ideal plane wave in vacuum, E and B are:",
+      "optionA": "Parallel to each other",
+      "optionB": "Perpendicular to each other and propagation",
+      "optionC": "Both longitudinal",
+      "optionD": "Unrelated in magnitude",
+      "correctAnswer": "B",
+      "explanation": "Plane electromagnetic waves have mutually perpendicular transverse fields."
+    },
+    {
+      "question": "A wave’s frequency doubles in vacuum. Its wavelength becomes:",
+      "optionA": "Twice as long",
+      "optionB": "Half as long",
+      "optionC": "Four times as long",
+      "optionD": "Unchanged",
+      "correctAnswer": "B",
+      "explanation": "c = fλ and c is fixed in vacuum."
+    },
+    {
+      "question": "Which ordering increases in frequency?",
+      "optionA": "X-ray, visible, radio",
+      "optionB": "Radio, infrared, visible, ultraviolet",
+      "optionC": "Gamma, microwave, radio",
+      "optionD": "Visible, infrared, microwave",
+      "correctAnswer": "B",
+      "explanation": "Frequency rises from radio through infrared and visible to ultraviolet."
+    },
+    {
+      "question": "If E-field amplitude triples, ideal wave intensity changes by:",
+      "optionA": "A factor of 3",
+      "optionB": "A factor of 6",
+      "optionC": "A factor of 9",
+      "optionD": "No change",
+      "correctAnswer": "C",
+      "explanation": "Intensity is proportional to squared field amplitude."
+    },
+    {
+      "question": "Compared with perfect absorption, perfect reflection at normal incidence gives radiation pressure approximately:",
+      "optionA": "Half",
+      "optionB": "The same",
+      "optionC": "Twice",
+      "optionD": "Zero",
+      "correctAnswer": "C",
+      "explanation": "Reflection reverses photon momentum, doubling momentum transfer."
+    },
+    {
+      "question": "At 90° between incident linear polarization and analyzer axis, ideal transmitted intensity is:",
+      "optionA": "Maximum",
+      "optionB": "Half",
+      "optionC": "Zero",
+      "optionD": "Double",
+      "correctAnswer": "C",
+      "explanation": "cos²90° = 0 in Malus’s law."
+    },
+    {
+      "question": "At a lossless interface, reflected and transmitted energy fractions sum to:",
+      "optionA": "0",
+      "optionB": "0.5",
+      "optionC": "1",
+      "optionD": "2",
+      "correctAnswer": "C",
+      "explanation": "Without absorption, incident energy is partitioned between reflection and transmission."
+    },
+    {
+      "question": "In I(x) = I₀e^(−αx), increasing x for α > 0 causes intensity to:",
+      "optionA": "Increase exponentially",
+      "optionB": "Decrease exponentially",
+      "optionC": "Stay fixed",
+      "optionD": "Become negative",
+      "correctAnswer": "B",
+      "explanation": "Positive attenuation removes intensity from the forward beam."
+    },
+    {
+      "question": "At fixed wavelength, doubling circular aperture diameter makes diffraction angle approximately:",
+      "optionA": "Twice",
+      "optionB": "Half",
+      "optionC": "Four times",
+      "optionD": "Unchanged",
+      "correctAnswer": "B",
+      "explanation": "Angular spread scales inversely with aperture diameter."
+    },
+    {
+      "question": "A quarter-wave antenna at wavelength 2 m is approximately:",
+      "optionA": "0.25 m",
+      "optionB": "0.50 m",
+      "optionC": "2 m",
+      "optionD": "8 m",
+      "correctAnswer": "B",
+      "explanation": "One quarter of 2 m is 0.5 m."
+    },
+    {
+      "question": "What is modulation in a communication system?",
+      "optionA": "Changing a carrier property to encode information",
+      "optionB": "Turning radio waves into sound in vacuum",
+      "optionC": "Making all frequencies identical",
+      "optionD": "Removing all noise",
+      "correctAnswer": "A",
+      "explanation": "Modulation places information onto a carrier by controlled variation."
+    },
+    {
+      "question": "Which statement is accurate about electromagnetic radiation?",
+      "optionA": "All frequencies are equally ionizing",
+      "optionB": "Photon energy increases with frequency",
+      "optionC": "Microwaves have more photon energy than X-rays",
+      "optionD": "Radiation always requires air",
+      "correctAnswer": "B",
+      "explanation": "E = hf makes individual photon energy proportional to frequency."
+    }
+  ]
+}
