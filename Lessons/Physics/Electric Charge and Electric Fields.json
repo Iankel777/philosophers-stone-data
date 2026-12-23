@@ -1,0 +1,207 @@
+{
+  "lessonId": "phys_019",
+  "lessonNumber": 19,
+  "lessonTitle": "Electric Charge and Electric Fields",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Learn electrostatic charge, Coulomb forces, electric fields, flux, Gauss’s law, potential, conductors, dipoles, and capacitance through conceptual explanations and calculations.",
+  "lessonImage": "",
+
+  "section1Title": "Electric Charge and Its Properties",
+  "section1Content": "Electric charge is a fundamental property of matter responsible for electromagnetic interactions. It occurs in positive and negative forms; like charges repel and opposite charges attract. The SI unit is the coulomb (C). Charge is conserved in an isolated system and is quantized in integer multiples of the elementary charge e = 1.602176634 × 10⁻¹⁹ C for ordinary free particles. Protons carry +e and electrons −e; neutrons are neutral. Electrical neutrality means equal total positive and negative charge, not the absence of charged constituents.",
+  "section1Example": "An object gains 2.0 × 10¹² electrons. Its net charge change is Δq = −(2.0 × 10¹²)(1.602 × 10⁻¹⁹) ≈ −3.20 × 10⁻⁷ C.",
+
+  "section2Title": "Conductors, Insulators, and Polarization",
+  "section2Content": "In conductors, mobile charges can redistribute in response to an electric field; metals contain mobile conduction electrons. Insulators resist large-scale charge flow, although their bound charges can shift slightly, producing polarization. A neutral object can therefore be attracted to a charged one through induced charge separation. The distinction is not absolute: conductivity varies with temperature, impurities, and material structure. Electrostatic equilibrium in a conductor imposes special field conditions discussed later.",
+  "section2Example": "A charged plastic comb can attract neutral paper fragments because their charges polarize, leaving the nearer side with an effective opposite charge.",
+
+  "section3Title": "Charging by Contact and Induction",
+  "section3Content": "Objects can acquire net charge by frictional transfer, direct contact, or electrostatic induction. Contact allows charge to redistribute between touching bodies; induction uses a nearby charged body to separate charges, often with grounding to create a net charge without contact. In every case total charge is conserved across the complete system. Friction does not create charge from nothing; it transfers electrons or ions. The final charge depends on materials, geometry, and grounding.",
+  "section3Example": "Bring a negative rod near a neutral metal sphere, ground the sphere briefly, then disconnect the ground before removing the rod. The sphere can be left positively charged.",
+
+  "section4Title": "Coulomb’s Law",
+  "section4Content": "Two stationary point charges exert equal and opposite forces with magnitude F = k|q₁q₂|/r², where k ≈ 8.99 × 10⁹ N·m²/C² and r is separation. The force acts along the line connecting charges and changes sign in direction according to whether charges attract or repel. The inverse-square law applies directly to point charges in vacuum; extended charge distributions require integration, and media can modify the interaction. The formula should not be applied blindly when separations approach the sizes of the charged objects.",
+  "section4Example": "Charges +2 µC and −3 µC separated by 0.30 m attract with F ≈ (8.99 × 10⁹)(6 × 10⁻¹²)/(0.30²) ≈ 0.60 N.",
+
+  "section5Title": "Superposition of Electric Forces",
+  "section5Content": "The net electric force on a charge is the vector sum of forces from all other charges. Each pairwise Coulomb force is calculated independently, then components are added using a consistent coordinate system. The superposition principle is especially important when charges lie in two or three dimensions; scalar addition of magnitudes is generally incorrect. Symmetry can simplify calculations, but the directions of attraction and repulsion must be established before using symmetry.",
+  "section5Example": "A positive test charge midway between two equal positive charges experiences equal-magnitude forces in opposite directions, so its net force is zero.",
+
+  "section6Title": "Electric Field as Force per Charge",
+  "section6Content": "The electric field E at a point is the force per unit positive test charge: E = F/q_test in the limit that the test charge does not disturb the sources. It has units N/C, equivalent to V/m. Field direction is defined by the force on a positive charge; a negative charge experiences force opposite the field. The field is a property of the source charges and surrounding configuration, not of the particular test charge used to measure it.",
+  "section6Example": "A +2 µC charge placed in a 500 N/C uniform field experiences F = qE = 1.0 × 10⁻³ N along the field. A negative charge would accelerate oppositely.",
+
+  "section7Title": "Electric Field of a Point Charge",
+  "section7Content": "A point charge Q creates a radial electric field of magnitude E = k|Q|/r² in vacuum. Its direction points outward for Q > 0 and inward for Q < 0. The field exists whether or not a second charge is present. Like Coulomb force, the ideal expression becomes inadequate for modeling internal fields within extended charged bodies unless their geometry justifies a point-charge approximation. Fields from several sources are summed vectorially.",
+  "section7Example": "A +1 µC point charge at 0.10 m creates E ≈ (8.99 × 10⁹)(10⁻⁶)/(0.10²) = 8.99 × 10⁵ N/C outward.",
+
+  "section8Title": "Field Lines and Electric-Field Maps",
+  "section8Content": "Electric field lines are a visualization: their tangent gives field direction, and denser lines indicate stronger field in a carefully drawn diagram. Lines start on positive charges and end on negative charges or extend to infinity. They never cross, since a single field vector cannot point in two directions at the same point. Field lines are not physical threads or particle trajectories; a moving charged particle also has inertia and may not follow a curved field line.",
+  "section8Example": "Between broad oppositely charged parallel plates, lines are approximately straight, parallel, and evenly spaced away from edges, illustrating a nearly uniform field.",
+
+  "section9Title": "Electric Dipoles",
+  "section9Content": "An electric dipole consists of separated equal and opposite charges, with dipole moment vector p = qd directed from negative to positive charge. In a uniform electric field, the net force on an ideal dipole is zero but it experiences torque τ = pE sin θ tending to align it with the field. Its potential energy is U = −p·E. In nonuniform fields a dipole can also experience net force. Molecular dipoles help explain dielectric response and interactions with external fields.",
+  "section9Example": "A dipole with p = 3 × 10⁻⁸ C·m at 90° to a 2 × 10⁴ N/C field experiences torque magnitude τ = pE = 6 × 10⁻⁴ N·m.",
+
+  "section10Title": "Electric Flux",
+  "section10Content": "Electric flux measures the field component passing through a surface: Φ_E = ∫E·dA. For a flat area A in a uniform field, Φ_E = EA cos θ, where θ is the angle between field and surface normal. Flux can be positive or negative depending on orientation; it is not the same as the number of physical particles crossing the surface. The SI unit is N·m²/C. For a closed surface, the outward normal defines positive flux.",
+  "section10Example": "A 200 N/C field crosses a 0.50 m² surface normally. Its flux magnitude is 100 N·m²/C; rotating the surface so the field lies in its plane gives zero flux.",
+
+  "section11Title": "Gauss’s Law",
+  "section11Content": "Gauss’s law states ∮E·dA = Q_enclosed/ε₀, relating net electric flux through any closed surface to the total enclosed charge. It is universally valid in electrostatics, but it is most useful for calculating fields when symmetry makes the field magnitude constant over convenient surface regions. Charges outside the surface affect the local field yet contribute zero net flux through the closed surface. A Gaussian surface is an imaginary mathematical boundary, not a physical shell.",
+  "section11Example": "A closed surface encloses +4 nC. Its net outward flux is Q/ε₀ ≈ (4 × 10⁻⁹)/(8.854 × 10⁻¹²) ≈ 452 N·m²/C, regardless of its shape.",
+
+  "section12Title": "Symmetry: Spheres, Lines, and Planes",
+  "section12Content": "Spherical, cylindrical, and planar symmetries allow Gauss’s law to yield compact electric-field expressions. Outside a spherically symmetric charge distribution, E behaves as if all charge were at the center. An infinite line charge has E = λ/(2πε₀r), while an infinite nonconducting sheet has E = σ/(2ε₀) on either side. These idealizations depend on geometry and distance from edges; finite objects can depart substantially from them.",
+  "section12Example": "For an infinite line charge, doubling radial distance halves field magnitude, unlike the quartering for a point charge.",
+
+  "section13Title": "Conductors in Electrostatic Equilibrium",
+  "section13Content": "Inside a conductor at electrostatic equilibrium, the electric field is zero; otherwise mobile charges would keep moving. Excess net charge resides on its surface, and the field immediately outside is perpendicular to the surface. Sharp regions can have high surface charge density and strong local fields. A closed conducting shell can shield its interior from external static electric fields, though openings and time-varying fields introduce qualifications. These facts underpin electrostatic shielding and high-voltage design.",
+  "section13Example": "A sensitive instrument placed inside a properly closed conducting enclosure is shielded from many external static electric fields because charges redistribute on the enclosure surface.",
+
+  "section14Title": "Electric Potential and Potential Difference",
+  "section14Content": "Electric potential V is electric potential energy per unit charge, measured in volts (J/C). Potential difference relates to field by ΔV = −∫E·dl; in a uniform field along the displacement, ΔV = −Ed. Potential is scalar, making it easier to combine contributions from several charges than vector fields. A charge’s change in potential energy is ΔU = qΔV. Positive charges tend to move toward lower potential when only electrostatic forces act, while negative charges respond oppositely.",
+  "section14Example": "Across a 0.020 m distance along a uniform 300 V/m field, potential drops by ΔV = −300 × 0.020 = −6 V.",
+
+  "section15Title": "Capacitance and Stored Electric Energy",
+  "section15Content": "A capacitor stores separated charge and electric energy. Its capacitance C = Q/ΔV measures charge stored per unit potential difference; the SI unit is the farad. For ideal parallel plates, C = εA/d, with ε the permittivity of the material between them. Stored energy is U = (1/2)C(ΔV)² = Q²/(2C). A dielectric increases capacitance by polarizing in the electric field, although breakdown and leakage limit real devices. Capacitance is a geometric and material property, not simply the amount of charge present.",
+  "section15Example": "A 10 µF capacitor charged to 12 V stores U = 0.5 × 10 × 10⁻⁶ × 12² = 7.2 × 10⁻⁴ J.",
+
+  "quiz": [
+    {
+      "question": "An object gains electrons. Its net charge becomes:",
+      "optionA": "More positive",
+      "optionB": "More negative",
+      "optionC": "Always zero",
+      "optionD": "Unchanged by definition",
+      "correctAnswer": "B",
+      "explanation": "Electrons carry negative charge, so adding them decreases net charge."
+    },
+    {
+      "question": "Why can a charged rod attract neutral paper?",
+      "optionA": "The paper must initially be charged",
+      "optionB": "Polarization creates a nearer opposite-charge region",
+      "optionC": "Gravity reverses",
+      "optionD": "All charges become positive",
+      "correctAnswer": "B",
+      "explanation": "An external electric field redistributes or slightly displaces charges in the neutral material."
+    },
+    {
+      "question": "Which charging method can leave a conductor charged without touching the charging rod?",
+      "optionA": "Induction with grounding",
+      "optionB": "Heating alone in every case",
+      "optionC": "Changing its mass",
+      "optionD": "Placing it in darkness",
+      "correctAnswer": "A",
+      "explanation": "Induction separates charges and grounding permits net charge transfer."
+    },
+    {
+      "question": "If point-charge separation doubles, Coulomb force magnitude becomes:",
+      "optionA": "Twice as large",
+      "optionB": "Half as large",
+      "optionC": "One quarter",
+      "optionD": "Four times as large",
+      "correctAnswer": "C",
+      "explanation": "The inverse-square dependence gives F proportional to 1/r²."
+    },
+    {
+      "question": "How are forces from multiple source charges combined?",
+      "optionA": "By adding only magnitudes",
+      "optionB": "By vector addition",
+      "optionC": "By multiplying all forces",
+      "optionD": "By choosing the nearest charge only",
+      "correctAnswer": "B",
+      "explanation": "Electric forces superpose as vectors."
+    },
+    {
+      "question": "A negative charge placed in an electric field feels force:",
+      "optionA": "Along E",
+      "optionB": "Opposite E",
+      "optionC": "Always zero",
+      "optionD": "Perpendicular to E in every case",
+      "correctAnswer": "B",
+      "explanation": "F = qE reverses direction when q is negative."
+    },
+    {
+      "question": "What happens to point-charge field magnitude at triple distance?",
+      "optionA": "It triples",
+      "optionB": "It becomes one third",
+      "optionC": "It becomes one ninth",
+      "optionD": "It stays fixed",
+      "correctAnswer": "C",
+      "explanation": "The field varies as 1/r²."
+    },
+    {
+      "question": "Why can two electric field lines not cross?",
+      "optionA": "Charges would disappear",
+      "optionB": "The field would have two directions at one point",
+      "optionC": "Electric fields are always horizontal",
+      "optionD": "They are solid wires",
+      "correctAnswer": "B",
+      "explanation": "A field vector at a point has a unique direction."
+    },
+    {
+      "question": "In a uniform field, an ideal electric dipole generally experiences:",
+      "optionA": "A torque tending to align it",
+      "optionB": "No torque at any angle",
+      "optionC": "An infinite force",
+      "optionD": "Only magnetic force",
+      "correctAnswer": "A",
+      "explanation": "Opposite forces on separated charges form a turning couple."
+    },
+    {
+      "question": "When is flux through a flat surface zero in a uniform field?",
+      "optionA": "When field is parallel to the surface",
+      "optionB": "When field is perpendicular to the surface",
+      "optionC": "When area increases",
+      "optionD": "When charge is positive",
+      "correctAnswer": "A",
+      "explanation": "The field then has no component along the surface normal."
+    },
+    {
+      "question": "Gauss’s law links net closed-surface flux to:",
+      "optionA": "Total charge outside only",
+      "optionB": "Enclosed charge",
+      "optionC": "Surface temperature",
+      "optionD": "The surface material only",
+      "correctAnswer": "B",
+      "explanation": "Net flux equals Q_enclosed divided by ε₀."
+    },
+    {
+      "question": "How does field magnitude from an ideal infinite line charge depend on radius r?",
+      "optionA": "1/r",
+      "optionB": "1/r²",
+      "optionC": "r²",
+      "optionD": "Independent of r",
+      "correctAnswer": "A",
+      "explanation": "Cylindrical symmetry gives E = λ/(2πε₀r)."
+    },
+    {
+      "question": "What is the electric field inside the bulk of an ideal conductor at electrostatic equilibrium?",
+      "optionA": "Zero",
+      "optionB": "Always infinite",
+      "optionC": "Equal to surface charge density",
+      "optionD": "Always upward",
+      "correctAnswer": "A",
+      "explanation": "Mobile charges rearrange until the internal electrostatic field vanishes."
+    },
+    {
+      "question": "A positive charge moving along a uniform electric field moves toward:",
+      "optionA": "Higher electric potential",
+      "optionB": "Lower electric potential",
+      "optionC": "Unchanged potential always",
+      "optionD": "Infinite potential",
+      "correctAnswer": "B",
+      "explanation": "Electric potential decreases in the direction of the field."
+    },
+    {
+      "question": "If voltage across a fixed capacitor doubles, stored energy becomes:",
+      "optionA": "Twice as large",
+      "optionB": "Four times as large",
+      "optionC": "Half as large",
+      "optionD": "Unchanged",
+      "correctAnswer": "B",
+      "explanation": "U = CV²/2 scales with voltage squared."
+    }
+  ]
+}
