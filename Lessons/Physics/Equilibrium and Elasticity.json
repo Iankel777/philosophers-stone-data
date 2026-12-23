@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_010",
+  "lessonNumber": 10,
+  "lessonTitle": "Equilibrium and Elasticity",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Explore force and torque equilibrium, beams, levers, stability, elastic deformation, stress, strain, elastic moduli, yielding, and structural safety.",
+  "lessonImage": "",
+
+  "section1Title": "Equilibrium of Extended Bodies",
+  "section1Content": "An extended body can translate and rotate, so equilibrium requires more than balanced forces. For static equilibrium in an inertial frame, both the net external force and the net external torque must vanish: ΣF = 0 and Στ = 0. A body can satisfy the force condition while still tending to rotate, as when a couple acts on a wheel. Conversely, zero net torque does not prevent translational acceleration. Static equilibrium means the body remains at rest; mechanical equilibrium can also include uniform motion with no acceleration. Real structures must also remain within their strength limits, because balancing loads does not guarantee that material will not deform or fail.",
+  "section1Example": "Two equal downward forces applied at different points may be balanced by an upward support force overall, yet still cause rotation if their torques about the support do not cancel.",
+
+  "section2Title": "Force Balance in Two and Three Dimensions",
+  "section2Content": "For a stationary object, the vector condition ΣF = 0 is resolved into independent component equations. In a plane, ΣFx = 0 and ΣFy = 0; in three dimensions, ΣFz = 0 is added. Each equation describes one direction, so a large horizontal force cannot be balanced by an unrelated vertical force. Choosing axes aligned with cables, ramps, or supports often simplifies the calculation. Force balance alone cannot determine every unknown in a structure, particularly when there are redundant supports.",
+  "section2Example": "A sign hangs from two cables. The horizontal components of the cable tensions must cancel, while their upward components together balance the sign’s weight.",
+
+  "section3Title": "Torque Balance and Choice of Pivot",
+  "section3Content": "Torque is the turning effect of a force about a chosen point or axis. For a planar static problem, Στ = 0 about any chosen point when the net force is also zero. Choosing a pivot through an unknown support force eliminates that force’s torque and can simplify the algebra. Clockwise and counterclockwise torques need a consistent sign convention. A force whose line of action passes through the pivot has zero moment about that pivot, even if the force itself is large.",
+  "section3Example": "A 20 N weight acting 0.6 m left of a pivot produces 12 N·m counterclockwise torque. A 30 N weight 0.4 m right produces 12 N·m clockwise torque, so they balance.",
+
+  "section4Title": "Center of Mass and Center of Gravity",
+  "section4Content": "The center of mass is the mass-weighted average position of a body or system. In an approximately uniform gravitational field, the total weight can be treated as acting at the center of gravity, which coincides closely with the center of mass. For irregular objects, this point may lie outside the material. Its position matters for stability and support reactions because gravity produces torque when its line of action misses a support or pivot. Mass distribution, not merely external shape, determines the center of mass.",
+  "section4Example": "A uniform meter stick balances at its midpoint, but attaching a heavy clamp near one end shifts the combined center of mass toward that end.",
+
+  "section5Title": "Support Reactions in Beams",
+  "section5Content": "A beam transfers applied loads to its supports. A simple pin support can supply horizontal and vertical reaction components, while an ideal roller supplies a reaction normal to its surface. Static equations determine reactions for statically determinate systems; more complicated supports may require deformation information as well. Distributed loads can be replaced by equivalent resultant forces acting at their centroids for equilibrium calculations. Drawing a complete free-body diagram prevents forgetting support forces.",
+  "section5Example": "A simply supported 4 m beam carries a 200 N load at its center. With negligible beam weight and symmetric supports, each support carries 100 N upward.",
+
+  "section6Title": "Levers and Mechanical Advantage",
+  "section6Content": "A lever turns about a fulcrum, with applied effort and resisting load producing opposing torques. In an ideal static lever, Fe de = Fl dl, where d denotes perpendicular moment arm. A longer effort arm allows a smaller effort force, but the effort point moves through a greater distance for the same angular rotation. Mechanical advantage does not create energy; friction and deformation reduce actual performance. This explains why tools can trade force for distance or speed.",
+  "section6Example": "A 400 N load acts 0.20 m from a fulcrum. Applying effort 0.80 m away requires 100 N in the ideal balanced lever.",
+
+  "section7Title": "Stability, Tipping, and Base of Support",
+  "section7Content": "A standing object remains supported when the vertical line through its center of mass lies within the support region under simple static conditions. As it tilts, gravity may produce a restoring or overturning torque depending on the center-of-mass position. A wider base and lower center of mass often improve resistance to tipping, but external pushes and uneven ground also matter. The tipping threshold occurs when the support reaction shifts toward an edge and the object begins to rotate about it.",
+  "section7Example": "A tall narrow cabinet is easier to tip than a low wide cabinet of similar mass because a modest tilt can move its center-of-mass line beyond the base.",
+
+  "section8Title": "Elastic Deformation and Restoring Forces",
+  "section8Content": "Elastic deformation is a reversible change in shape or size when a load is applied and then removed. For a spring within its linear elastic range, Hooke’s law gives F = −kx for restoring force, with k in N/m. The minus sign means the force opposes displacement from equilibrium. Real materials may behave approximately linearly only for small strains, and some exhibit hysteresis or time-dependent responses. Elastic behavior is not the same as being soft: stiff materials can still deform elastically by small amounts.",
+  "section8Example": "A spring extends 0.03 m under a 15 N load, giving stiffness k = 15/0.03 = 500 N/m if the spring is operating in its linear range.",
+
+  "section9Title": "Stress as Force per Area",
+  "section9Content": "Mechanical stress describes internal force intensity in a material. Normal stress for a uniform axial load is σ = F/A, with units pascals (Pa), equivalent to N/m². Tensile stress stretches a member; compressive stress shortens it. Shear stress acts tangentially to a surface and tends to change shape. The simple average-stress formula is not sufficient near holes, corners, or concentrated loads, where stresses may vary strongly.",
+  "section9Example": "A rod with cross-sectional area 2 × 10⁻⁴ m² carries an axial tension of 1,000 N. Its average tensile stress is 5 × 10⁶ Pa, or 5 MPa.",
+
+  "section10Title": "Strain and Relative Deformation",
+  "section10Content": "Strain measures deformation relative to original dimensions. Engineering normal strain is ε = ΔL/L0, a dimensionless ratio that may be written as a percentage. A 1 mm extension has very different significance for a 10 mm specimen than for a 10 m cable. Shear strain describes angular distortion rather than simple length change. Strain is a geometric response, whereas stress measures force intensity; the relationship between them depends on material properties and loading conditions.",
+  "section10Example": "A 2 m wire lengthens by 1 mm. Its engineering strain is 0.001/2 = 0.0005, or 0.05%.",
+
+  "section11Title": "Young’s Modulus and Axial Stiffness",
+  "section11Content": "For a linear elastic material under uniaxial stress, Young’s modulus E = σ/ε. A larger E means less strain for a given stress, not necessarily greater ultimate strength. Combining the definitions gives axial extension ΔL = FL/(AE) for a uniform member under suitable assumptions. Geometry and material both affect extension: doubling length doubles elongation, while doubling cross-sectional area halves it. The relation is valid only in the appropriate elastic regime and ignores effects such as temperature change.",
+  "section11Example": "A steel rod with E = 200 GPa, length 2 m, area 1 × 10⁻⁴ m², and load 1,000 N extends by ΔL = 0.0001 m, or 0.10 mm.",
+
+  "section12Title": "Shear Modulus and Bulk Modulus",
+  "section12Content": "Young’s modulus is not the only elastic property. Shear modulus G relates shear stress to shear strain for small linear deformations, while bulk modulus K relates pressure change to fractional volume change. These describe resistance to changes in shape and volume respectively. For an isotropic linear elastic solid, the moduli are related through Poisson’s ratio, but anisotropic materials require more detailed descriptions. A material may resist compression strongly while still deforming more readily in shear.",
+  "section12Example": "A rubber block can change shape appreciably under tangential loading even though its volume changes relatively little, illustrating the distinction between shear and bulk response.",
+
+  "section13Title": "Poisson’s Ratio and Lateral Contraction",
+  "section13Content": "When a slender specimen is stretched axially, it often contracts sideways. Poisson’s ratio ν is the negative ratio of transverse strain to axial strain for small uniaxial elastic deformation. This dimensionless property describes coupling between directions, not the magnitude of axial stiffness by itself. Common materials have positive Poisson’s ratios, while engineered auxetic materials can expand laterally when stretched. The relationship must be interpreted within its material model and strain range.",
+  "section13Example": "A bar lengthens by axial strain 0.001 and narrows by transverse strain −0.0003. Its Poisson’s ratio is ν = 0.3.",
+
+  "section14Title": "Elastic Limit, Yielding, and Fracture",
+  "section14Content": "A stress-strain curve reveals how a material responds as loading increases. In an initial linear elastic region, stress and strain are approximately proportional. Beyond a yield threshold, many ductile materials undergo permanent plastic deformation; brittle materials may fracture with comparatively little plastic strain. Ultimate strength, yield strength, toughness, and stiffness describe different properties and should not be confused. Material failure also depends on flaws, temperature, loading rate, and repeated cycles.",
+  "section14Example": "A metal paper clip bends slightly and returns when gently loaded, but after a large bend it retains a permanent shape because plastic deformation occurred.",
+
+  "section15Title": "Energy Storage and Safe Structural Design",
+  "section15Content": "Elastic materials store strain energy during reversible deformation. For an ideal linear spring, U = (1/2)kx²; for a linear elastic bar, the stored energy can be found from the area under its force-extension curve. Structures must be designed for both equilibrium and acceptable deformation, including appropriate safety margins. Fatigue, buckling, creep, and unexpected load paths can cause failure even when a simple static stress estimate looks acceptable. Real engineering therefore combines mechanics with standards, testing, and inspection.",
+  "section15Example": "A support beam may balance all applied forces but still deflect too far for a floor to function properly, showing why strength and serviceability are separate checks.",
+
+  "quiz": [
+    {
+      "question": "What two conditions are required for static equilibrium of a rigid body?",
+      "optionA": "Only zero velocity",
+      "optionB": "Zero net force and zero net torque",
+      "optionC": "Only zero torque",
+      "optionD": "Equal masses on both sides",
+      "correctAnswer": "B",
+      "explanation": "Both translation and rotation must have zero acceleration."
+    },
+
+    {
+      "question": "In planar force equilibrium, which equations must hold?",
+      "optionA": "ΣFx = 0 and ΣFy = 0",
+      "optionB": "ΣFx = ΣFy always",
+      "optionC": "ΣF = ma with nonzero a",
+      "optionD": "Only ΣFy = 0",
+      "correctAnswer": "A",
+      "explanation": "The independent horizontal and vertical force sums vanish."
+    },
+
+    {
+      "question": "A 10 N force acts 0.5 m perpendicular to a pivot arm. Torque magnitude is...",
+      "optionA": "20 N·m",
+      "optionB": "0.05 N·m",
+      "optionC": "5 N·m",
+      "optionD": "10.5 N·m",
+      "correctAnswer": "C",
+      "explanation": "τ = Fd = 10 × 0.5 = 5 N·m."
+    },
+
+    {
+      "question": "In a uniform gravitational field, the center of gravity is approximately...",
+      "optionA": "Always at the base",
+      "optionB": "Always outside the object",
+      "optionC": "At the pivot",
+      "optionD": "At the center of mass",
+      "correctAnswer": "D",
+      "explanation": "The weight resultant acts through the center of mass for a nearly uniform field."
+    },
+
+    {
+      "question": "A 100 N load is at the midpoint of a weightless simply supported beam. Each symmetric support reaction is...",
+      "optionA": "100 N",
+      "optionB": "50 N",
+      "optionC": "200 N",
+      "optionD": "0 N",
+      "correctAnswer": "B",
+      "explanation": "Symmetry and force balance give 50 N at each support."
+    },
+
+    {
+      "question": "Why can a longer lever arm reduce required effort?",
+      "optionA": "The same balancing torque needs less force",
+      "optionB": "Energy is created",
+      "optionC": "The load loses mass",
+      "optionD": "The fulcrum removes gravity",
+      "correctAnswer": "A",
+      "explanation": "Torque equals force times perpendicular moment arm."
+    },
+
+    {
+      "question": "Which change usually increases resistance to tipping?",
+      "optionA": "Raising the center of mass",
+      "optionB": "Narrowing the base",
+      "optionC": "Widening the base",
+      "optionD": "Increasing tilt angle",
+      "correctAnswer": "C",
+      "explanation": "A wider base keeps the center-of-mass projection inside the support region longer."
+    },
+
+    {
+      "question": "A spring stretches 0.02 m under 10 N in its linear range. Stiffness is...",
+      "optionA": "0.2 N/m",
+      "optionB": "5 N/m",
+      "optionC": "50 N/m",
+      "optionD": "500 N/m",
+      "correctAnswer": "D",
+      "explanation": "k = F/x = 10/0.02 = 500 N/m."
+    },
+
+    {
+      "question": "What is the SI unit of stress?",
+      "optionA": "Joule",
+      "optionB": "Pascal",
+      "optionC": "Watt",
+      "optionD": "Kilogram",
+      "correctAnswer": "B",
+      "explanation": "Stress is force divided by area, measured in N/m² or Pa."
+    },
+
+    {
+      "question": "A 1 m bar extends 2 mm. Engineering strain is...",
+      "optionA": "0.002",
+      "optionB": "2",
+      "optionC": "0.2",
+      "optionD": "2000",
+      "correctAnswer": "A",
+      "explanation": "ε = 0.002 m / 1 m = 0.002."
+    },
+
+    {
+      "question": "What does Young’s modulus measure in the linear elastic range?",
+      "optionA": "Ultimate fracture load",
+      "optionB": "Mass per volume",
+      "optionC": "Ratio of normal stress to normal strain",
+      "optionD": "Total force only",
+      "correctAnswer": "C",
+      "explanation": "E = σ/ε characterizes axial elastic stiffness of the material."
+    },
+
+    {
+      "question": "Which modulus describes resistance to volume change?",
+      "optionA": "Young’s modulus only",
+      "optionB": "Shear modulus",
+      "optionC": "Torque modulus",
+      "optionD": "Bulk modulus",
+      "correctAnswer": "D",
+      "explanation": "Bulk modulus relates pressure change to volumetric strain."
+    },
+
+    {
+      "question": "What is Poisson’s ratio for axial strain 0.002 and transverse strain −0.0006?",
+      "optionA": "−0.3",
+      "optionB": "0.3",
+      "optionC": "3.33",
+      "optionD": "0.0006",
+      "correctAnswer": "B",
+      "explanation": "ν = −(−0.0006)/0.002 = 0.3."
+    },
+
+    {
+      "question": "What does yielding commonly indicate in a ductile metal?",
+      "optionA": "Onset of significant permanent deformation",
+      "optionB": "Complete loss of mass",
+      "optionC": "No change in shape",
+      "optionD": "Perfectly elastic response forever",
+      "correctAnswer": "A",
+      "explanation": "Plastic deformation can remain after unloading."
+    },
+
+    {
+      "question": "Why is force equilibrium alone insufficient for structural safety?",
+      "optionA": "All materials are infinitely strong",
+      "optionB": "Deformation never matters",
+      "optionC": "Excessive deflection or material failure may still occur",
+      "optionD": "Torque is always zero",
+      "correctAnswer": "C",
+      "explanation": "Strength and serviceability must also be checked."
+    }
+  ]
+}
