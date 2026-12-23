@@ -1,0 +1,221 @@
+{
+  "lessonId": "phys_011",
+  "lessonNumber": 11,
+  "lessonTitle": "Properties of Matter",
+  "lessonType": "Theory",
+  "lessonSubject": "Physics",
+  "lessonDescription": "Explore how atomic structure, phases, density, thermal behavior, interfaces, diffusion, and material properties determine the behavior of matter.",
+  "lessonImage": "",
+
+  "section1Title": "Matter and Its Microscopic Description",
+  "section1Content": "Matter is made of particles with mass and physical interactions, organized into atoms, molecules, ions, or more complex structures. The macroscopic properties we observe, such as shape, density, and electrical conductivity, emerge from the motion and arrangement of enormous numbers of microscopic constituents. A material cannot be understood simply by listing its chemical elements; bonding, temperature, pressure, and internal structure also matter. Physics studies how these factors produce measurable behavior and how materials change when conditions vary. The particle model is powerful, but particles in solids are not motionless, and atoms should not be pictured as tiny hard balls with perfectly fixed surfaces.",
+  "section1Example": "Carbon atoms can form diamond or graphite. Their different bonding arrangements produce dramatically different hardness and electrical properties despite identical elemental composition.",
+
+  "section2Title": "Mass, Volume, and Density",
+  "section2Content": "Mass measures the amount of inertia in an object, while volume measures the space occupied. Density is mass per unit volume, ρ = m/V, with SI unit kg/m³. Density is an intensive property: for a uniform material under fixed conditions, doubling the sample size doubles mass and volume without changing density. Many substances expand when heated, so density can depend on temperature and pressure. A measured bulk density may also include pores or empty spaces, making it different from the density of the solid material itself.",
+  "section2Example": "A metal sample of mass 540 g occupies 200 cm³. Its density is 2.7 g/cm³, equivalent to 2700 kg/m³.",
+
+  "section3Title": "Solids, Liquids, Gases, and Plasmas",
+  "section3Content": "States of matter describe patterns of organization and response to forces. A solid usually maintains its shape under modest loads, a liquid flows while retaining an approximately fixed volume, and a gas expands to fill its container. Plasma contains substantial populations of charged particles and responds strongly to electromagnetic fields. These categories are useful but not exhaustive: liquid crystals, superfluids, and other states require more specialized descriptions. Phase depends on temperature, pressure, composition, and interactions, not solely on how hot a substance feels.",
+  "section3Example": "Water in a sealed container may exist as ice, liquid, or vapor under different conditions. Ionized gas in a neon sign illustrates a plasma rather than an ordinary neutral gas.",
+
+  "section4Title": "Atomic Structure and Interatomic Forces",
+  "section4Content": "Atoms contain nuclei surrounded by electrons described by quantum states. The arrangement of electrons strongly influences how atoms bond and how materials respond to light, electricity, and mechanical loads. Interatomic forces include attraction at some separations and strong resistance when atoms are pushed too close together. Equilibrium spacing reflects a balance of these interactions. Bonding descriptions such as ionic, covalent, and metallic are models of electron organization, not completely isolated categories.",
+  "section4Example": "Sodium chloride forms a crystal with positive and negative ions arranged in a repeating structure, while metallic copper allows mobile electrons to support electrical conduction.",
+
+  "section5Title": "Crystalline and Amorphous Solids",
+  "section5Content": "A crystalline solid has long-range ordered atomic arrangement, often described by a repeating unit cell. Amorphous solids lack that extended periodic order, though local atomic patterns remain. Crystal orientation can affect properties such as strength and electrical response, while amorphous structure often produces more isotropic behavior. Real crystals contain defects and grain boundaries, so ideal lattice diagrams are only starting points. The distinction concerns atomic arrangement, not whether a material looks transparent or opaque.",
+  "section5Example": "Quartz has an ordered crystal structure, whereas ordinary window glass is largely amorphous even though both contain silicon and oxygen.",
+
+  "section6Title": "Crystal Defects and Grain Boundaries",
+  "section6Content": "Real materials contain vacancies, impurities, dislocations, and boundaries between differently oriented grains. These features can control mechanical strength, diffusion, corrosion, and electrical behavior. A dislocation allows plastic deformation to occur without moving an entire atomic plane at once. Grain size can influence strength because boundaries impede some dislocation motion, although the relationship depends on conditions. Defects are not always undesirable; semiconductor devices rely on carefully introduced impurities.",
+  "section6Example": "Adding small amounts of dopant atoms to silicon changes the concentration of mobile charge carriers and enables electronic components.",
+
+  "section7Title": "Thermal Motion and Material Expansion",
+  "section7Content": "Particles in matter have thermal motion, and changing temperature can alter their average separations and collective behavior. For many solids over a limited temperature interval, linear expansion is approximately ΔL = αL0ΔT, where α is the linear expansion coefficient. Expansion is material-dependent and may be anisotropic. Heating does not guarantee expansion in every circumstance: water near freezing has unusual density behavior, and constrained objects may develop internal stresses instead of freely expanding.",
+  "section7Example": "A 10 m steel rail with α ≈ 12 × 10⁻⁶ K⁻¹ warms by 30 K. Its unconstrained length increases by about 3.6 mm.",
+
+  "section8Title": "Phase Changes and Latent Heat",
+  "section8Content": "Melting, freezing, vaporization, condensation, and sublimation change the physical state without changing the chemical identity of a pure substance. During a phase transition at fixed pressure, energy may be transferred while temperature remains approximately constant because energy changes particle organization. The latent-heat relation Q = mL gives the energy associated with a phase change under suitable conditions. Actual transitions can involve supercooling, mixtures, and pressure dependence, so a perfectly flat temperature plateau is an idealization.",
+  "section8Example": "Melting 0.5 kg of ice at its melting point requires approximately Q = 0.5 × 334,000 = 167,000 J, without counting any subsequent warming of the water.",
+
+  "section9Title": "Phase Diagrams and Critical Points",
+  "section9Content": "A phase diagram maps which states are stable under combinations of temperature and pressure. Boundaries separate phases, and the triple point marks conditions where three phases coexist in equilibrium. At the critical point, the distinction between liquid and gas disappears along a continuous path, producing a supercritical fluid. Pressure can shift boiling and melting conditions, sometimes in surprising directions. Phase diagrams apply to specified substances or mixtures and cannot be transferred unchanged from one material to another.",
+  "section9Example": "Water boils at a lower temperature at high altitude because atmospheric pressure is lower; a pressure cooker raises boiling temperature by increasing pressure.",
+
+  "section10Title": "Viscosity and Resistance to Flow",
+  "section10Content": "Viscosity measures a fluid’s resistance to deformation under shear. In a Newtonian fluid, shear stress is proportional to the rate of shear strain, with dynamic viscosity μ as the proportionality coefficient. Many everyday fluids are non-Newtonian: their apparent viscosity changes with shear rate or history. Viscosity is distinct from density, so a denser fluid need not flow more slowly. Temperature often changes viscosity strongly, particularly in liquids.",
+  "section10Example": "Honey usually flows more slowly than water at room temperature because of higher viscosity, while stirring a shear-thinning mixture may make it flow more readily.",
+
+  "section11Title": "Surface Tension and Wetting",
+  "section11Content": "Molecules near a liquid surface experience a different balance of interactions than those deep inside, producing surface energy and surface tension. Surface tension γ is measured in N/m and helps explain droplets, menisci, and capillary effects. Whether a liquid spreads on a solid depends on the balance among liquid, solid, and vapor interfaces, often described by contact angle. Surface tension does not create an unbreakable skin; it is an energetic tendency that shapes interfaces.",
+  "section11Example": "Water beads on a waxed surface with a large contact angle, while it spreads more readily on clean glass because the interfacial interactions differ.",
+
+  "section12Title": "Diffusion and Brownian Motion",
+  "section12Content": "Diffusion is the net spreading of particles caused by random microscopic motion, often from regions of higher concentration toward lower concentration. Brownian motion is the irregular motion of suspended particles produced by collisions with surrounding molecules. Diffusion can occur in gases, liquids, and solids, though rates vary enormously. The characteristic diffusion distance often grows with the square root of time rather than linearly, so spreading across twice the distance can take roughly four times as long in a simple model.",
+  "section12Example": "A drop of dye gradually spreads through still water without stirring. The spreading is driven by molecular motion, though convection can accelerate it in real containers.",
+
+  "section13Title": "Electrical, Thermal, and Optical Properties",
+  "section13Content": "Materials differ in how they transport charge, transfer heat, and interact with electromagnetic radiation. Electrical conductors contain mobile charge carriers, while insulators restrict their motion under ordinary conditions. Thermal conductivity describes heat transport and is not identical to electrical conductivity, although the two are related in many metals. Optical properties such as absorption, reflection, and transparency depend on electronic structure and wavelength. A single material may behave differently across temperature or frequency ranges.",
+  "section13Example": "Copper conducts electricity and heat well, while glass is typically an electrical insulator and can transmit visible light despite absorbing other wavelengths.",
+
+  "section14Title": "Composite Materials and Structure-Property Design",
+  "section14Content": "A composite combines distinct constituents to achieve properties not easily obtained from one uniform material. Fibers, particles, or layered structures can reinforce a matrix and alter stiffness, toughness, mass, and thermal response. The orientation and distribution of constituents are often as important as their chemical identity. Composite performance may be anisotropic, meaning strength or stiffness depends on direction. Interfaces between constituents can become sites of damage, so design requires testing under relevant loading conditions.",
+  "section14Example": "Carbon-fiber-reinforced polymer can be strong and light along fiber directions, but its properties across layers may differ substantially.",
+
+  "section15Title": "Characterizing Matter and Choosing Materials",
+  "section15Content": "Selecting a material requires connecting measurable properties to an intended use. Density, stiffness, strength, toughness, thermal expansion, corrosion resistance, conductivity, and cost can compete. Scientists use methods such as microscopy, diffraction, mechanical testing, and spectroscopy to investigate structure and performance. A single number rarely captures the full behavior of a material; conditions, sample preparation, and uncertainty matter. Responsible selection also considers durability, repair, recycling, and safety.",
+  "section15Example": "A bridge component needs more than high tensile strength: fatigue resistance, corrosion behavior, stiffness, inspection access, and service temperature can determine whether a material is suitable.",
+
+  "quiz": [
+    {
+      "question": "Why can diamond and graphite have different properties despite both containing carbon?",
+      "optionA": "Their atomic masses differ",
+      "optionB": "Their atomic bonding arrangements differ",
+      "optionC": "Only diamond contains electrons",
+      "optionD": "Graphite is a gas",
+      "correctAnswer": "B",
+      "explanation": "Different structures and bonding produce different macroscopic behavior."
+    },
+
+    {
+      "question": "A 2 kg sample occupies 0.001 m³. Its density is...",
+      "optionA": "2000 kg/m³",
+      "optionB": "2 kg/m³",
+      "optionC": "0.0005 kg/m³",
+      "optionD": "200 kg/m³",
+      "correctAnswer": "A",
+      "explanation": "ρ = m/V = 2/0.001 = 2000 kg/m³."
+    },
+
+    {
+      "question": "Which state contains many charged particles responding to electromagnetic fields?",
+      "optionA": "Liquid",
+      "optionB": "Amorphous solid",
+      "optionC": "Plasma",
+      "optionD": "Neutral gas only",
+      "correctAnswer": "C",
+      "explanation": "Plasma contains ionized constituents and free charges."
+    },
+
+    {
+      "question": "What mainly determines chemical bonding and many material properties?",
+      "optionA": "Only the number of neutrons",
+      "optionB": "Only the object’s size",
+      "optionC": "The shape of the container",
+      "optionD": "Electron organization and interactions",
+      "correctAnswer": "D",
+      "explanation": "Electron states strongly influence bonds and material behavior."
+    },
+
+    {
+      "question": "What characterizes a crystalline solid?",
+      "optionA": "No atomic order at any scale",
+      "optionB": "Long-range periodic atomic arrangement",
+      "optionC": "Always transparency",
+      "optionD": "No defects",
+      "correctAnswer": "B",
+      "explanation": "Crystals possess extended structural order."
+    },
+
+    {
+      "question": "Which feature can allow plastic deformation through atomic rearrangement?",
+      "optionA": "Dislocations",
+      "optionB": "Perfectly rigid bonds only",
+      "optionC": "Absence of atoms",
+      "optionD": "A vacuum outside the sample",
+      "correctAnswer": "A",
+      "explanation": "Dislocation motion is an important mechanism of plasticity."
+    },
+
+    {
+      "question": "What is ΔL for L0 = 5 m, α = 10⁻⁵ K⁻¹, and ΔT = 20 K?",
+      "optionA": "0.1 m",
+      "optionB": "0.01 m",
+      "optionC": "0.001 m",
+      "optionD": "1 m",
+      "correctAnswer": "C",
+      "explanation": "ΔL = αL0ΔT = 10⁻⁵ × 5 × 20 = 0.001 m."
+    },
+
+    {
+      "question": "What does latent heat primarily describe?",
+      "optionA": "The rate of diffusion",
+      "optionB": "A material’s density",
+      "optionC": "Electrical current",
+      "optionD": "Energy transferred during a phase change",
+      "correctAnswer": "D",
+      "explanation": "Latent heat concerns energy associated with changing phase."
+    },
+
+    {
+      "question": "What happens at a critical point on a liquid-gas phase diagram?",
+      "optionA": "All matter freezes",
+      "optionB": "The liquid-gas distinction ends along the equilibrium boundary",
+      "optionC": "Pressure becomes zero",
+      "optionD": "Temperature cannot change",
+      "correctAnswer": "B",
+      "explanation": "At the critical point liquid and gas become continuously connected."
+    },
+
+    {
+      "question": "What property measures resistance to shear flow?",
+      "optionA": "Viscosity",
+      "optionB": "Density",
+      "optionC": "Surface area",
+      "optionD": "Electric charge",
+      "correctAnswer": "A",
+      "explanation": "Viscosity relates shear stress to deformation rate."
+    },
+
+    {
+      "question": "Why does water bead on some coated surfaces?",
+      "optionA": "Gravity is absent",
+      "optionB": "Water has no cohesion",
+      "optionC": "Interfacial energies favor a large contact angle",
+      "optionD": "All surfaces have equal wetting",
+      "correctAnswer": "C",
+      "explanation": "Wetting depends on the balance of interfacial interactions."
+    },
+
+    {
+      "question": "In a simple diffusion model, doubling distance requires roughly...",
+      "optionA": "Twice the time",
+      "optionB": "Half the time",
+      "optionC": "The same time",
+      "optionD": "Four times the time",
+      "correctAnswer": "D",
+      "explanation": "Diffusion distance scales approximately with the square root of time."
+    },
+
+    {
+      "question": "Which property describes heat transport through a material?",
+      "optionA": "Electrical resistance only",
+      "optionB": "Thermal conductivity",
+      "optionC": "Optical opacity",
+      "optionD": "Young’s modulus",
+      "correctAnswer": "B",
+      "explanation": "Thermal conductivity characterizes conductive heat transfer."
+    },
+
+    {
+      "question": "Why can fiber composites be anisotropic?",
+      "optionA": "Fiber orientation changes response by direction",
+      "optionB": "They contain no interfaces",
+      "optionC": "They are always liquids",
+      "optionD": "Their density is zero",
+      "correctAnswer": "A",
+      "explanation": "Aligned reinforcement produces direction-dependent properties."
+    },
+
+    {
+      "question": "What is most appropriate when choosing a material for a bridge component?",
+      "optionA": "Use the lowest density only",
+      "optionB": "Choose solely by color",
+      "optionC": "Evaluate strength, fatigue, corrosion, stiffness, and service conditions",
+      "optionD": "Ignore uncertainty and inspection",
+      "correctAnswer": "C",
+      "explanation": "Material selection requires several relevant performance criteria."
+    }
+  ]
+}
